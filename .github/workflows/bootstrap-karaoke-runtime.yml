@@ -1,0 +1,259 @@
+name: Prepare karaoke public runtime
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: public-karaoke-song-data
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the existing user website
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: site
+      - name: Read the reviewed public source snapshot
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: cyberkjh36/neutinamu-song-search
+          ref: e381db7a0d94645932376d8d9aaa2a6701f6f704
+          path: source
+          persist-credentials: false
+      - name: Prepare only approved runtime files
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, re, subprocess
+          from pathlib import Path
+          source = Path('source').resolve()
+          site = Path('site').resolve()
+          output = site / 'neutinamu-song-search'
+          maintenance = site / 'karaoke-maintenance'
+          if output.exists() or maintenance.exists():
+              raise SystemExit('Runtime is already prepared; refusing to overwrite it')
+          reviewed_files = json.loads(r'''[
+            "catalog-20261018.csv",
+            "catalog-source.txt",
+            "catalog-sync.js",
+            "catalog-update-20261104.csv",
+            "catalog-update-20261120.csv",
+            "catalog-update-20261121-5c12bbadd6a1.csv",
+            "catalog-updates.json",
+            "chosung.js",
+            "data/favorites/all.json",
+            "data/favorites/fil.json",
+            "data/favorites/id.json",
+            "data/favorites/ja.json",
+            "data/favorites/ko.json",
+            "data/favorites/lo.json",
+            "data/favorites/mn.json",
+            "data/favorites/my.json",
+            "data/favorites/ne.json",
+            "data/favorites/th.json",
+            "data/favorites/und.json",
+            "data/favorites/vi.json",
+            "data/favorites/zh-CN.json",
+            "downloads/Neutinamu_P2_Manager_Android_1.0.0.apk",
+            "downloads/Neutinamu_P2_Manager_Android_1.0.1.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.10_A16_Test.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.11.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.12.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.13.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.14.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.15.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.16.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.17.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.19.apk",
+            "downloads/Neutinamu_P2_Room_QR_0.11.9.apk",
+            "downloads/Neutinamu_P2_WebRemote_Setup_1.1.0.exe",
+            "downloads/Neutinamu_P2_WebRemote_Setup_1.1.1.exe",
+            "downloads/WorldKaraoke_Manager_Android_1.0.0.apk",
+            "downloads/WorldKaraoke_Manager_Android_1.0.1.apk",
+            "downloads/WorldKaraoke_Manager_Android_1.0.2.apk",
+            "downloads/WorldKaraoke_Manager_Android_1.0.3.apk",
+            "downloads/WorldKaraoke_Manager_Android_1.0.4.apk",
+            "downloads/WorldKaraoke_Manager_PC_Autostart_Setup.exe",
+            "downloads/WorldKaraoke_Manager_PC_DirectStart_1.1.0.zip",
+            "downloads/WorldKaraoke_Manager_PC_DirectStart_1.1.1.zip",
+            "downloads/WorldKaraoke_Manager_PC_Helper_1.0.2.zip",
+            "downloads/WorldKaraoke_P2_WebRemote_Update_1.2.1.exe",
+            "icon-192.png",
+            "icon-512.png",
+            "icon.svg",
+            "index.html",
+            "manager/crypto.mjs",
+            "manager/device.mjs",
+            "manager/rooms.css",
+            "manager/unlock.mjs",
+            "manifest.webmanifest",
+            "p2-client.mjs",
+            "p2-install.html",
+            "p2-room.html",
+            "p2-ui.mjs",
+            "p2.css",
+            "p2wifi/favorites-data.js",
+            "p2wifi/favorites-ui.js",
+            "p2wifi/favorites.css",
+            "p2wifi/index.html",
+            "p2wifi/light.css",
+            "p2wifi/manager.html",
+            "p2wifi/manager.sealed.json",
+            "p2wifi/manager.webmanifest",
+            "p2wifi/manifest.webmanifest",
+            "p2wifi/native-search.js",
+            "p2wifi/print.html",
+            "p2wifi/print.js",
+            "p2wifi/room-connection.mjs",
+            "p2wifi/sound-controls.mjs",
+            "p2wifi/sw.js",
+            "p2wifi/vendor/LICENSE-qrcode.txt",
+            "p2wifi/vendor/qrcode.js",
+            "p2wifi/voice-search.js",
+            "p2wifi/wifi-bridge.js",
+            "p2wifi/wifi-client.mjs",
+            "p2wifi/wifi.css",
+            "refresh.html",
+            "room-connect.js",
+            "sw.js",
+            "wk/app.mjs",
+            "wk/browse-protocol.mjs",
+            "wk/browse-text.mjs",
+            "wk/browse-ui.mjs",
+            "wk/chrome-handoff.mjs",
+            "wk/chrome-text.mjs",
+            "wk/favorites-cache.mjs",
+            "wk/favorites-classifier.mjs",
+            "wk/flags/china.png",
+            "wk/flags/indonesia.png",
+            "wk/flags/japan.png",
+            "wk/flags/korea.png",
+            "wk/flags/laos.png",
+            "wk/flags/mongolia.png",
+            "wk/flags/myanmar.png",
+            "wk/flags/nepal.png",
+            "wk/flags/philippines.png",
+            "wk/flags/thailand.png",
+            "wk/flags/vietnam.png",
+            "wk/icon.svg",
+            "wk/index.html",
+            "wk/keyboard/THIRD-PARTY-NOTICES.txt",
+            "wk/keyboard/editor.mjs",
+            "wk/keyboard/keyboard.css",
+            "wk/keyboard/layouts.mjs",
+            "wk/keyboard/native-ui.mjs",
+            "wk/keyboard/pinyin-data.mjs",
+            "wk/keyboard/text.mjs",
+            "wk/keyboard/ui.mjs",
+            "wk/labels.mjs",
+            "wk/manager.html",
+            "wk/manager.sealed.json",
+            "wk/manager.webmanifest",
+            "wk/mic-text.mjs",
+            "wk/network-text.mjs",
+            "wk/permission-text.mjs",
+            "wk/phone-lifecycle.mjs",
+            "wk/playlist-protocol.mjs",
+            "wk/playlist-text.mjs",
+            "wk/playlist-ui.mjs",
+            "wk/queue-protocol.mjs",
+            "wk/queue-text.mjs",
+            "wk/queue-ui.mjs",
+            "wk/relay-client.mjs",
+            "wk/remote-protocol.mjs",
+            "wk/remote-text.mjs",
+            "wk/remote-ui.mjs",
+            "wk/safari-handoff.mjs",
+            "wk/safari-text.mjs",
+            "wk/search-text.mjs",
+            "wk/style.css",
+            "wk/sw.js",
+            "wk/translations.mjs",
+            "wk/typed-search.mjs",
+            "wk/ui-text.mjs",
+            "wk/video-placeholder.svg",
+            "wk/voice-input.mjs",
+            "wk/voice-text.mjs",
+            "wk/volume-text.mjs",
+            "wk/window-text.mjs"
+          ]''')
+          expected_runtime_digest = 'd01828195572cdb2baa88687b7bccf4dc4d8ea4426144ed7eb340f6dbba279e6'
+          expected_maintenance = {'sync-favorites.mjs': '3266eee71dfb385936f2138bf58df20bb2ac321b955fbf8358e772d5a80e9e34', 'sync-tj-catalog.py': 'afce635ac4f476e75cd05b4ce2548d75871051b9737f14868c6a9d2a21abb92d'}
+          hashes = {}
+          for name in reviewed_files:
+              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._/-]*', name):
+                  raise SystemExit('Invalid public path')
+              parts = Path(name).parts
+              if any(p in ('.', '..') or p.startswith('.') for p in parts):
+                  raise SystemExit('Invalid path component')
+              if parts[0] in {'tools', 'android-manager', 'p2-bridge', 'scripts', 'tests', 'docs'}:
+                  raise SystemExit('Development source is not publishable')
+              original = source / name
+              if not original.is_file() or any(p.is_symlink() for p in (original, *original.parents)):
+                  raise SystemExit('Only regular source files may be published')
+              data = original.read_bytes()
+              hashes[name] = hashlib.sha256(data).hexdigest()
+              target = output / name
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(data)
+          runtime_digest = hashlib.sha256(json.dumps(hashes,sort_keys=True,separators=(',',':')).encode()).hexdigest()
+          if runtime_digest != expected_runtime_digest:
+              raise SystemExit('Runtime differs from the reviewed source snapshot')
+          (output / '.nojekyll').write_text('')
+          maintenance.mkdir()
+          for name, old, new in [
+              ('sync-favorites.mjs', "new URL('../data/favorites/',import.meta.url)", "new URL('../neutinamu-song-search/data/favorites/',import.meta.url)"),
+              ('sync-tj-catalog.py', 'ROOT = Path(__file__).resolve().parents[1]', "ROOT = Path(__file__).resolve().parents[1] / 'neutinamu-song-search'")
+          ]:
+              text = (source / 'scripts' / name).read_text()
+              if text.count(old) != 1:
+                  raise SystemExit('Unexpected maintenance source layout')
+              data = text.replace(old, new).encode()
+              if hashlib.sha256(data).hexdigest() != expected_maintenance[name]:
+                  raise SystemExit('Maintenance script differs from its reviewed patch')
+              (maintenance / name).write_bytes(data)
+          marker = {
+              'format': 'Neutinamu.PublicRuntime.v1',
+              'publication': 'user-pages-20261202',
+              'sourceCommit': 'e381db7a0d94645932376d8d9aaa2a6701f6f704',
+              'files': len(reviewed_files),
+              'sha256': runtime_digest
+          }
+          marker_bytes = (json.dumps(marker, indent=2) + '\n').encode()
+          (site / 'neutinamu-runtime-publication.json').write_bytes(marker_bytes)
+          (output / 'neutinamu-runtime-publication.json').write_bytes(marker_bytes)
+          print('Prepared', len(reviewed_files), 'reviewed public runtime files; development sources excluded')
+          PY
+      - name: Commit only the new public runtime and data maintenance scripts
+        working-directory: site
+        run: |
+          git add -- neutinamu-song-search karaoke-maintenance neutinamu-runtime-publication.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish karaoke runtime without development sources'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
+      - name: Publish the user website and verify its preparation marker
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          for attempt in {1..30}; do
+            if curl -fsSL --max-time 12 "https://cyberkjh36.github.io/neutinamu-runtime-publication.json?check=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/neutinamu-publication.json" &&
+              cmp -s site/neutinamu-runtime-publication.json "$RUNNER_TEMP/neutinamu-publication.json"; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo 'The user website publication marker is not live yet.' >&2
+          exit 1
