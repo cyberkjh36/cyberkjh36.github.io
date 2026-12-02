@@ -1,0 +1,325 @@
+/* The room QR remote has its own palette, including the sheets opened from its dock. */
+:root {
+  color-scheme: light;
+  --bg: #faf7f0;
+  --panel: #fff;
+  --panel2: #edf4ee;
+  --text: #172e27;
+  --muted: #4b6059;
+  --line: #cfdbd1;
+  --green: #00664e;
+  --cyan: #126557;
+  --yellow: #804c05;
+  --red: #a52d42;
+  --song-artist-color: #40594f;
+  --surface-shadow: 0 2px 4px #263d2710, 0 9px 24px #263d2706;
+}
+body, .p2-native body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+.p2-native main { max-width: 620px; padding: 16px 14px calc(94px + env(safe-area-inset-bottom)); }
+.p2-native .panel, .panel {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 20px;
+  padding: 17px; margin: 0 0 12px; box-shadow: var(--surface-shadow);
+}
+button, .filebtn, .secondary {
+  color: var(--text); background: #f0f5f0; border-color: #b9cbc0;
+}
+.p2-native :is(button, summary, input):focus-visible, #wifiRoom:focus-visible, #favoritesFilter:focus-visible {
+  outline: 3px solid #225ca3; outline-offset: 2px;
+}
+button:disabled { cursor: default; }
+.remote-masthead, .p2-native .remote-masthead {
+  position: relative; isolation: isolate; overflow: hidden; display: block;
+  background: radial-gradient(ellipse at 87% 110%, #f7c481 0, transparent 64%), #ffedb7;
+  border: 1px solid #ebd398; border-radius: 22px; padding: 19px clamp(109px, 31vw, 175px) 20px 20px;
+  margin: 0 0 12px; color: #133e31;
+}
+/* A record peeks out of a printed sleeve. Its size follows the space beside the title. */
+.record-art {
+  position: absolute; z-index: -1; pointer-events: none;
+  right: clamp(10px, 3vw, 22px); top: 50%; width: clamp(95px, 27vw, 144px);
+  aspect-ratio: .87; transform: translateY(-47%) rotate(-11deg);
+}
+.record-art .vinyl {
+  position: absolute; width: 85%; aspect-ratio: 1; top: -3%; right: -4%; border-radius: 50%;
+  background:
+    radial-gradient(circle, #243c30 0 2.5%, #ffd682 2.8% 14%, #ffad8e 14.5% 25%, transparent 25.5%),
+    repeating-radial-gradient(circle, transparent 0 2px, #96cfaa44 2.4px 3px, transparent 3.5px 5px),
+    conic-gradient(from 12deg, #21493b, #416d55 19%, #193c31 36%, #2d5543 54%, #547e60 70%, #193a2e 88%, #21493b);
+  border: 1px solid #244537; box-shadow: 2px 3px 1px #594d2824;
+}
+.record-art .sleeve {
+  position: absolute; bottom: 0; left: 0; width: 87%; aspect-ratio: 1;
+  overflow: hidden; border-radius: 2px; background: #ff8568;
+  box-shadow: inset 0 0 0 1px #983e3230, 0 5px 0 -2px #c98356, 1px 8px 12px #825a332c;
+}
+.sleeve::before {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(circle at 94% 105%, #173f38 0 13%, #ffdf8e 13.5% 21%, #173f38 21.5% 29%, #ffdf8e 29.5% 37%, #173f38 37.5% 45%, #ffdf8e 45.5% 53%, #173f38 53.5% 61%, transparent 61.5%);
+}
+.sleeve::after {
+  content: ""; position: absolute; width: 24%; aspect-ratio: 1; top: 12%; left: 12%;
+  background: #fff2c9; clip-path: polygon(50% 0, 61% 37%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+}
+.remote-masthead .brand, .p2-native .remote-masthead .brand {
+  display: inline-flex; align-items: center; gap: 7px; color: #315a41;
+  font-size: .82rem; font-weight: 750; letter-spacing: 0; margin-bottom: 8px;
+}
+.remote-masthead .brand::before {
+  content: ""; width: 18px; height: 16px; flex: none;
+  background: linear-gradient(currentColor 0 0) 0 50% / 3px 7px,
+    linear-gradient(currentColor 0 0) 5px 50% / 3px 15px,
+    linear-gradient(currentColor 0 0) 10px 50% / 3px 11px,
+    linear-gradient(currentColor 0 0) 15px 50% / 3px 6px;
+  background-repeat: no-repeat;
+}
+.remote-masthead h1, .p2-native .remote-masthead h1 {
+  max-width: 14em; margin: 0; color: #113c30; font-size: clamp(1.65rem, 5.8vw, 2.25rem);
+  letter-spacing: -.055em; line-height: 1.22; word-break: keep-all; overflow-wrap: anywhere;
+}
+.remote-masthead .lead, .p2-native .remote-masthead .lead {
+  margin: 7px 0 0; color: #365542; font-size: .94rem; line-height: 1.55; word-break: keep-all;
+}
+.p2-native .native-connection {
+  grid-template-columns: minmax(0,1fr) auto; gap: 5px 10px;
+  padding: 14px 16px; border-left: 4px solid #529278;
+}
+.connection-caption { color: #476456; font-size: .9rem; font-weight: 700; }
+#nativeState { color: #20523f; font-size: 1.28rem; line-height: 1.35; }
+#nativeConnect { color: #254c3c; background: #f3f7f0; border-color: #a8bdac; font-size: .9rem; }
+#nativeStatus { font-size: .9rem; color: var(--muted); }
+.native-section-title { color: #163a30; font-size: 1.45rem; letter-spacing: -.035em; margin: 0 0 15px; }
+.p2-native #favoriteShortcuts { gap: 8px; margin-bottom: 10px; }
+#favoriteShortcuts button {
+  min-height: 88px; padding: 8px 3px; gap: 2px; border-radius: 14px;
+  background: #14604f; color: #fff; border: 2px solid #0c4c3d;
+}
+#favoriteShortcuts button:nth-child(2) { background: #604584; color: #fff; border-color: #4e356f; }
+#favoriteShortcuts button:nth-child(3) { background: #934629; color: #fff; border-color: #78371f; }
+#favoriteShortcuts svg { width: 25px; height: 25px; margin: 0 0 3px; }
+#favoriteShortcuts button:not([data-category=mine]) svg {
+  box-sizing: content-box; padding: 4px; width: 22px; height: 22px;
+  border-radius: 50%; background: #ffffff1f;
+}
+#favoriteShortcuts strong { font-size: clamp(1.125rem, 4.8vw, 1.375rem); font-weight: 800; white-space: normal; overflow-wrap: anywhere; }
+#favoriteShortcuts span { font-weight: 700; }
+#favoriteShortcuts button[data-category=mine] {
+  justify-content: flex-start; min-height: 58px; padding: 8px 12px; gap: 8px;
+  background: #ffdc76; color: #452b08; border: 2px solid #956313;
+}
+#favoriteShortcuts button[data-category=mine] svg { flex: none; width: 27px; height: 27px; margin: 0; fill: #915310; color: #74400a; }
+#favoriteShortcuts button[data-category=mine] strong { font-size: clamp(1.25rem, 5vw, 1.5rem); }
+#favoriteShortcuts button[data-category=mine] span { margin-left: auto; }
+#favoriteShortcuts button[data-category=mine]::after {
+  content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg); flex: none;
+}
+#favoriteShortcuts + #nativePlayback { margin: 0 0 16px; }
+.p2-native .voice {
+  min-height: 54px; margin-bottom: 12px; padding: 12px; border-radius: 14px;
+  background: linear-gradient(115deg, #00775c, #045b4c); color: white;
+  border: 1px solid #00634d; box-shadow: 0 3px 5px #054a3714;
+}
+.p2-native .voice .mic {
+  display: inline-block; position: relative; vertical-align: middle; width: 30px; height: 30px;
+  margin: -2px 8px 0 0; font-size: 0; border-radius: 50%; color: #e0fff2;
+  background: linear-gradient(currentColor 0 0) center 22px / 2px 3px no-repeat, #ffffff26;
+}
+.voice .mic::before {
+  content: ""; position: absolute; width: 7px; height: 12px; top: 5px; left: 50%;
+  transform: translateX(-50%); border-radius: 5px; background: currentColor;
+}
+.voice .mic::after {
+  content: ""; position: absolute; width: 12px; height: 7px; left: 50%; top: 14px;
+  transform: translateX(-50%); border: 1.8px solid currentColor; border-top: 0; border-radius: 0 0 8px 8px;
+}
+.searchrow input, .p2-native .searchrow input, #favoritesFilter, #wifiRoom {
+  color: var(--text); background: #f9fbf7; border: 1px solid #85a392;
+}
+input::placeholder { color: #54695d; opacity: 1; }
+.p2-native #searchBtn, #wifiJoinButton { color: white; background: var(--green); border-color: var(--green); }
+.p2-native #nativeNew { color: #254737; background: #f2f6ef; border-color: #b6c8b7; }
+.hint, .message, .small, .footer { color: var(--muted); }
+.message.error, .danger { color: var(--red); }
+.p2-native .hero { border-color: var(--line); }
+.matchlabel { color: var(--green); letter-spacing: .02em; }
+.p2-native .hero .number, .p2-native .result .num { color: var(--yellow); }
+.p2-native .result-row .result { background: #fafbf6; border-color: var(--line); color: var(--text); }
+.p2-native .result-row { gap: 8px; }
+.p2-native .result-actions button, .native-controls #nativeReserve {
+  color: #593700; background: #ffe6a7; border: 1px solid #d9b96a;
+}
+.native-controls #nativeQueue, .native-controls #nativeSaveFavorite { background: #eef5ef; color: #234a3a; border-color: #b8ccbd; }
+#nativePlayback > button {
+  border: 3px solid #b62840;
+  min-height: 60px;
+  font-size: clamp(1.0625rem, 4.5vw, 1.25rem);
+  font-weight: 800;
+  flex-wrap: wrap;
+}
+#nativePlayback #nativeStart { background: var(--green); color: white; box-shadow: inset 0 0 0 2px white; }
+#nativePlayback #nativeStop { background: #fff1dc; color: #694418; }
+#nativePlayback #nativeNext, #nativeQueueNext { background: #e2efe7; color: #214c38; }
+#nativeQueueNext { border-color: #a8c4b2; }
+@media (max-width: 389px) {
+  #nativePlayback > button { flex-direction: column; gap: 4px; }
+}
+.native-nav {
+  max-width: 620px; background: #fff; border: 1px solid #c7d4c9; border-bottom: none;
+  border-radius: 21px 21px 0 0; box-shadow: 0 -4px 20px #32463312;
+  padding: 6px 10px max(6px,env(safe-area-inset-bottom));
+}
+.native-nav button { color: #435d50; font-size: .92rem; min-height: 50px; }
+.native-nav button.active { background: #e5f3df; color: #17523b; }
+.queue-count, .queue-order { color: #214e3c; background: #dcebdc; }
+#nativeQueuePanel, #favoritesPanel { background: #122c235c; }
+.queue-sheet, .favorites-sheet, dialog#wifiConnection {
+  background: #fff; color: var(--text); border: 1px solid var(--line); box-shadow: 0 16px 45px #172e2729;
+}
+.favorites-heading { background: #fff; border-color: var(--line); }
+.favorites-eyebrow, .favorites-instruction strong { color: var(--green); }
+#favoritesTabs button { background: #f2f5f0; color: #405749; border-color: #c5d2c6; }
+#favoritesTabs button[aria-pressed=true] { background: var(--green); color: white; border-color: var(--green); }
+#favoritesClose, #favoritesClear, #favoritesMore { background: #edf4eb; color: #284c37; border-color: #b6c9b6; }
+#favoritesDescription, .favorites-instruction, #favoritesCount, #favoritesEmpty, .favorites-source,
+#personalHint, .wifi-extra p, .queue-toolbar p, .queue-help, .queue-empty { color: var(--muted); border-color: var(--line); }
+.favorite-song { background: #fafbf7; color: var(--text); border-color: #cad8c9; }
+.favorite-song:active, .queue-play:active { background: #e2eee0; }
+.favorite-song-code, #nativeNowNumber { color: var(--yellow); }
+.favorite-song-select, .queue-start { color: var(--green); }
+.personal-remove, .queue-cancel { color: var(--red); background: #fff4f3; border-color: #dfbabe; }
+#favoritesFeedback { color: white; background: #204c3a; border-color: #204c3a; }
+.now-playing, .queue-play { color: var(--text); background: #f6f8f1; border-color: #c6d4c6; }
+.now-playing.playing { background: #e6f5e7; border-color: #9dbfa6; }
+.now-label, .now-meta, .playing .now-label { color: #3b5d49; }
+#nativeNowTitle { color: var(--text); }
+#nativeQueueList li, .wifi-extra { border-color: var(--line); }
+.voice-dialog {
+  color: var(--text); background: #fffffc; border: 1px solid var(--line);
+  border-radius: 22px; box-shadow: 0 14px 48px #183c2b2e;
+}
+.voice-dialog::backdrop, dialog#wifiConnection::backdrop { background: #102a2366; }
+.voice-orb { color: #167453; background: #e5f4e8; border-color: #a0bfac; }
+.voice-dialog[data-phase=listening] .voice-orb, .voice-dialog[data-phase=processing] .voice-orb { border-color: #4c9573; }
+.voice-dialog[data-phase=hearing] .voice-orb { border-color: #147956; box-shadow: 0 0 0 6px #83c9a73b; animation-name: lightVoiceWave; }
+.voice-dialog[data-phase=error] .voice-orb { color: #96414f; border-color: #c47c88; background: #fff1f2; }
+.voice-dialog .voice-status { color: var(--text); }
+.voice-dialog .voice-preview { color: #325f49; }
+.voice-dialog .voice-locale, #voiceCancelBtn { color: var(--muted); }
+.voice-actions button { background: #edf6ed; color: #25543b; border-color: #abc9b3; }
+@keyframes lightVoiceWave { to { transform: scale(1.09); box-shadow: 0 0 0 12px #73ba9552; } }
+@media (max-width: 350px) {
+  .p2-native main { padding-inline: 9px; }
+  .p2-native .panel { padding: 13px; }
+  .remote-masthead, .p2-native .remote-masthead { padding: 16px 99px 17px 14px; }
+  .record-art { width: 79px; right: 10px; }
+  .native-nav button { font-size: .85rem; }
+}
+@media (min-width: 650px) {
+  .p2-native main { padding-top: 25px; }
+}
+
+.queue-row-feedback:not(:empty) { display: block; grid-column: 1 / -1; color: var(--ink, #203f33); font-weight: 700; }
+.queue-row-feedback:empty { display: none; }
+
+#favoriteShortcuts #soundShortcut {
+  grid-column: 1 / -1; display: flex; flex-direction: row; align-items: center; justify-content: flex-start;
+  min-height: 54px; padding: 7px 14px 7px 9px; gap: 10px;
+  background: #282b48; color: #fff; border: 1px solid #313451; border-radius: 15px;
+}
+#favoriteShortcuts #soundShortcut strong { font-size: 1.16rem; font-weight: 740; letter-spacing: -.035em; }
+#favoriteShortcuts #soundShortcut .sound-shortcut-mark {
+  display: grid; place-items: center; flex: none; width: 35px; height: 35px;
+  border-radius: 10px; color: #dfdfff; background: #424466;
+}
+#favoriteShortcuts #soundShortcut svg { width: 21px; height: 21px; margin: 0; padding: 0; background: none; }
+#favoriteShortcuts #soundShortcut > svg { margin-left: auto; width: 16px; color: #c6c8de; }
+#soundPanel {
+  box-sizing: border-box; width: min(434px, calc(100% - 28px)); max-width: none;
+  max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px);
+  margin: auto; padding: 0; border: 0; border-radius: 24px; overflow: auto; overscroll-behavior: contain;
+  background: #f5f5fa; color: #23253a; box-shadow: 0 18px 75px #14172d45;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  text-align: left; word-break: keep-all;
+}
+#soundPanel::backdrop { background: rgb(14 18 29 / 52%); }
+#soundPanel .sound-heading {
+  display: flex; align-items: center; gap: 14px; padding: 19px 20px;
+  background: linear-gradient(108deg, #24273e 12%, #353654 100%); color: #fff;
+}
+#soundPanel .sound-title-block { flex: 1 0 auto; }
+#soundPanel h2 { margin: 0; font-size: 1.55rem; line-height: 1.25; font-weight: 760; letter-spacing: -.055em; color: inherit; }
+#soundConnection { display: flex; align-items: center; gap: 6px; margin-top: 5px; color: #d0d1df; font-size: .875rem; line-height: 1.3; }
+#soundConnection::before { content: ''; width: 7px; height: 7px; border-radius: 50%; border: 1px solid #abadc2; }
+#soundConnection[data-online=true]::before { background: #a7e6c9; border-color: #a7e6c9; }
+#soundPanel .sound-wave { flex: 0 1 96px; width: 0; min-width: 0; height: 38px; color: #9694ce; opacity: .7; }
+#soundPanel button {
+  display: inline-flex; align-items: center; justify-content: center; touch-action: manipulation;
+  min-width: 44px; min-height: 44px; margin: 0; padding: 0; border: 0; box-shadow: none; font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+#soundPanel #closeSound { flex: none; border-radius: 50%; color: #f1f1ff; background: #ffffff13; }
+#closeSound svg { width: 21px; height: 21px; }
+#soundPanel :is(button:focus-visible, #closeSound:focus-visible) { outline: 3px solid #8481e7; outline-offset: 1px; z-index: 1; }
+#soundRows { padding: 16px 18px 0; }
+#soundPanel .sound-group { margin: 0; padding: 0; }
+#soundPanel .sound-group + .sound-group { margin-top: 17px; }
+#soundPanel .sound-group h3 { margin: 0 0 8px 2px; font-size: .94rem; font-weight: 750; line-height: 1.35; letter-spacing: -.025em; color: #595c73; }
+#soundPanel .sound-list { display: grid; }
+#soundPanel .sound-control { min-width: 0; background: #fff; }
+#soundPanel .sound-name { display: flex; align-items: center; min-width: 0; gap: 9px; }
+#soundPanel .sound-name strong { font-size: 1.12rem; line-height: 1.3; font-weight: 740; letter-spacing: -.045em; overflow-wrap: anywhere; }
+#soundPanel .sound-symbol { display: inline-grid; place-items: center; flex: none; color: #6356aa; }
+#soundPanel .sound-symbol svg { width: 21px; height: 21px; }
+#soundPanel .sound-volume .sound-list { border: 1px solid #dddde9; border-radius: 15px; background: #fff; padding: 0 12px; }
+#soundPanel .sound-volume .sound-control { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 0; }
+#soundPanel .sound-volume .sound-control + .sound-control { border-top: 1px solid #e9e9f0; }
+#soundPanel .sound-volume .sound-symbol { width: 36px; height: 36px; border-radius: 11px; background: #eeebff; }
+#soundPanel .sound-volume .sound-control + .sound-control .sound-symbol { background: #e9efff; color: #425f97; }
+#soundPanel .sound-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 3px; }
+#soundPanel .sound-volume .sound-pair { flex: none; width: 100px; }
+#soundPanel .sound-step { gap: 4px; border-radius: 9px; color: #37394d; background: #f0f0f6; font-size: .9rem; font-weight: 700; }
+#soundPanel .sound-step + .sound-step { color: #524296; background: #eae6fa; }
+#soundPanel .sound-step svg { flex: none; width: 15px; height: 15px; stroke-width: 2.2; }
+#soundPanel .sound-volume .sound-step svg { width: 22px; height: 22px; }
+#soundPanel .sound-effects .sound-list { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+#soundPanel .sound-effects .sound-control { display: grid; align-content: start; gap: 11px; border: 1px solid #dddde9; border-radius: 14px; padding: 11px 9px 8px; }
+#soundPanel .sound-effects .sound-name { margin-left: 3px; gap: 7px; }
+#soundPanel .sound-effects .sound-symbol svg { width: 20px; height: 20px; }
+#soundPanel .sound-effects .sound-step { white-space: nowrap; }
+#soundPanel button:disabled { opacity: 1; color: #767789; background: #f2f2f6; }
+#soundPanel .sound-step:enabled:active { color: #fff; background: #584e93; transform: scale(.96); }
+#soundPanel #closeSound:active { background: #ffffff30; }
+#soundStatus { margin: 0; padding: 13px 20px 16px; color: #585a70; font-size: .9rem; line-height: 1.45; min-height: 1.45em; overflow-wrap: anywhere; }
+@media (max-width: 520px) {
+  #soundPanel { width: calc(100% - 16px); margin: auto auto max(8px, env(safe-area-inset-bottom)); }
+}
+@media (max-width: 355px) {
+  #soundRows { padding: 13px 10px 0; }
+  #soundPanel .sound-heading { padding: 15px; }
+  #soundPanel .sound-volume .sound-list { padding: 0 8px; }
+  #soundPanel .sound-volume .sound-pair { width: 91px; }
+  #soundPanel .sound-volume .sound-symbol { width: 29px; height: 33px; }
+  #soundPanel .sound-name { gap: 5px; }
+  #soundPanel .sound-effects .sound-control { padding-inline: 5px; }
+  #soundPanel .sound-effects .sound-step { font-size: .875rem; gap: 1px; }
+  #soundPanel .sound-effects .sound-step svg { width: 12px; }
+}
+@media (max-height: 620px) and (max-width: 520px) {
+  #soundPanel .sound-heading { padding-block: 12px; }
+  #soundRows { padding-top: 9px; }
+  #soundPanel .sound-group + .sound-group { margin-top: 10px; }
+  #soundPanel .sound-volume .sound-control { padding-block: 6px; }
+  #soundPanel .sound-effects .sound-control { gap: 6px; }
+  #soundStatus { padding-block: 9px; }
+}
+@media (max-height: 560px) {
+  #soundPanel .sound-heading { position: sticky; top: 0; z-index: 2; padding-block: 8px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #soundPanel[open] { animation: sound-appear .16s ease-out; }
+  @keyframes sound-appear { from { opacity: .3; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+}

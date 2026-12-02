@@ -1,0 +1,18 @@
+{
+  "format": "WorldKaraoke.CloudFavorites",
+  "version": 1,
+  "updatedAt": "2026-12-01T11:41:24.726Z",
+  "countries": [
+    "my"
+  ],
+  "rows": [
+    {
+      "country": "my",
+      "id": "ICmquaPK2EE",
+      "title": "ထူးအိမ္သင္ - အေဖ - Karaoke",
+      "url": "https://www.youtube.com/watch?v=ICmquaPK2EE",
+      "count": 1,
+      "lastPlayed": "2026-11-13T16:42:18.3487722Z"
+    }
+  ]
+}

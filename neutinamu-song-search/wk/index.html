@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#112126">
+  <meta name="description" content="휴대폰에서 노래를 검색하고 영상 사진을 누르면 PC에 예약됩니다. Android Chrome · iPhone Safari.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://i.ytimg.com; connect-src 'self' https://world-karaoke-connect.almondjoy11.chatgpt.site https://raw.githubusercontent.com/cyberkjh36/neutinamu-song-search/main/data/favorites/all.json; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>세계가라오케 · Android · iPhone 음성검색</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=3.22">
+  <link rel="stylesheet" href="keyboard/keyboard.css?v=3.4.1">
+</head>
+<body>
+<main>
+  <header><div class="brand-row"><div class="brand-names"><span class="brand">WORLD KARAOKE</span><span class="brand-separator" aria-hidden="true">·</span><span class="venue-name" lang="ko">느티나무 노래방</span></div><span class="version">WEB 3.25</span></div><h1 id="title">말해서 노래 찾기</h1><p id="subtitle">앱 설치 없이 · Android · iPhone</p></header>
+  <noscript>브라우저에서 JavaScript를 허용해 주세요. Enable JavaScript in your browser.</noscript>
+  <div id="compatibility" class="notice" role="alert" hidden></div>
+  <section id="chrome-handoff" class="card chrome-card" aria-labelledby="chrome-title" hidden>
+    <h2 id="chrome-title">Chrome으로 음성검색</h2>
+    <p id="chrome-description">아래 버튼으로 Google Chrome을 열어 주세요. 연결번호와 선택 언어가 함께 전달됩니다.</p>
+    <a id="chrome-open" class="chrome-open">Google Chrome으로 열기</a>
+    <p id="chrome-feedback" role="status" aria-live="polite" hidden></p>
+    <p id="chrome-default">항상 Chrome으로 열기: 휴대폰 설정 → 애플리케이션 → 기본 앱 선택 → 브라우저 앱 → Chrome</p>
+    <a id="chrome-install" class="chrome-install" href="https://play.google.com/store/apps/details?id=com.android.chrome" rel="noreferrer">Chrome 설치 / 확인</a>
+  </section>
+  <details id="safari-handoff" class="card safari-card" hidden>
+    <summary id="safari-title">iPhone · Safari로 열기</summary>
+    <p id="safari-description">아래 버튼으로 Safari를 열면 연결번호와 선택 언어가 함께 전달됩니다. 이미 Safari라면 이 화면에서 계속하세요.</p>
+    <a id="safari-open" class="safari-open"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path d="m32 16-5 11-11 5 5-11Z"/></svg><span id="safari-open-label">Safari로 열기</span></a>
+    <button id="safari-continue" type="button" class="safari-continue">이 화면에서 계속하기</button>
+    <details id="safari-help">
+      <summary id="safari-help-title">Safari가 열리지 않나요?</summary>
+      <p id="safari-manual"></p>
+      <button id="safari-copy" type="button" class="secondary">연결주소 복사</button>
+      <p id="safari-copy-feedback" role="status" aria-live="polite" hidden></p>
+      <input id="safari-url" type="text" readonly autocomplete="off" spellcheck="false" aria-label="연결주소 복사">
+    </details>
+  </details>
+  <details class="card language-card" id="country-picker" open>
+    <summary id="country-summary"><span id="language-label">국가 · 언어</span><span class="selected-country"><img id="selected-flag" src="flags/korea.png" alt="" width="32" height="23"><strong id="selected-language">한국어</strong></span></summary>
+    <p id="language-help">국기를 눌러 언어를 선택하세요.</p>
+    <div id="countries" class="countries" role="group" aria-labelledby="language-label"></div>
+  </details>
+  <section class="card" id="pairing">
+    <h2><b>1</b><span id="connection-title">PC 연결</span></h2>
+    <p id="pair-help">PC 런처 1.3.52의 휴대폰 연결창을 열고 아래에 8자리 연결번호를 입력하세요.</p>
+    <label id="code-label" for="code">PC에 나온 연결번호 8자리</label>
+    <input id="code" type="text" inputmode="numeric" maxlength="8" pattern="[0-9]{8}" autocomplete="off" placeholder="00000000" aria-describedby="pair-help">
+    <button id="connect" class="secondary" type="button">PC 연결</button>
+    <div class="connection-line"><span id="connection-state" role="status" aria-live="polite" aria-atomic="true">연결 안 됨</span><button id="disconnect" class="quiet" type="button" hidden>연결 해제 / Disconnect</button></div>
+  </section>
+  <section class="card remote-card" aria-labelledby="remote-title">
+    <h2 id="remote-title">PC 재생 조작</h2>
+    <div class="remote-actions">
+      <button id="remote-play" type="button" disabled><span class="remote-icon" aria-hidden="true">▶</span><span id="remote-play-label">재생</span></button>
+      <button id="remote-pause" type="button" disabled><span class="remote-icon" aria-hidden="true">Ⅱ</span><span id="remote-pause-label">일시정지</span></button>
+      <button id="remote-next" type="button" disabled><span class="remote-icon" aria-hidden="true">▶▶</span><span id="remote-next-label">다음곡</span></button>
+      <button id="remote-tv" type="button" disabled aria-describedby="tv-availability" aria-controls="tv-menu" aria-expanded="false"><span class="remote-icon" aria-hidden="true">📺</span><span id="remote-tv-label">TV연결</span></button>
+    </div>
+    <div class="youtube-volume" role="group" aria-labelledby="volume-title">
+      <strong id="volume-title">유튜브 음량</strong>
+      <div class="volume-buttons">
+        <button id="remote-volumeDown" type="button" class="secondary" aria-label="유튜브 음량 줄이기 10%" disabled>−10%</button>
+        <button id="remote-volumeUp" type="button" class="secondary" aria-label="유튜브 음량 높이기 10%" disabled>+10%</button>
+      </div>
+      <p id="volume-availability" hidden></p>
+    </div>
+    <button id="remote-window" class="secondary window-toggle" type="button" disabled aria-describedby="window-availability"><svg viewBox="0 0 28 24" aria-hidden="true"><rect x="2" y="2" width="24" height="17" rx="2"/><path d="M9 22h10m-5-3v3m-9-8 5-5m-5 1v4h4m13-9-5 5m1-5h4v4"/></svg><span id="remote-window-label">PC 화면 접기 / 펼치기</span></button>
+    <p id="window-availability" hidden></p>
+    <p id="tv-availability" role="status" aria-live="polite">먼저 위에서 ‘PC 연결’을 누르세요.</p>
+    <div id="tv-menu" hidden>
+      <p id="tv-menu-help"></p>
+      <div class="tv-menu-actions">
+        <button type="button" id="tv-left" disabled>◀</button>
+        <button type="button" id="tv-right" disabled>▶</button>
+        <button type="button" id="tv-select" disabled>선택</button>
+      </div>
+    </div>
+    <p id="remote-help">예약곡을 시작하거나 이어 재생하고, 일시정지하거나 다음곡으로 넘어갑니다.</p>
+    <p id="remote-feedback" class="feedback" role="status" aria-live="polite"></p>
+  </section>
+  <section class="card search-card">
+    <h2><b>2</b><span id="search-title">노래 제목 말하기</span></h2>
+    <button id="voice" class="voice" type="button" data-mic-state="idle" aria-haspopup="dialog" aria-describedby="mic-state">
+      <span class="mic-orb" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="23" y="7" width="18" height="32" rx="9"/><path d="M15 29v4a17 17 0 0 0 34 0v-4M32 50v8M22 58h20"/><path class="mic-grille" d="M28 15h8M28 21h8M28 27h8"/></svg></span>
+      <span id="voice-text">노래 제목 말하기</span><span id="voice-hint" class="voice-hint">눌러서 노래 제목을 말하세요</span>
+    </button>
+    <p class="mic-state-line"><span id="mic-state" role="status" aria-live="polite" aria-atomic="true">마이크 꺼짐</span></p>
+    <button id="keyboard-voice" class="keyboard-voice" type="button">키보드 마이크로 입력</button>
+    <p id="voice-help" class="voice-help" hidden></p>
+    <label id="query-label" for="query">노래 제목 또는 가수</label>
+    <div class="country-input-line"><textarea id="query" enterkeyhint="search" inputmode="text" lang="ko-KR" aria-describedby="query-keyboard-help" rows="2" maxlength="200" placeholder="노래 제목 또는 가수" autocomplete="off" spellcheck="false"></textarea><button id="query-keyboard" type="button" class="country-keyboard-toggle" aria-label="휴대폰 키보드" aria-controls="query"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="4"/><path d="M6 7h2m4 0h2m4 0h2m4 0h2M6 12h2m4 0h2m4 0h2m4 0h2M9 17h14"/></svg></button></div>
+    <p id="query-keyboard-help" hidden></p>
+    <p id="confirm-help">글자를 확인하고 아래 검색 버튼을 눌러 주세요.</p>
+    <button id="send" class="primary" type="button" disabled>영상 검색</button>
+    <p id="feedback" class="feedback" role="status" aria-live="polite">영상 사진을 한 번 누르면 PC에 예약됩니다.</p>
+  </section>
+  <section class="card playlist-card">
+    <button id="playlist-open" class="primary" type="button" aria-expanded="false" aria-controls="playlist-panel" disabled>☷ 예약곡 목록</button>
+    <p id="playlist-help">현재 곡부터 재생 순서대로 표시됩니다.</p>
+    <div id="playlist-panel" hidden>
+      <div class="playlist-toolbar"><strong id="playlist-count"></strong><button id="playlist-refresh" class="quiet" type="button">새로고침</button></div>
+      <p id="playlist-feedback" class="feedback" role="status" aria-live="polite"></p>
+      <ol id="playlist-list" class="playlist-list"></ol>
+      <div class="playlist-pages"><button id="playlist-previous" class="quiet" type="button" disabled>이전</button><span id="playlist-page"></span><button id="playlist-next" class="quiet" type="button" disabled>다음 목록</button></div>
+    </div>
+  </section>
+  <section class="card favorites-card">
+    <button id="favorites-open" type="button" class="secondary" aria-expanded="false" aria-controls="favorites-panel" disabled>★ 애창곡</button>
+    <p id="favorites-hint">영상을 누르면 PC에 예약됩니다.</p>
+    <p id="favorites-storage" role="status" hidden></p>
+    <div id="favorites-panel" hidden>
+      <label id="favorites-mode-label" for="favorites-mode" hidden>노래방 후보</label>
+      <select id="favorites-mode" aria-labelledby="favorites-mode-label" hidden></select>
+      <label id="favorites-query-label" for="favorites-query">애창곡 제목 검색</label>
+      <div class="favorites-search-line"><div class="country-input-line"><input id="favorites-query" inputmode="text" lang="ko-KR" aria-describedby="favorites-keyboard-help" type="search" maxlength="160" autocomplete="off" spellcheck="false"><button id="favorites-keyboard" type="button" class="country-keyboard-toggle" aria-label="휴대폰 키보드" aria-controls="favorites-query"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="1" width="30" height="22" rx="4"/><path d="M6 7h2m4 0h2m4 0h2m4 0h2M6 12h2m4 0h2m4 0h2m4 0h2M9 17h14"/></svg></button></div><button id="favorites-search" type="button" class="secondary">검색</button></div>
+      <p id="favorites-keyboard-help" hidden></p>
+      <p id="favorites-feedback" class="feedback" role="status" aria-live="polite"></p>
+      <div id="favorites-list" class="results-list"></div>
+      <div class="favorites-pages"><button id="favorites-previous" type="button" class="quiet" disabled>이전</button><span id="favorites-page"></span><button id="favorites-more" type="button" class="quiet" disabled>다음 목록</button></div>
+    </div>
+  </section>
+  <section id="results" class="card results-card" aria-labelledby="results-title" hidden>
+    <h2><b>3</b><span id="results-title">검색 결과</span></h2>
+    <p id="results-help">영상 사진을 한 번 누르면 PC에 예약됩니다.</p>
+    <p id="results-feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+    <a id="youtube-results" class="secondary" target="_blank" rel="noopener noreferrer" hidden>YouTube</a>
+    <div id="results-list" class="results-list"></div>
+  </section>
+  <details class="card queue-card"><summary id="advanced-title">링크로 추가 / 기존 PC 검색</summary>
+    <button id="legacy-search" type="button" class="secondary">기존처럼 PC에서 검색</button>
+    <h2><span id="queue-title">휴대폰으로 영상 추가</span></h2>
+    <p id="queue-help">유튜브에서 공유 → 링크 복사를 누르고 여기에 붙여넣으세요.</p>
+    <a id="queue-youtube" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube에서 영상 찾기 ↗</a>
+    <label id="queue-url-label" for="queue-url">유튜브 동영상 링크</label>
+    <input id="queue-url" type="url" inputmode="url" maxlength="2048" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://youtu.be/…" aria-describedby="queue-help queue-feedback">
+    <button id="queue-add" type="button" class="primary" disabled>＋ 예약 추가</button>
+    <p id="queue-feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+    <p id="queue-note">현재 영상은 계속 재생됩니다. 같은 영상은 중복 예약되지 않습니다.</p>
+  </details>
+  <details class="help"><summary id="help-title">처음 사용하시나요?</summary><ol id="help-list"><li>PC에서 1.3.52 이상 런처 실행 → 국기 선택 → 휴대폰 버튼.</li><li>PC와 휴대폰을 인터넷에 연결하고 PC의 QR을 찍어 이 페이지를 여세요.</li><li>이 페이지를 Android Chrome 또는 iPhone Safari로 열고 8자리 번호 입력 → PC 연결.</li><li>언어 선택 → 말하기 → 글자 확인 → PC에서 검색.</li><li>PC 검색 결과의 ＋ 예약 버튼으로 곡을 추가하세요.</li></ol><p id="shared-help">최대 5대 연결. PC 검색창은 함께 사용하며 마지막 검색 결과가 표시됩니다. 앞선 검색은 PC 연결창의 최근 검색 목록에서 다시 열 수 있습니다.</p><p id="browser-help">안드로이드는 Chrome, 아이폰은 Safari로 여세요. 음성인식이 지원되지 않는 언어는 휴대폰 키보드 마이크나 글자 입력을 사용하세요. 화면을 잠그거나 탭을 닫으면 연결이 끊길 수 있습니다.</p><p id="network-help">PC는 유선 인터넷이어도 됩니다. 휴대폰은 웹페이지와 음성인식을 위해 인터넷이 필요할 수 있습니다. 검색어 전달은 인터넷을 사용합니다. 같은 와이파이는 필요하지 않습니다.</p><p id="privacy-help">마이크는 말하기 버튼을 눌렀을 때만 사용합니다. 음성은 브라우저의 음성인식 서비스에서 처리될 수 있으며, 이 페이지는 녹음 파일을 저장하지 않습니다. 확인한 검색어만 PC로 보냅니다.</p><p id="shortcut-help">Chrome 메뉴(⋮)에서 북마크에 추가하면 다음에도 쉽게 열 수 있습니다. APK 설치는 필요 없습니다.</p></details>
+  <footer>Made by cyberkjh <span>PC Launcher 1.3.57.79+</span></footer>
+</main>
+<dialog id="listening" role="dialog" aria-modal="true" aria-labelledby="listening-title" aria-describedby="voice-status" data-mic-state="idle">
+  <p class="mic-badge"><span class="mic-dot" aria-hidden="true"></span><span id="dialog-mic-state" role="status" aria-live="polite" aria-atomic="true">마이크 꺼짐</span></p>
+  <div class="mic-stage" aria-hidden="true"><div class="mic-orb"><svg viewBox="0 0 64 64"><rect x="23" y="7" width="18" height="32" rx="9"/><path d="M15 29v4a17 17 0 0 0 34 0v-4M32 50v8M22 58h20"/><path class="mic-grille" d="M28 15h8M28 21h8M28 27h8"/><path class="mic-slash" d="m10 10 44 44"/></svg></div><div class="sound-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <h2 id="listening-title">노래 제목을 말씀해 주세요</h2>
+  <aside id="permission-prompt" class="permission-prompt" hidden><strong id="permission-prompt-title">아이폰 안내창에서 “허용”</strong><p id="permission-prompt-help"></p></aside>
+  <p id="voice-status"></p>
+  <button id="voice-retry" class="secondary" type="button" hidden>다시 말하기</button>
+  <details id="permission-guide" class="permission-guide" hidden>
+    <summary id="permission-guide-title">안내창이 안 뜨나요?</summary>
+    <ol><li id="permission-step-1"></li><li id="permission-step-2"></li><li id="permission-step-3"></li></ol>
+    <p id="permission-missing"></p><p id="permission-note"></p>
+  </details>
+  <p id="voice-empty" class="voice-empty">말씀하신 내용이 여기에 나타납니다</p><p id="interim" aria-live="polite"></p>
+  <button id="stop-voice" class="secondary voice-done" type="button"><span class="stop-square" aria-hidden="true"></span><span id="stop-label">말하기 완료</span></button>
+  <button id="voice-keyboard" class="keyboard-voice" type="button">키보드 마이크로 입력</button>
+  <button id="permission-safari" type="button" class="keyboard-voice" hidden>Safari로 여는 방법</button>
+  <button id="voice-close" class="secondary" type="button" hidden>닫기</button>
+</dialog>
+<section id="country-keyboard" class="country-keyboard" aria-labelledby="country-keyboard-title" hidden>
+  <div class="country-keyboard-header"><strong id="country-keyboard-title">한국어 · 전용 키보드</strong><button id="country-keyboard-close" type="button">닫기</button></div>
+  <textarea id="country-keyboard-preview" rows="2" readonly inputmode="none" autocomplete="off" spellcheck="false" aria-label="검색어"></textarea>
+  <div class="country-keyboard-body">
+    <p id="country-keyboard-help"></p>
+    <output id="country-keyboard-composition" aria-live="polite"></output>
+    <div id="country-keyboard-candidates" class="country-keyboard-candidates" hidden></div>
+    <div id="country-keyboard-keys"></div>
+    <div class="country-keyboard-row country-keyboard-tools">
+      <button id="country-keyboard-shift" type="button" aria-label="다른 글자" aria-pressed="false">⇧ 1</button>
+      <button id="country-keyboard-latin" type="button" aria-pressed="false">ABC</button>
+      <button id="country-keyboard-symbols" type="button" aria-pressed="false">123</button>
+      <button id="country-keyboard-left" type="button" aria-label="커서 왼쪽">◀</button>
+      <button id="country-keyboard-right" type="button" aria-label="커서 오른쪽">▶</button>
+      <button id="country-keyboard-backspace" type="button" aria-label="한 글자 지우기">⌫</button>
+    </div>
+    <div class="country-keyboard-row country-keyboard-space-row"><button id="country-keyboard-clear" type="button">전체 지우기</button><button id="country-keyboard-space" type="button">띄어쓰기</button></div>
+    <p id="country-keyboard-status" role="status" aria-live="polite"></p>
+  </div>
+  <div class="country-keyboard-footer"><button id="country-keyboard-native" type="button">휴대폰 키보드</button><button id="country-keyboard-search" type="button" disabled>검색</button></div>
+</section>
+<script type="module" src="app.mjs?v=3.26"></script>
+</body>
+</html>
+
+
+
