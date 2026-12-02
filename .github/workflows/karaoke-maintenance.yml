@@ -1,0 +1,108 @@
+name: Update public karaoke song data
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'karaoke-maintenance/sync-favorites.mjs'
+      - 'karaoke-maintenance/sync-tj-catalog.py'
+      - '.github/workflows/karaoke-maintenance.yml'
+
+permissions:
+  contents: write
+  pages: write
+
+# One writer for both data sets; unrelated user-site pages are never staged.
+concurrency:
+  group: public-karaoke-song-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Save public aggregate favorites
+        if: github.event_name != 'schedule' || github.event.schedule == '7,22,37,52 * * * *'
+        run: node karaoke-maintenance/sync-favorites.mjs
+      - name: Check official TJ releases
+        if: github.event_name != 'schedule' || github.event.schedule == '23 0 * * *'
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            python3 karaoke-maintenance/sync-tj-catalog.py
+          else
+            python3 karaoke-maintenance/sync-tj-catalog.py --if-due
+          fi
+      - name: Stage only catalog and favorite data
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, re, subprocess
+          from pathlib import Path
+          site = Path('neutinamu-song-search')
+          if site.is_symlink() or not site.is_dir():
+              raise SystemExit('Expected a real karaoke runtime directory')
+          files = [site / 'catalog-updates.json']
+          manifest = json.loads(files[0].read_text())
+          if manifest.get('schema') != 1 or not isinstance(manifest.get('batches'), list):
+              raise SystemExit('Invalid catalog manifest')
+          names = set()
+          for batch in manifest['batches']:
+              name, digest = batch.get('file', ''), batch.get('sha256', '')
+              if not isinstance(name, str) or not re.fullmatch(r'catalog-update-\d{8}(?:-[a-f0-9]{12})?\.csv', name) or name in names:
+                  raise SystemExit('Unsafe catalog filename')
+              if not isinstance(digest, str) or not re.fullmatch(r'[a-f0-9]{64}', digest):
+                  raise SystemExit('Invalid catalog checksum')
+              names.add(name)
+              target = site / name
+              if target.is_symlink() or not target.is_file() or hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+                  raise SystemExit('Catalog integrity check failed')
+              files.append(target)
+          countries = ['all', 'ko', 'th', 'fil', 'vi', 'ne', 'mn', 'id', 'lo', 'my', 'zh-CN', 'ja', 'und']
+          files.extend(site / 'data' / 'favorites' / (country + '.json') for country in countries)
+          for target in files:
+              if not target.is_file() or any(parent.is_symlink() for parent in (target, *target.parents)):
+                  raise SystemExit('Data paths must be regular files without symlinks')
+          subprocess.run(['git', 'add', '--', *(str(target) for target in files)], check=True)
+          PY
+      - name: Commit changed public data
+        run: |
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public karaoke song data'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
+      - name: Publish and verify the user Pages data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          base='https://cyberkjh36.github.io/neutinamu-song-search'
+          live_matches() {
+            curl -fsSL --max-time 12 "$base/catalog-updates.json?check=$GITHUB_RUN_ID-$(date +%s)" -o "$RUNNER_TEMP/karaoke-catalog.json" &&
+              cmp -s neutinamu-song-search/catalog-updates.json "$RUNNER_TEMP/karaoke-catalog.json" &&
+              curl -fsSL --max-time 12 "$base/data/favorites/all.json?check=$GITHUB_RUN_ID-$(date +%s)" -o "$RUNNER_TEMP/karaoke-favorites.json" &&
+              cmp -s neutinamu-song-search/data/favorites/all.json "$RUNNER_TEMP/karaoke-favorites.json"
+          }
+          if live_matches; then exit 0; fi
+          # GITHUB_TOKEN pushes do not trigger branch Pages builds by themselves.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          for attempt in {1..18}; do
+            sleep 10
+            if live_matches; then exit 0; fi
+          done
+          echo 'Pages did not serve the committed karaoke data before the timeout.' >&2
+          exit 1
