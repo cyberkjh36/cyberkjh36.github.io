@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-01T11:41:24.726Z",
+  "updatedAt": "2026-12-02T06:28:14.127Z",
   "countries": [
     "ko",
     "th",
@@ -22,8 +22,8 @@
       "id": "mYtLhe3yGHY",
       "title": "미련이 춤을 춰 / Dancing in Regret / 未練が踊る Emotional Korean Ballad · Sad Love Story",
       "url": "https://www.youtube.com/watch?v=mYtLhe3yGHY",
-      "count": 25,
-      "lastPlayed": "2026-11-25T12:55:01.3714291Z"
+      "count": 26,
+      "lastPlayed": "2026-12-02T06:27:45.1682414Z"
     },
     {
       "country": "ko",
@@ -907,6 +907,14 @@
     },
     {
       "country": "th",
+      "id": "sqhuixVWSVU",
+      "title": "ยกมือ...ขึ้นบ๊าย..บาย | รวมศิลปินคำผุนร่นมมิตร",
+      "url": "https://www.youtube.com/watch?v=sqhuixVWSVU",
+      "count": 4,
+      "lastPlayed": "2026-12-01T12:16:04.3553602Z"
+    },
+    {
+      "country": "th",
       "id": "ZrzwpldDn_I",
       "title": "หนุ่มบาว สาวปาน คาราโอเกะ",
       "url": "https://www.youtube.com/watch?v=ZrzwpldDn_I",
@@ -1067,6 +1075,22 @@
     },
     {
       "country": "th",
+      "id": "CwCWvnb9XpY",
+      "title": "มักบ่าวรุ่นน้อง - ดอกรัก ดวงมาลา [MUSIC VIDEO]",
+      "url": "https://www.youtube.com/watch?v=CwCWvnb9XpY",
+      "count": 3,
+      "lastPlayed": "2026-12-01T12:15:53.4058205Z"
+    },
+    {
+      "country": "th",
+      "id": "K_aGI_3Ku-s",
+      "title": "เสยเตยเวย - สาวแย้ เจติยา [ MV OFFICIAL ]",
+      "url": "https://www.youtube.com/watch?v=K_aGI_3Ku-s",
+      "count": 3,
+      "lastPlayed": "2026-12-01T12:12:46.6699026Z"
+    },
+    {
+      "country": "th",
       "id": "Qu9VwPeijQs",
       "title": "ขีดอันตราย 67 Gb   ออย แสงศิลป์ คาราโอเกะ กีตาร์สด",
       "url": "https://www.youtube.com/watch?v=Qu9VwPeijQs",
@@ -1080,14 +1104,6 @@
       "url": "https://www.youtube.com/watch?v=anltxqgP19I",
       "count": 3,
       "lastPlayed": "2026-11-30T14:49:54.7740830Z"
-    },
-    {
-      "country": "th",
-      "id": "sqhuixVWSVU",
-      "title": "ยกมือ...ขึ้นบ๊าย..บาย | รวมศิลปินคำผุนร่นมมิตร",
-      "url": "https://www.youtube.com/watch?v=sqhuixVWSVU",
-      "count": 3,
-      "lastPlayed": "2026-11-23T12:08:19.4771968Z"
     },
     {
       "country": "th",
@@ -1411,27 +1427,19 @@
     },
     {
       "country": "th",
+      "id": "0iuKt11wfic",
+      "title": "เลี้ยงส่ง - So Cool【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=0iuKt11wfic",
+      "count": 2,
+      "lastPlayed": "2026-12-01T11:50:27.5659280Z"
+    },
+    {
+      "country": "th",
       "id": "CrYMOEXS_kM",
       "title": "รักคนมีเจ้าของ Karaoke - จินตหรา พูนลาภ อาร์สยาม",
       "url": "https://www.youtube.com/watch?v=CrYMOEXS_kM",
       "count": 2,
       "lastPlayed": "2026-12-01T11:23:34.2115687Z"
-    },
-    {
-      "country": "th",
-      "id": "K_aGI_3Ku-s",
-      "title": "เสยเตยเวย - สาวแย้ เจติยา [ MV OFFICIAL ]",
-      "url": "https://www.youtube.com/watch?v=K_aGI_3Ku-s",
-      "count": 2,
-      "lastPlayed": "2026-12-01T11:20:11.8405295Z"
-    },
-    {
-      "country": "th",
-      "id": "CwCWvnb9XpY",
-      "title": "มักบ่าวรุ่นน้อง - ดอกรัก ดวงมาลา [MUSIC VIDEO]",
-      "url": "https://www.youtube.com/watch?v=CwCWvnb9XpY",
-      "count": 2,
-      "lastPlayed": "2026-12-01T11:12:02.7864988Z"
     },
     {
       "country": "th",
@@ -2240,6 +2248,46 @@
       "url": "https://www.youtube.com/watch?v=U7QjtwAajps",
       "count": 2,
       "lastPlayed": "2026-10-24T09:18:02.9289957Z"
+    },
+    {
+      "country": "th",
+      "id": "9nj8wajCMUw",
+      "title": "หนุ่มนาจะหลวย-วิเชียร ซำเหมา",
+      "url": "https://www.youtube.com/watch?v=9nj8wajCMUw",
+      "count": 1,
+      "lastPlayed": "2026-12-01T12:10:06.6717186Z"
+    },
+    {
+      "country": "th",
+      "id": "-rElYEzrrV8",
+      "title": "พบรักที่แม่กลอง ท็อป นรากร   【COVER VERSION】Original : ซีแกรม โตเกียวมิวสิค",
+      "url": "https://www.youtube.com/watch?v=-rElYEzrrV8",
+      "count": 1,
+      "lastPlayed": "2026-12-01T12:04:36.4050531Z"
+    },
+    {
+      "country": "th",
+      "id": "vGf-TNGdjlg",
+      "title": "Yinglee Srijumpol - ขอใจเธอแลกเบอรโทร/Your Heart For My Number (Color Coded Lyrics Thai/Rom/Eng)",
+      "url": "https://www.youtube.com/watch?v=vGf-TNGdjlg",
+      "count": 1,
+      "lastPlayed": "2026-12-01T11:59:41.9879836Z"
+    },
+    {
+      "country": "th",
+      "id": "Ts4P4o_QKms",
+      "title": "หนุ่มนาข้าว สาวนาเกลือ ศรเพชร & น้องนุช พร้อมเนื้อเพลง",
+      "url": "https://www.youtube.com/watch?v=Ts4P4o_QKms",
+      "count": 1,
+      "lastPlayed": "2026-12-01T11:55:16.2947291Z"
+    },
+    {
+      "country": "th",
+      "id": "MA2pFUx02f4",
+      "title": "เพลง วิ่งว่าว ] คำมอด พรขุนเดช official MV",
+      "url": "https://www.youtube.com/watch?v=MA2pFUx02f4",
+      "count": 1,
+      "lastPlayed": "2026-12-01T11:45:20.5508218Z"
     },
     {
       "country": "th",
@@ -4192,14 +4240,6 @@
       "url": "https://www.youtube.com/watch?v=JXI21WGBItA",
       "count": 1,
       "lastPlayed": "2026-11-13T13:12:56.3252581Z"
-    },
-    {
-      "country": "th",
-      "id": "0iuKt11wfic",
-      "title": "เลี้ยงส่ง - So Cool【OFFICIAL MV】",
-      "url": "https://www.youtube.com/watch?v=0iuKt11wfic",
-      "count": 1,
-      "lastPlayed": "2026-11-13T13:06:09.1375199Z"
     },
     {
       "country": "th",
