@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-02T16:19:34.867Z",
+  "updatedAt": "2026-12-03T16:48:19.230Z",
   "countries": [
     "ko"
   ],
@@ -120,6 +120,30 @@
     },
     {
       "country": "ko",
+      "id": "JzIT15DkZyI",
+      "title": "[MV] 허각 임한별 이무진 이진성(먼데이 키즈)  김희재 #안녕 '오래된 노래' | SBS '더 리슨: 너와 함께한 시간'",
+      "url": "https://www.youtube.com/watch?v=JzIT15DkZyI",
+      "count": 5,
+      "lastPlayed": "2026-12-03T15:53:32.4379813Z"
+    },
+    {
+      "country": "ko",
+      "id": "_ZBriA4KWd0",
+      "title": "부활 - Jill's Theme",
+      "url": "https://www.youtube.com/watch?v=_ZBriA4KWd0",
+      "count": 5,
+      "lastPlayed": "2026-12-03T15:46:57.8776304Z"
+    },
+    {
+      "country": "ko",
+      "id": "q_gwN9xgw-0",
+      "title": "[죽기 전에 한번은 들어야 할 노래] 가을 우체국 앞에서 - 윤도현 (1994, 가사포함) In front of the post office in autumn",
+      "url": "https://www.youtube.com/watch?v=q_gwN9xgw-0",
+      "count": 5,
+      "lastPlayed": "2026-12-03T15:42:36.6323558Z"
+    },
+    {
+      "country": "ko",
       "id": "rsnm_qSPivg",
       "title": "[ROCK] 김수철 - 별리",
       "url": "https://www.youtube.com/watch?v=rsnm_qSPivg",
@@ -136,35 +160,11 @@
     },
     {
       "country": "ko",
-      "id": "q_gwN9xgw-0",
-      "title": "[죽기 전에 한번은 들어야 할 노래] 가을 우체국 앞에서 - 윤도현 (1994, 가사포함) In front of the post office in autumn",
-      "url": "https://www.youtube.com/watch?v=q_gwN9xgw-0",
-      "count": 4,
-      "lastPlayed": "2026-11-22T14:51:06.5885349Z"
-    },
-    {
-      "country": "ko",
       "id": "sp3gSwWEsbI",
       "title": "장사익 - 봄날은 간다 [가요무대/Music Stage] | KBS 240916 방송",
       "url": "https://www.youtube.com/watch?v=sp3gSwWEsbI",
       "count": 4,
       "lastPlayed": "2026-11-21T14:23:51.1327507Z"
-    },
-    {
-      "country": "ko",
-      "id": "JzIT15DkZyI",
-      "title": "[MV] 허각 임한별 이무진 이진성(먼데이 키즈)  김희재 #안녕 '오래된 노래' | SBS '더 리슨: 너와 함께한 시간'",
-      "url": "https://www.youtube.com/watch?v=JzIT15DkZyI",
-      "count": 4,
-      "lastPlayed": "2026-11-19T05:03:59.7277353Z"
-    },
-    {
-      "country": "ko",
-      "id": "_ZBriA4KWd0",
-      "title": "부활 - Jill's Theme",
-      "url": "https://www.youtube.com/watch?v=_ZBriA4KWd0",
-      "count": 4,
-      "lastPlayed": "2026-11-19T04:57:24.0630360Z"
     },
     {
       "country": "ko",
@@ -301,6 +301,62 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "7ghSmGJV_L8",
+      "title": "[클린버전] 김용빈 - 오늘 같은 밤 🎖️금타는 금요일 39화🎖️ TV CHOSUN 260918 방송",
+      "url": "https://www.youtube.com/watch?v=7ghSmGJV_L8",
+      "count": 1,
+      "lastPlayed": "2026-12-03T15:17:29.9175928Z"
+    },
+    {
+      "country": "ko",
+      "id": "bdnG1JlY8pM",
+      "title": "오늘 같은 밤, 이광조 [가요무대/Music Stage] 20200203",
+      "url": "https://www.youtube.com/watch?v=bdnG1JlY8pM",
+      "count": 1,
+      "lastPlayed": "2026-12-03T15:14:53.4318445Z"
+    },
+    {
+      "country": "ko",
+      "id": "DocLxx1IfMo",
+      "title": "그대 그리고 나 | 이 기타와 이 목소리... 정말 소름입니다, 한 번 들으면 잊을 수 없는 명곡 (원곡 소리새)",
+      "url": "https://www.youtube.com/watch?v=DocLxx1IfMo",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:17:02.7450308Z"
+    },
+    {
+      "country": "ko",
+      "id": "oxkm4xw4swA",
+      "title": "그대 그리고 나 - 소리새 1988",
+      "url": "https://www.youtube.com/watch?v=oxkm4xw4swA",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:12:53.2690518Z"
+    },
+    {
+      "country": "ko",
+      "id": "0aiPet3Wvu0",
+      "title": "그대 그리고 나 💜 소리새, 자막수록 (HD With Lyrics)🌴🌿🍒🌻🍓",
+      "url": "https://www.youtube.com/watch?v=0aiPet3Wvu0",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:08:46.5360823Z"
+    },
+    {
+      "country": "ko",
+      "id": "SYkB8XZPKo0",
+      "title": "변태 테란을 뚫기 위한 막가파(?) 인피쉰의 정면 대결ㅋㅋㅋㅋ 뚫느냐 뚫리느냐 과연?!",
+      "url": "https://www.youtube.com/watch?v=SYkB8XZPKo0",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:08:03.8085917Z"
+    },
+    {
+      "country": "ko",
+      "id": "eKggx4xLL0A",
+      "title": "소리새의〈그대 그리고 나〉를 진한 블루스로 부르면… 이런 느낌입니다",
+      "url": "https://www.youtube.com/watch?v=eKggx4xLL0A",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:03:00.2343409Z"
     },
     {
       "country": "ko",

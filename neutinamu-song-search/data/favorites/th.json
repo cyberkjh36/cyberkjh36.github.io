@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-02T16:19:34.867Z",
+  "updatedAt": "2026-12-03T16:48:19.230Z",
   "countries": [
     "th"
   ],
@@ -29,6 +29,14 @@
       "url": "https://www.youtube.com/watch?v=Qqf31osNksc",
       "count": 11,
       "lastPlayed": "2026-11-25T10:41:26.0945603Z"
+    },
+    {
+      "country": "th",
+      "id": "tq078son2LA",
+      "title": "อะไรก็ยอม - เสก โลโซ | Live From Kimleng Audio",
+      "url": "https://www.youtube.com/watch?v=tq078son2LA",
+      "count": 9,
+      "lastPlayed": "2026-12-03T13:38:55.1623673Z"
     },
     {
       "country": "th",
@@ -72,14 +80,6 @@
     },
     {
       "country": "th",
-      "id": "tq078son2LA",
-      "title": "อะไรก็ยอม - เสก โลโซ | Live From Kimleng Audio",
-      "url": "https://www.youtube.com/watch?v=tq078son2LA",
-      "count": 8,
-      "lastPlayed": "2026-11-23T09:26:46.8248515Z"
-    },
-    {
-      "country": "th",
       "id": "Up_W7ro-eY8",
       "title": "รอเมียพี่เผลอ - เฉลิมพล มาลาคำ [KARAOKE Version] เสียงมาสเตอร์",
       "url": "https://www.youtube.com/watch?v=Up_W7ro-eY8",
@@ -104,6 +104,14 @@
     },
     {
       "country": "th",
+      "id": "cXhNtHQoNrY",
+      "title": "คาราโอเกะ อ้ายจนทนได้บ่ - มนต์แคน แก่นคูน [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=cXhNtHQoNrY",
+      "count": 7,
+      "lastPlayed": "2026-12-03T14:15:03.0204683Z"
+    },
+    {
+      "country": "th",
       "id": "53Ac6dvQN_Y",
       "title": "คาราโอเกะ ซมซาน (Som-Sarn) - LOSO [ Original Karaoke ]",
       "url": "https://www.youtube.com/watch?v=53Ac6dvQN_Y",
@@ -120,19 +128,27 @@
     },
     {
       "country": "th",
+      "id": "bjbRucVccWw",
+      "title": "คาราโอเกะ ไปถอนคำสาบาน - ศร สินชัย, ดอกอ้อ ทุ่งทอง, ก้านตอง ทุ่งเงิน [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=bjbRucVccWw",
+      "count": 6,
+      "lastPlayed": "2026-12-03T14:20:41.7603768Z"
+    },
+    {
+      "country": "th",
+      "id": "-KoJC4hbsLU",
+      "title": "เต้ยสั่งลา คาราโอเกะ - ธีร์ ทีเร็กซ์",
+      "url": "https://www.youtube.com/watch?v=-KoJC4hbsLU",
+      "count": 6,
+      "lastPlayed": "2026-12-03T14:02:52.2626724Z"
+    },
+    {
+      "country": "th",
       "id": "w9sXX84qaEY",
       "title": "มานะ - คณะเอวีรูม (Live session) | Original : พงษ์สิทธิ์ คำภีร์ 4K",
       "url": "https://www.youtube.com/watch?v=w9sXX84qaEY",
       "count": 6,
       "lastPlayed": "2026-12-02T14:23:37.6777205Z"
-    },
-    {
-      "country": "th",
-      "id": "cXhNtHQoNrY",
-      "title": "คาราโอเกะ อ้ายจนทนได้บ่ - มนต์แคน แก่นคูน [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=cXhNtHQoNrY",
-      "count": 6,
-      "lastPlayed": "2026-12-02T13:59:35.4569278Z"
     },
     {
       "country": "th",
@@ -192,19 +208,19 @@
     },
     {
       "country": "th",
-      "id": "-KoJC4hbsLU",
-      "title": "เต้ยสั่งลา คาราโอเกะ - ธีร์ ทีเร็กซ์",
-      "url": "https://www.youtube.com/watch?v=-KoJC4hbsLU",
+      "id": "Qu9VwPeijQs",
+      "title": "ขีดอันตราย 67 Gb   ออย แสงศิลป์ คาราโอเกะ กีตาร์สด",
+      "url": "https://www.youtube.com/watch?v=Qu9VwPeijQs",
       "count": 5,
-      "lastPlayed": "2026-11-30T15:24:29.5729349Z"
+      "lastPlayed": "2026-12-03T14:21:33.2440997Z"
     },
     {
       "country": "th",
-      "id": "bjbRucVccWw",
-      "title": "คาราโอเกะ ไปถอนคำสาบาน - ศร สินชัย, ดอกอ้อ ทุ่งทอง, ก้านตอง ทุ่งเงิน [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=bjbRucVccWw",
+      "id": "SRofz3YFkTg",
+      "title": "บุญบั้งไฟเดือนหก คาราโอเกะ (สัญญาเดือนหก) โจอี้ ภูวาศิษฐ์",
+      "url": "https://www.youtube.com/watch?v=SRofz3YFkTg",
       "count": 5,
-      "lastPlayed": "2026-11-30T15:06:29.3867254Z"
+      "lastPlayed": "2026-12-03T14:21:21.2818161Z"
     },
     {
       "country": "th",
@@ -264,6 +280,30 @@
     },
     {
       "country": "th",
+      "id": "anltxqgP19I",
+      "title": "คาราโอเกะ อะไรก็ยอม (Arai-Gaw-Yaum) - LOSO [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=anltxqgP19I",
+      "count": 4,
+      "lastPlayed": "2026-12-03T15:16:02.7570000Z"
+    },
+    {
+      "country": "th",
+      "id": "P5G3M75rSEM",
+      "title": "คาราโอเกะ สาวกันตรึม - ไผ่ พงศธร [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=P5G3M75rSEM",
+      "count": 4,
+      "lastPlayed": "2026-12-03T14:28:16.8760984Z"
+    },
+    {
+      "country": "th",
+      "id": "ZjZKa5ycdeM",
+      "title": "ปราณี คาราโอเกะ - จ่าหลอย เฮนรี่ฯ",
+      "url": "https://www.youtube.com/watch?v=ZjZKa5ycdeM",
+      "count": 4,
+      "lastPlayed": "2026-12-03T14:21:26.3152853Z"
+    },
+    {
+      "country": "th",
       "id": "4RbFMwxn94A",
       "title": "บุญบั้งไฟเดือนหก - โจอี้ ภูวศิษฐ์ (เนื้อเพลง)",
       "url": "https://www.youtube.com/watch?v=4RbFMwxn94A",
@@ -301,14 +341,6 @@
       "url": "https://www.youtube.com/watch?v=Bvinf-Mn4L8",
       "count": 4,
       "lastPlayed": "2026-11-19T15:13:22.7045719Z"
-    },
-    {
-      "country": "th",
-      "id": "SRofz3YFkTg",
-      "title": "บุญบั้งไฟเดือนหก คาราโอเกะ (สัญญาเดือนหก) โจอี้ ภูวาศิษฐ์",
-      "url": "https://www.youtube.com/watch?v=SRofz3YFkTg",
-      "count": 4,
-      "lastPlayed": "2026-11-19T15:02:34.1588600Z"
     },
     {
       "country": "th",
@@ -456,22 +488,6 @@
     },
     {
       "country": "th",
-      "id": "Qu9VwPeijQs",
-      "title": "ขีดอันตราย 67 Gb   ออย แสงศิลป์ คาราโอเกะ กีตาร์สด",
-      "url": "https://www.youtube.com/watch?v=Qu9VwPeijQs",
-      "count": 3,
-      "lastPlayed": "2026-11-30T15:02:20.0279184Z"
-    },
-    {
-      "country": "th",
-      "id": "anltxqgP19I",
-      "title": "คาราโอเกะ อะไรก็ยอม (Arai-Gaw-Yaum) - LOSO [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=anltxqgP19I",
-      "count": 3,
-      "lastPlayed": "2026-11-30T14:49:54.7740830Z"
-    },
-    {
-      "country": "th",
       "id": "5ZleaanG8mk",
       "title": "คาราโอเกะ เล่นของสูง (Len-Kaung-Soong) - BIG ASS [ Original Karaoke ]",
       "url": "https://www.youtube.com/watch?v=5ZleaanG8mk",
@@ -544,14 +560,6 @@
     },
     {
       "country": "th",
-      "id": "P5G3M75rSEM",
-      "title": "คาราโอเกะ สาวกันตรึม - ไผ่ พงศธร [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=P5G3M75rSEM",
-      "count": 3,
-      "lastPlayed": "2026-11-17T13:26:51.4508193Z"
-    },
-    {
-      "country": "th",
       "id": "jDXJxu4lX84",
       "title": "ชายอิสระ คาราโอเกะ - รถแห่พรชัย ออดิโอ",
       "url": "https://www.youtube.com/watch?v=jDXJxu4lX84",
@@ -613,14 +621,6 @@
       "url": "https://www.youtube.com/watch?v=5LOsfUuDSLg",
       "count": 3,
       "lastPlayed": "2026-11-13T15:06:13.1729116Z"
-    },
-    {
-      "country": "th",
-      "id": "ZjZKa5ycdeM",
-      "title": "ปราณี คาราโอเกะ - จ่าหลอย เฮนรี่ฯ",
-      "url": "https://www.youtube.com/watch?v=ZjZKa5ycdeM",
-      "count": 3,
-      "lastPlayed": "2026-11-13T14:59:10.3015610Z"
     },
     {
       "country": "th",
@@ -765,6 +765,14 @@
       "url": "https://www.youtube.com/watch?v=aWjz_-RKbc4",
       "count": 3,
       "lastPlayed": "2026-10-24T12:31:43.4833646Z"
+    },
+    {
+      "country": "th",
+      "id": "oYR0iL_wc1o",
+      "title": "คาราโอเกะ เอาที่สบายใจ - ไผ่ พงศธร [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=oYR0iL_wc1o",
+      "count": 2,
+      "lastPlayed": "2026-12-03T14:21:41.7614020Z"
     },
     {
       "country": "th",
@@ -1677,6 +1685,110 @@
       "url": "https://www.youtube.com/watch?v=U7QjtwAajps",
       "count": 2,
       "lastPlayed": "2026-10-24T09:18:02.9289957Z"
+    },
+    {
+      "country": "th",
+      "id": "lWhygAYsPrc",
+      "title": "YOUNGOHM - ใจฉันตามเธอไป (Official Lyric Video)",
+      "url": "https://www.youtube.com/watch?v=lWhygAYsPrc",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:56:43.0927733Z"
+    },
+    {
+      "country": "th",
+      "id": "Rj2iemP05B8",
+      "title": "YOUNGOHM - เจิดจรัส (Official Video)",
+      "url": "https://www.youtube.com/watch?v=Rj2iemP05B8",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:51:32.2019622Z"
+    },
+    {
+      "country": "th",
+      "id": "RbQ40oF-VP0",
+      "title": "คนทางนั้น [ Miss You ] GiFT My Project (official audio)",
+      "url": "https://www.youtube.com/watch?v=RbQ40oF-VP0",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:46:52.5218876Z"
+    },
+    {
+      "country": "th",
+      "id": "COXek4fAmws",
+      "title": "วิญญาณ พงษ์สิทธิ์ คำภีร์",
+      "url": "https://www.youtube.com/watch?v=COXek4fAmws",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:41:15.3456010Z"
+    },
+    {
+      "country": "th",
+      "id": "HQkZjn_hLAM",
+      "title": "ทำได้เพียง - 25 Hours",
+      "url": "https://www.youtube.com/watch?v=HQkZjn_hLAM",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:35:48.9677793Z"
+    },
+    {
+      "country": "th",
+      "id": "x1BlBlLiY68",
+      "title": "JAMES - ก่อนที่ฝนจะมา Feat. K.AGLET ( Prod.SLOWVXNZ ) [ OFFICIAL VISUALIZER ]",
+      "url": "https://www.youtube.com/watch?v=x1BlBlLiY68",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:31:31.9041202Z"
+    },
+    {
+      "country": "th",
+      "id": "EBb-tNQGPos",
+      "title": "ปลายฟ้า คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=EBb-tNQGPos",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:09:44.9696754Z"
+    },
+    {
+      "country": "th",
+      "id": "1vIxLcmTLaw",
+      "title": "ปลายฟ้า 【คีย์ผู้หญิง】【คาราโอเกะ】เบิ้ล ปทุมราช x แมน ภิสิทธิ์พงษ์",
+      "url": "https://www.youtube.com/watch?v=1vIxLcmTLaw",
+      "count": 1,
+      "lastPlayed": "2026-12-03T14:08:18.4163398Z"
+    },
+    {
+      "country": "th",
+      "id": "LTKrsKb5m-Q",
+      "title": "ตรงเส้นขอบฟ้า",
+      "url": "https://www.youtube.com/watch?v=LTKrsKb5m-Q",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:55:08.1527124Z"
+    },
+    {
+      "country": "th",
+      "id": "fgRx1ZnKRPg",
+      "title": "พงษ์สิทธิ์ คำภีร์ - บ้าน【Official Audio】",
+      "url": "https://www.youtube.com/watch?v=fgRx1ZnKRPg",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:49:41.0790646Z"
+    },
+    {
+      "country": "th",
+      "id": "RgKAFK5djSk",
+      "title": "Wiz Khalifa - See You Again ft. Charlie Puth [Official Video] Furious 7 Soundtrack",
+      "url": "https://www.youtube.com/watch?v=RgKAFK5djSk",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:45:34.3842110Z"
+    },
+    {
+      "country": "th",
+      "id": "D5dZLV5l7A8",
+      "title": "#มาแรงในtiktok ( หมดแรงรัก ) Remix - กล้วย อาร์สยาม",
+      "url": "https://www.youtube.com/watch?v=D5dZLV5l7A8",
+      "count": 1,
+      "lastPlayed": "2026-12-03T13:19:28.2510000Z"
+    },
+    {
+      "country": "th",
+      "id": "jeW9Pzdk1bc",
+      "title": "คู่ซ้อน - เคย์ ต้นน้ำชี X ปุ๋ย นภัส : พนมรุ้ง เรคคอร์ด【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=jeW9Pzdk1bc",
+      "count": 1,
+      "lastPlayed": "2026-12-03T11:08:58.5704702Z"
     },
     {
       "country": "th",
@@ -4237,14 +4349,6 @@
       "url": "https://www.youtube.com/watch?v=Oh_MAGaxPKE",
       "count": 1,
       "lastPlayed": "2026-11-10T16:34:34.4692918Z"
-    },
-    {
-      "country": "th",
-      "id": "oYR0iL_wc1o",
-      "title": "คาราโอเกะ เอาที่สบายใจ - ไผ่ พงศธร [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=oYR0iL_wc1o",
-      "count": 1,
-      "lastPlayed": "2026-11-10T16:26:29.1546600Z"
     },
     {
       "country": "th",
