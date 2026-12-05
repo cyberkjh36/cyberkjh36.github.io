@@ -1,11 +1,19 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-04T16:47:03.418Z",
+  "updatedAt": "2026-12-05T13:52:02.066Z",
   "countries": [
     "fil"
   ],
   "rows": [
+    {
+      "country": "fil",
+      "id": "m8CEEkqQiiY",
+      "title": "The Cranberries - Zombie (Karaoke Version)",
+      "url": "https://www.youtube.com/watch?v=m8CEEkqQiiY",
+      "count": 4,
+      "lastPlayed": "2026-12-05T13:04:38.2318448Z"
+    },
     {
       "country": "fil",
       "id": "7n0YrX1mXjQ",
@@ -16,11 +24,11 @@
     },
     {
       "country": "fil",
-      "id": "m8CEEkqQiiY",
-      "title": "The Cranberries - Zombie (Karaoke Version)",
-      "url": "https://www.youtube.com/watch?v=m8CEEkqQiiY",
+      "id": "9sVKwwSvvLw",
+      "title": "Lady Gaga - Always Remember Us This Way (Karaoke Version)",
+      "url": "https://www.youtube.com/watch?v=9sVKwwSvvLw",
       "count": 3,
-      "lastPlayed": "2026-11-18T13:08:53.3657676Z"
+      "lastPlayed": "2026-12-05T12:54:38.4269647Z"
     },
     {
       "country": "fil",
@@ -48,14 +56,6 @@
     },
     {
       "country": "fil",
-      "id": "9sVKwwSvvLw",
-      "title": "Lady Gaga - Always Remember Us This Way (Karaoke Version)",
-      "url": "https://www.youtube.com/watch?v=9sVKwwSvvLw",
-      "count": 2,
-      "lastPlayed": "2026-10-24T10:54:16.3774219Z"
-    },
-    {
-      "country": "fil",
       "id": "aYNBr5T_Rwc",
       "title": "เด๋อเดี่ยวด่าง  แดนซ์มันๆ",
       "url": "https://www.youtube.com/watch?v=aYNBr5T_Rwc",
@@ -69,6 +69,62 @@
       "url": "https://www.youtube.com/watch?v=UJzU_Q8xo_U",
       "count": 2,
       "lastPlayed": "2026-10-24T07:27:18.6734635Z"
+    },
+    {
+      "country": "fil",
+      "id": "VMorcGY_0Ws",
+      "title": "Sexbomb Girls - The Spageti Song (feat. Joey De Leon) [Lyric Video]",
+      "url": "https://www.youtube.com/watch?v=VMorcGY_0Ws",
+      "count": 1,
+      "lastPlayed": "2026-12-05T13:49:26.6797334Z"
+    },
+    {
+      "country": "fil",
+      "id": "mcoQM9vZFZY",
+      "title": "ITAKTAK MO - Karaoke version in the style of JOEY DE LEON",
+      "url": "https://www.youtube.com/watch?v=mcoQM9vZFZY",
+      "count": 1,
+      "lastPlayed": "2026-12-05T13:45:12.1719705Z"
+    },
+    {
+      "country": "fil",
+      "id": "qs-ip7p3tUg",
+      "title": "Do I Have To Cry For You - Nick Carter (Karaoke Version)",
+      "url": "https://www.youtube.com/watch?v=qs-ip7p3tUg",
+      "count": 1,
+      "lastPlayed": "2026-12-05T13:36:24.0612353Z"
+    },
+    {
+      "country": "fil",
+      "id": "bhUe11gw23I",
+      "title": "Rihanna - Unfaithful (Karaoke Version)",
+      "url": "https://www.youtube.com/watch?v=bhUe11gw23I",
+      "count": 1,
+      "lastPlayed": "2026-12-05T13:31:23.0793455Z"
+    },
+    {
+      "country": "fil",
+      "id": "B3O1OlTWXSA",
+      "title": "Rolling in The Deep - Adele (Karaoke Songs With Lyrics - Original Key)",
+      "url": "https://www.youtube.com/watch?v=B3O1OlTWXSA",
+      "count": 1,
+      "lastPlayed": "2026-12-05T12:58:39.4063311Z"
+    },
+    {
+      "country": "fil",
+      "id": "P4ApYxP0kos",
+      "title": "YOU'LL BE SAFE HERE - Rivermaya (HD Karaoke)",
+      "url": "https://www.youtube.com/watch?v=P4ApYxP0kos",
+      "count": 1,
+      "lastPlayed": "2026-12-05T12:42:02.2884962Z"
+    },
+    {
+      "country": "fil",
+      "id": "GUvK2YLh98o",
+      "title": "Keane - Somewhere Only We Know (Piano Karaoke)",
+      "url": "https://www.youtube.com/watch?v=GUvK2YLh98o",
+      "count": 1,
+      "lastPlayed": "2026-12-05T12:30:36.2832200Z"
     },
     {
       "country": "fil",

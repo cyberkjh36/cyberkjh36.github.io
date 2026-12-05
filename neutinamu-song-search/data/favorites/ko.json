@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-04T16:47:03.418Z",
+  "updatedAt": "2026-12-05T13:52:02.066Z",
   "countries": [
     "ko"
   ],
@@ -301,6 +301,14 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "VmSQEfaT9fA",
+      "title": "karaoke/thaisub : lim chang jung (임창정) - a glass of soju (소주한잔)",
+      "url": "https://www.youtube.com/watch?v=VmSQEfaT9fA",
+      "count": 1,
+      "lastPlayed": "2026-12-05T12:36:39.4559859Z"
     },
     {
       "country": "ko",
