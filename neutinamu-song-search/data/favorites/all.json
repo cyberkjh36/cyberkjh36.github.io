@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-05T17:46:05.881Z",
+  "updatedAt": "2026-12-06T09:22:44.094Z",
   "countries": [
     "ko",
     "th",
@@ -70,8 +70,8 @@
       "id": "uqfF_qv477k",
       "title": "BTS (방탄소년단) 'Body to Body' (Color Coded Lyrics)",
       "url": "https://www.youtube.com/watch?v=uqfF_qv477k",
-      "count": 8,
-      "lastPlayed": "2026-11-18T11:09:42.9688321Z"
+      "count": 9,
+      "lastPlayed": "2026-12-06T09:22:23.4674819Z"
     },
     {
       "country": "ko",
@@ -312,6 +312,14 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "ebxzxo_q89Y",
+      "title": "F.HERO Ft. ก้านตอง ทุ่งเงิน x SARAN - กุหลาบ (KULARB) [OFFICIAL VISUALIZER]",
+      "url": "https://www.youtube.com/watch?v=ebxzxo_q89Y",
+      "count": 1,
+      "lastPlayed": "2026-12-06T09:18:26.5166056Z"
     },
     {
       "country": "ko",
