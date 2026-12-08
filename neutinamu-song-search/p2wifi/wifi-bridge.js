@@ -69,7 +69,33 @@ Promise.all([import('./wifi-client.mjs?v=1.4.17'),import('./room-connection.mjs?
   () => { client.call('soundWarm').catch(()=>{}); }
  );
  let closeAfterJoin=false;
+ function showMeal(target){
+  const panel=document.querySelector('.native-connection');
+  if(!panel)return;
+  let link=document.getElementById('p2-dining');
+  const params=new URLSearchParams();
+  if(/^[0-9]{8}$/.test(target?.room||'')){
+   params.set('code',target.room);
+   if(target.room===code && label)params.set('label',label);
+   if(target.room===code && ticket!=null)params.set('ticket',ticket);
+  }
+  else if(/^[5-8]$/.test(target?.label||'')){
+   params.set('label',target.label);
+   if(target.ticket!=null)params.set('ticket',target.ticket);
+  }else{link?.remove();return}
+  if(!link){
+   link=document.createElement('a');
+   link.id='p2-dining';
+   link.referrerPolicy='no-referrer';
+   link.textContent='🍽️  음식·음료 주문   /   Order';
+   link.style.cssText='display:flex;align-items:center;justify-content:center;grid-column:1/-1;box-sizing:border-box;width:100%;min-height:48px;padding:10px 12px;border-radius:14px;background:#ffb456;color:#271707;font-size:17px;font-weight:800;line-height:1.4;text-align:center;text-decoration:none';
+   panel.append(link);
+  }
+  const url='https://world-karaoke-connect.almondjoy11.chatgpt.site/order?from=p2#'+params;
+  if(link.href!==url)link.href=url;
+ }
  function paint(){
+  if(!managerMode)showMeal(connection.target);
   const d=client.data,s=d?.state||{},ready=connection.ready,waiting=!!connection.target&&!ready;
   managerUi?.render(ready,exactInProgress || checkingPause || client.sending);
   updateSound(ready, s.soundControls === true, exactInProgress || checkingPause || client.busy || !!s.busy, ready ? client.room+'/'+d.session : '');
@@ -118,7 +144,7 @@ Promise.all([import('./wifi-client.mjs?v=1.4.17'),import('./room-connection.mjs?
  function showHelp(){
   if(managerUi){managerUi.focus();if(connection.target)connection.wake();return;}
   statusText='';connection.message='';
-  if(printed){connection.start({label,ticket});return;}
+  if(printed){connection.start({label,ticket});paint();return;}
   const modal=$('wifiConnection');
   if(!modal.open){if(typeof modal.showModal==='function')modal.showModal();else modal.setAttribute('open','');}
   let previous='';try{previous=storage.getItem('p2wifi-last-room')||'';}catch{}
@@ -189,7 +215,7 @@ Promise.all([import('./wifi-client.mjs?v=1.4.17'),import('./room-connection.mjs?
  if(!managerMode){
   const dialog=document.createElement('dialog');dialog.id='wifiConnection';dialog.innerHTML='<form id="wifiJoin"><h2>내 방 P2 연결</h2><p>PC의 <b>휴대폰 리모컨 QR</b>에 나온 전용 연결번호를 입력하세요.</p><label for="wifiRoom">연결번호 8자리</label><input id="wifiRoom" inputmode="numeric" autocomplete="off" pattern="[0-9]{8}" maxlength="8" required placeholder="00000000"><p id="wifiJoinState" role="status"></p><button id="wifiJoinButton" type="submit">이 방에 연결</button><button id="wifiClose" type="button">닫기</button></form><details><summary>연결 도움말 · 진단</summary><p>① PC에서 ‘반주기 찾기’ → 사용할 P2 선택 → 연결합니다.<br>② 반주기의 연결 승인을 확인합니다.<br>③ PC의 ‘휴대폰 리모컨 QR’을 스캔하거나 위에 8자리를 입력합니다.</p><p>주변 반주기 검색·Wi-Fi Direct 연결·암호 설정은 PC에서 진행합니다. PC의 인터넷 연결도 유지해 주세요. 기존 월드유튜브 연결번호와 구분됩니다.</p><button type="button" id="wifiDiagnostic">진단 내용 복사</button><p id="wifiDiagnosticResult"></p></details>';
   document.body.append(dialog);$('wifiClose').onclick=()=>closeJoin();dialog.onclick=e=>{if(e.target===dialog)closeJoin();};
-  $('wifiJoin').onsubmit=e=>{e.preventDefault();if(client.busy)return;const room=$('wifiRoom').value.trim();if(!/^\d{8}$/.test(room))return;statusText='';closeAfterJoin=true;connection.start({room});};
+  $('wifiJoin').onsubmit=e=>{e.preventDefault();if(client.busy)return;const room=$('wifiRoom').value.trim();if(!/^\d{8}$/.test(room))return;statusText='';closeAfterJoin=true;connection.start({room});paint();};
  }
  $('wifiDiagnostic').onclick=async()=>{const d=client.data;const info='느티나무 P2 웹 리모컨 1.4.16\nPC_ONLINE='+!!d?.online+'\nP2_CONNECTED='+!!d?.state?.connected+'\nQUEUE_VALID='+!!d?.state?.queue?.valid+'\nMESSAGE='+($('nativeStatus')?.textContent||statusText||d?.state?.message||'연결 전');try{await navigator.clipboard.writeText(info);$('wifiDiagnosticResult').textContent='진단 내용을 복사했습니다.';}catch{$('wifiDiagnosticResult').textContent=info;}};
  const input=document.createElement('input');input.type='file';input.accept='.csv,text/csv';input.id='wifiImport';input.hidden=true;input.onchange=async()=>{try{const file=input.files[0];if(!file)return;if(file.size>20000000)throw Error('20MB 이하의 CSV 파일을 선택해 주세요.');await window.onP2NativeImport?.(await file.text(),'');}catch(e){window.onP2NativeImport?.('',e.message);}finally{input.value='';}};document.body.append(input);
@@ -220,6 +246,7 @@ Promise.all([import('./wifi-client.mjs?v=1.4.17'),import('./room-connection.mjs?
    if(code !== null) statusText='QR의 연결번호를 읽을 수 없습니다. 해당 방의 QR을 다시 찍어 주세요.';
    paint();
  }
+ if(!managerMode)showMeal(connection.target);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)connection.suspend();else connection.wake();});
  window.addEventListener('pagehide',()=>connection.suspend());
  window.addEventListener('pageshow',()=>connection.wake());
