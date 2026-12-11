@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-10T08:08:55.353Z",
+  "updatedAt": "2026-12-10T17:16:06.095Z",
   "countries": [
     "ko"
   ],
@@ -301,6 +301,22 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "0iXj7Zkb3Ik",
+      "title": "แคนฮ้างนางฟ้า - กู่แคน Ft. ก้อง ห้วยไร่ [Official Music Video]",
+      "url": "https://www.youtube.com/watch?v=0iXj7Zkb3Ik",
+      "count": 1,
+      "lastPlayed": "2026-12-10T12:29:54.0743823Z"
+    },
+    {
+      "country": "ko",
+      "id": "qiHJFh-Ujhk",
+      "title": "[TJ노래방 / 남자키] 사랑안해 - 백지영 / TJ Karaoke",
+      "url": "https://www.youtube.com/watch?v=qiHJFh-Ujhk",
+      "count": 1,
+      "lastPlayed": "2026-12-10T12:06:59.9607261Z"
     },
     {
       "country": "ko",
