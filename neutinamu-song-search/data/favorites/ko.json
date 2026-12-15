@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-11T18:42:14.273Z",
+  "updatedAt": "2026-12-14T18:50:52.579Z",
   "countries": [
     "ko"
   ],
@@ -216,6 +216,14 @@
     },
     {
       "country": "ko",
+      "id": "ebxzxo_q89Y",
+      "title": "F.HERO Ft. ก้านตอง ทุ่งเงิน x SARAN - กุหลาบ (KULARB) [OFFICIAL VISUALIZER]",
+      "url": "https://www.youtube.com/watch?v=ebxzxo_q89Y",
+      "count": 2,
+      "lastPlayed": "2026-12-14T15:02:12.4041719Z"
+    },
+    {
+      "country": "ko",
       "id": "R05FtOb5Hz8",
       "title": "[Lyrics Video] Seung-Chul Lee(이승철) - The western sky(서쪽 하늘)",
       "url": "https://www.youtube.com/watch?v=R05FtOb5Hz8",
@@ -317,14 +325,6 @@
       "url": "https://www.youtube.com/watch?v=qiHJFh-Ujhk",
       "count": 1,
       "lastPlayed": "2026-12-10T12:06:59.9607261Z"
-    },
-    {
-      "country": "ko",
-      "id": "ebxzxo_q89Y",
-      "title": "F.HERO Ft. ก้านตอง ทุ่งเงิน x SARAN - กุหลาบ (KULARB) [OFFICIAL VISUALIZER]",
-      "url": "https://www.youtube.com/watch?v=ebxzxo_q89Y",
-      "count": 1,
-      "lastPlayed": "2026-12-06T09:18:26.5166056Z"
     },
     {
       "country": "ko",
