@@ -8,13 +8,15 @@ const voiceStates = {
   processing: '말씀하신 내용을 확인하고 있어요…'
 };
 const voiceErrors = {
-  'not-allowed': '이 사이트의 마이크·음성 인식 권한을 허용한 뒤 다시 눌러 주세요.',
+  'not-allowed': '브라우저의 사이트 설정에서 마이크를 허용해 주세요. 휴대폰 설정에서도 Chrome 또는 사용 중인 브라우저의 마이크 권한을 확인한 뒤 다시 시도해 주세요.',
   'service-not-allowed': '브라우저에서 음성 인식을 허용해 주세요. 키보드의 마이크로도 입력할 수 있어요.',
   'audio-capture': '마이크를 열 수 없어요. 다른 앱의 마이크 사용을 마치고 다시 눌러 주세요.',
   'no-speech': '인식하지 못했습니다. 다시 말씀해 주세요.',
   network: '음성 인식 서비스에 연결하지 못했어요. 인터넷 연결을 확인해 주세요.',
   timeout: '음성 인식이 응답하지 않아요. 권한을 확인하고 다시 눌러 주세요.',
-  unsupported: '이 브라우저에서는 음성 인식을 사용할 수 없어요. 글자로 검색을 누르고 키보드의 마이크로 입력해 주세요.'
+  unsupported: '이 브라우저에서는 음성 인식을 사용할 수 없어요. 글자로 검색을 누르고 키보드의 마이크로 입력해 주세요.',
+  'insecure-context': '마이크를 사용하려면 보안 연결(https)이 필요해요. 방의 QR을 다시 스캔해 Chrome 또는 Safari에서 열어 주세요.',
+  'permission-timeout': '마이크 권한 확인이 끝나지 않았거나 음성 인식 서비스가 응답하지 않아요. 권한을 확인한 뒤 다시 시도해 주세요.'
 };
 
 function setVoiceState(phase, error) {
@@ -100,6 +102,7 @@ function startVoice() {
     if (active() && !audioEnded && dialog.dataset.phase === 'hearing') setVoiceState('listening');
   }
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (window.isSecureContext === false) { fail('insecure-context'); return; }
   if (!Recognition) { fail('unsupported'); return; }
   try {
     const rec = session.rec = new Recognition();
@@ -131,7 +134,9 @@ function startVoice() {
     rec.onnomatch = () => fail('no-speech');
     rec.onerror = event => fail(event.error);
     rec.onend = searchHeard;
-    arm(15000, () => fail('timeout'));
+    // Allow time to read the browser's permission sheet. Once audio starts,
+    // listening() replaces this with the existing listening timeout.
+    arm(60000, () => fail('permission-timeout'));
     rec.start();
   } catch (error) {
     fail(['NotAllowedError','SecurityError'].includes(error.name) ? 'not-allowed' : 'audio-capture');
