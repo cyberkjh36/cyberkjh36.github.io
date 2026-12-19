@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-19T14:43:03.946Z",
+  "updatedAt": "2026-12-19T18:12:53.209Z",
   "countries": [
     "th"
   ],
@@ -96,6 +96,14 @@
     },
     {
       "country": "th",
+      "id": "dNA1XVyYbLk",
+      "title": "แค่โสด (3 ช่ามันส์ๆ) - SOLOIST feat  แร๊พอีสาน (ThefunfactoryRMX)",
+      "url": "https://www.youtube.com/watch?v=dNA1XVyYbLk",
+      "count": 10,
+      "lastPlayed": "2026-12-19T14:49:35.6646034Z"
+    },
+    {
+      "country": "th",
       "id": "4RbFMwxn94A",
       "title": "บุญบั้งไฟเดือนหก - โจอี้ ภูวศิษฐ์ (เนื้อเพลง)",
       "url": "https://www.youtube.com/watch?v=4RbFMwxn94A",
@@ -117,14 +125,6 @@
       "url": "https://www.youtube.com/watch?v=l00qDAf9vYA",
       "count": 9,
       "lastPlayed": "2026-12-19T13:41:31.4945524Z"
-    },
-    {
-      "country": "th",
-      "id": "dNA1XVyYbLk",
-      "title": "แค่โสด (3 ช่ามันส์ๆ) - SOLOIST feat  แร๊พอีสาน (ThefunfactoryRMX)",
-      "url": "https://www.youtube.com/watch?v=dNA1XVyYbLk",
-      "count": 9,
-      "lastPlayed": "2026-12-17T14:25:44.6359185Z"
     },
     {
       "country": "th",
@@ -157,6 +157,14 @@
       "url": "https://www.youtube.com/watch?v=IFJrhZnBrzM",
       "count": 9,
       "lastPlayed": "2026-11-29T14:59:33.1616850Z"
+    },
+    {
+      "country": "th",
+      "id": "9kbOa1PMtO4",
+      "title": "แค่ผู้ชายมันทิ้ง#แดนซ์มันๆ #remix",
+      "url": "https://www.youtube.com/watch?v=9kbOa1PMtO4",
+      "count": 8,
+      "lastPlayed": "2026-12-19T17:08:17.9792582Z"
     },
     {
       "country": "th",
@@ -224,14 +232,6 @@
     },
     {
       "country": "th",
-      "id": "9kbOa1PMtO4",
-      "title": "แค่ผู้ชายมันทิ้ง#แดนซ์มันๆ #remix",
-      "url": "https://www.youtube.com/watch?v=9kbOa1PMtO4",
-      "count": 7,
-      "lastPlayed": "2026-12-16T16:34:08.9659637Z"
-    },
-    {
-      "country": "th",
       "id": "wlnLJW21P_8",
       "title": "มักบ่าวรุ่นน้อง คาราโอเกะ",
       "url": "https://www.youtube.com/watch?v=wlnLJW21P_8",
@@ -293,6 +293,22 @@
       "url": "https://www.youtube.com/watch?v=4U05DcQvaQo",
       "count": 7,
       "lastPlayed": "2026-11-13T13:54:22.2227446Z"
+    },
+    {
+      "country": "th",
+      "id": "bEik0pgrMJE",
+      "title": "สาววังสะพุง - ใหม่พัชรี MAI PHATCHAREE แสดงสด | งานโคนมแห่งชาติ อ.มวกเหล็ก จ.สระบุรี",
+      "url": "https://www.youtube.com/watch?v=bEik0pgrMJE",
+      "count": 6,
+      "lastPlayed": "2026-12-19T16:03:37.4052935Z"
+    },
+    {
+      "country": "th",
+      "id": "Qe8fa4b5xNU",
+      "title": "화사 (HWASA) - 'Good Goodbye' MV",
+      "url": "https://www.youtube.com/watch?v=Qe8fa4b5xNU",
+      "count": 6,
+      "lastPlayed": "2026-12-19T15:42:27.7521613Z"
     },
     {
       "country": "th",
@@ -400,6 +416,30 @@
     },
     {
       "country": "th",
+      "id": "lRrC_d6dRZw",
+      "title": "The Cranberries - Zombie",
+      "url": "https://www.youtube.com/watch?v=lRrC_d6dRZw",
+      "count": 5,
+      "lastPlayed": "2026-12-19T15:48:12.0557912Z"
+    },
+    {
+      "country": "th",
+      "id": "OpdFrCptoXI",
+      "title": "เศษใจเหลือเหลือ - Dr. Fuu [เนื้อเพลง]",
+      "url": "https://www.youtube.com/watch?v=OpdFrCptoXI",
+      "count": 5,
+      "lastPlayed": "2026-12-19T15:28:23.6542831Z"
+    },
+    {
+      "country": "th",
+      "id": "JpB0UtlKG2Y",
+      "title": "เด๋อ - โจอี้ ภูวศิษฐ์ (JOEY PHUWASIT)「Official MV」",
+      "url": "https://www.youtube.com/watch?v=JpB0UtlKG2Y",
+      "count": 5,
+      "lastPlayed": "2026-12-19T15:23:13.6751079Z"
+    },
+    {
+      "country": "th",
       "id": "6pEq7QOaGfA",
       "title": "เมร่อน - JUEPAK Ft. จ๊ะ นงผณี x GUNNER [OFFICIAL MV] | เอแคลร์ จือปาก",
       "url": "https://www.youtube.com/watch?v=6pEq7QOaGfA",
@@ -464,14 +504,6 @@
     },
     {
       "country": "th",
-      "id": "Qe8fa4b5xNU",
-      "title": "화사 (HWASA) - 'Good Goodbye' MV",
-      "url": "https://www.youtube.com/watch?v=Qe8fa4b5xNU",
-      "count": 5,
-      "lastPlayed": "2026-12-11T13:43:00.9671608Z"
-    },
-    {
-      "country": "th",
       "id": "Bvinf-Mn4L8",
       "title": "ฮักสาวเฒ่า คาราโอเกะ(ซาวด์มาสเตอร์) - บุญชู บัวผาง",
       "url": "https://www.youtube.com/watch?v=Bvinf-Mn4L8",
@@ -485,14 +517,6 @@
       "url": "https://www.youtube.com/watch?v=Lr1VEAgcUmM",
       "count": 5,
       "lastPlayed": "2026-12-05T12:08:19.9441650Z"
-    },
-    {
-      "country": "th",
-      "id": "bEik0pgrMJE",
-      "title": "สาววังสะพุง - ใหม่พัชรี MAI PHATCHAREE แสดงสด | งานโคนมแห่งชาติ อ.มวกเหล็ก จ.สระบุรี",
-      "url": "https://www.youtube.com/watch?v=bEik0pgrMJE",
-      "count": 5,
-      "lastPlayed": "2026-12-05T09:23:19.4845330Z"
     },
     {
       "country": "th",
@@ -536,11 +560,35 @@
     },
     {
       "country": "th",
-      "id": "lRrC_d6dRZw",
-      "title": "The Cranberries - Zombie",
-      "url": "https://www.youtube.com/watch?v=lRrC_d6dRZw",
+      "id": "ISsHnqkIpIs",
+      "title": "ยังฮักไผอีกได้บ่ - มนต์แคน แก่นคูน , มีนตรา อินทิรา 【MUSIC VIDEO】",
+      "url": "https://www.youtube.com/watch?v=ISsHnqkIpIs",
       "count": 4,
-      "lastPlayed": "2026-12-19T14:33:10.2275241Z"
+      "lastPlayed": "2026-12-19T16:21:50.4206589Z"
+    },
+    {
+      "country": "th",
+      "id": "3eqHNjQgO9o",
+      "title": "NONT TANONT X PUN - ใจลอย (Join a line) [Live Session]",
+      "url": "https://www.youtube.com/watch?v=3eqHNjQgO9o",
+      "count": 4,
+      "lastPlayed": "2026-12-19T15:32:55.7197661Z"
+    },
+    {
+      "country": "th",
+      "id": "Kpv94A-aKHk",
+      "title": "รอเมียพี่เผลอ - เฉลิมพล มาลาคำ [MUSIC VIDEO]",
+      "url": "https://www.youtube.com/watch?v=Kpv94A-aKHk",
+      "count": 4,
+      "lastPlayed": "2026-12-19T15:25:51.6548302Z"
+    },
+    {
+      "country": "th",
+      "id": "CKDwsFbq1_c",
+      "title": "ขอใจเธอแลกเบอร์โทร - หญิงลี ศรีจุมพล (Your Heart For My Number) 【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=CKDwsFbq1_c",
+      "count": 4,
+      "lastPlayed": "2026-12-19T14:51:41.5947003Z"
     },
     {
       "country": "th",
@@ -549,14 +597,6 @@
       "url": "https://www.youtube.com/watch?v=L6DriwL01rI",
       "count": 4,
       "lastPlayed": "2026-12-19T14:05:34.1133074Z"
-    },
-    {
-      "country": "th",
-      "id": "OpdFrCptoXI",
-      "title": "เศษใจเหลือเหลือ - Dr. Fuu [เนื้อเพลง]",
-      "url": "https://www.youtube.com/watch?v=OpdFrCptoXI",
-      "count": 4,
-      "lastPlayed": "2026-12-19T13:55:58.7339820Z"
     },
     {
       "country": "th",
@@ -728,14 +768,6 @@
     },
     {
       "country": "th",
-      "id": "JpB0UtlKG2Y",
-      "title": "เด๋อ - โจอี้ ภูวศิษฐ์ (JOEY PHUWASIT)「Official MV」",
-      "url": "https://www.youtube.com/watch?v=JpB0UtlKG2Y",
-      "count": 4,
-      "lastPlayed": "2026-12-08T15:02:15.5395710Z"
-    },
-    {
-      "country": "th",
       "id": "9STHV2VwAn4",
       "title": "กอดเสาเถียง - ปรีชา ปัดภัย「คาราโอเกะ พลัส เวอร์ชั่น」",
       "url": "https://www.youtube.com/watch?v=9STHV2VwAn4",
@@ -872,6 +904,70 @@
     },
     {
       "country": "th",
+      "id": "OLptmsaTnIg",
+      "title": "Bear Knuckle - DONG [Dance Performance]",
+      "url": "https://www.youtube.com/watch?v=OLptmsaTnIg",
+      "count": 3,
+      "lastPlayed": "2026-12-19T17:25:36.5802996Z"
+    },
+    {
+      "country": "th",
+      "id": "T-XoHGYjJqQ",
+      "title": "พอได้เสียว - ดิด คิตตี้ [เนื้อเพลง]",
+      "url": "https://www.youtube.com/watch?v=T-XoHGYjJqQ",
+      "count": 3,
+      "lastPlayed": "2026-12-19T16:49:19.9614202Z"
+    },
+    {
+      "country": "th",
+      "id": "pQxFLbFAU7c",
+      "title": "เพิ่นบ่แม่นผู้สาวเฮา - มนต์แคน แก่นคูน x ลำเพลิน วงศกร【MV CUTDOWN】",
+      "url": "https://www.youtube.com/watch?v=pQxFLbFAU7c",
+      "count": 3,
+      "lastPlayed": "2026-12-19T16:27:04.8911938Z"
+    },
+    {
+      "country": "th",
+      "id": "ekr2nIex040",
+      "title": "ROSÉ & Bruno Mars - APT. (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=ekr2nIex040",
+      "count": 3,
+      "lastPlayed": "2026-12-19T16:09:59.8588678Z"
+    },
+    {
+      "country": "th",
+      "id": "urvuh4xMAk8",
+      "title": "มาเฟียบ้านนอก - บุ๊ค ศุภกาญจน์ : บังเอิญ|Music【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=urvuh4xMAk8",
+      "count": 3,
+      "lastPlayed": "2026-12-19T16:02:03.2582151Z"
+    },
+    {
+      "country": "th",
+      "id": "waTJQAJTj14",
+      "title": "ขี้หึง   SILLY FOOLS  เนื้อเพลง",
+      "url": "https://www.youtube.com/watch?v=waTJQAJTj14",
+      "count": 3,
+      "lastPlayed": "2026-12-19T15:08:48.4228661Z"
+    },
+    {
+      "country": "th",
+      "id": "NqaQC5RnDds",
+      "title": "กำลังฮิต!!!  งัดถั่งงัด   เต้ย อธิบดินทร์    แดนซ์ชาโด้รถบัส BY  ดีเจกิต รีมิกซ์",
+      "url": "https://www.youtube.com/watch?v=NqaQC5RnDds",
+      "count": 3,
+      "lastPlayed": "2026-12-19T15:01:32.9446567Z"
+    },
+    {
+      "country": "th",
+      "id": "JZ4sVGs_o3A",
+      "title": "เด๋อ - โจอี้ ภูวศิษฐ์ | เนื้อเพลง [Lyrics]",
+      "url": "https://www.youtube.com/watch?v=JZ4sVGs_o3A",
+      "count": 3,
+      "lastPlayed": "2026-12-19T14:59:02.1493535Z"
+    },
+    {
+      "country": "th",
       "id": "lzOAsJlhm94",
       "title": "O.K.นะคะ - ศิลปิน แคทรียา อิงลิช - #เพลงม่วนๆ #เพลงมันๆ #เพลงสนุกๆ",
       "url": "https://www.youtube.com/watch?v=lzOAsJlhm94",
@@ -989,14 +1085,6 @@
       "url": "https://www.youtube.com/watch?v=23nZc4JcPls",
       "count": 3,
       "lastPlayed": "2026-12-16T18:18:32.1156486Z"
-    },
-    {
-      "country": "th",
-      "id": "3eqHNjQgO9o",
-      "title": "NONT TANONT X PUN - ใจลอย (Join a line) [Live Session]",
-      "url": "https://www.youtube.com/watch?v=3eqHNjQgO9o",
-      "count": 3,
-      "lastPlayed": "2026-12-16T14:07:38.0300130Z"
     },
     {
       "country": "th",
@@ -1160,14 +1248,6 @@
     },
     {
       "country": "th",
-      "id": "Kpv94A-aKHk",
-      "title": "รอเมียพี่เผลอ - เฉลิมพล มาลาคำ [MUSIC VIDEO]",
-      "url": "https://www.youtube.com/watch?v=Kpv94A-aKHk",
-      "count": 3,
-      "lastPlayed": "2026-12-11T15:20:20.9095673Z"
-    },
-    {
-      "country": "th",
       "id": "NlUuTstFDV4",
       "title": "พันธ์ทิพย์ - LOSO【OFFICIAL MV】",
       "url": "https://www.youtube.com/watch?v=NlUuTstFDV4",
@@ -1213,14 +1293,6 @@
       "url": "https://www.youtube.com/watch?v=K2a4UJ4ANmw",
       "count": 3,
       "lastPlayed": "2026-12-09T15:10:30.7049214Z"
-    },
-    {
-      "country": "th",
-      "id": "ISsHnqkIpIs",
-      "title": "ยังฮักไผอีกได้บ่ - มนต์แคน แก่นคูน , มีนตรา อินทิรา 【MUSIC VIDEO】",
-      "url": "https://www.youtube.com/watch?v=ISsHnqkIpIs",
-      "count": 3,
-      "lastPlayed": "2026-12-09T14:36:22.0520138Z"
     },
     {
       "country": "th",
@@ -1333,14 +1405,6 @@
       "url": "https://www.youtube.com/watch?v=-JSINVNlyZE",
       "count": 3,
       "lastPlayed": "2026-12-05T15:14:56.7103563Z"
-    },
-    {
-      "country": "th",
-      "id": "CKDwsFbq1_c",
-      "title": "ขอใจเธอแลกเบอร์โทร - หญิงลี ศรีจุมพล (Your Heart For My Number) 【OFFICIAL MV】",
-      "url": "https://www.youtube.com/watch?v=CKDwsFbq1_c",
-      "count": 3,
-      "lastPlayed": "2026-12-05T15:07:49.9501060Z"
     },
     {
       "country": "th",
@@ -1560,11 +1624,155 @@
     },
     {
       "country": "th",
-      "id": "JZ4sVGs_o3A",
-      "title": "เด๋อ - โจอี้ ภูวศิษฐ์ | เนื้อเพลง [Lyrics]",
-      "url": "https://www.youtube.com/watch?v=JZ4sVGs_o3A",
+      "id": "rQODSVRzU_8",
+      "title": "เป็นชู้ไม่รู้ตัว 🍷🐎🚀 #แดนช์ #สายปาร์ตี้ #party #dj #remix #cover",
+      "url": "https://www.youtube.com/watch?v=rQODSVRzU_8",
       "count": 2,
-      "lastPlayed": "2026-12-19T14:40:32.6429579Z"
+      "lastPlayed": "2026-12-19T18:11:07.4505054Z"
+    },
+    {
+      "country": "th",
+      "id": "c0Ayx5SDxfw",
+      "title": "แสงสุดท้าย : Bodyslam (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=c0Ayx5SDxfw",
+      "count": 2,
+      "lastPlayed": "2026-12-19T18:08:36.0406657Z"
+    },
+    {
+      "country": "th",
+      "id": "nBPID2YxP9A",
+      "title": "🎵 Bodyslam - คิดฮอด feat.ศิริพร อำไพพงษ์ [เนื้อเพลง],",
+      "url": "https://www.youtube.com/watch?v=nBPID2YxP9A",
+      "count": 2,
+      "lastPlayed": "2026-12-19T18:04:56.6518141Z"
+    },
+    {
+      "country": "th",
+      "id": "QBOGe46_z54",
+      "title": "ง่ายเกินไป -  The Sun  ( เนื้อเพลง )",
+      "url": "https://www.youtube.com/watch?v=QBOGe46_z54",
+      "count": 2,
+      "lastPlayed": "2026-12-19T18:00:19.1540358Z"
+    },
+    {
+      "country": "th",
+      "id": "UAOt0N_e3Qw",
+      "title": "อยู่ต่อเลยได้ไหม [ เนื้อเพลง ] - สิงโต นำโชค #อยู่ต่อเลยได้ไหมอย่าปล่อยให้ตัวฉันไป",
+      "url": "https://www.youtube.com/watch?v=UAOt0N_e3Qw",
+      "count": 2,
+      "lastPlayed": "2026-12-19T17:51:12.0454838Z"
+    },
+    {
+      "country": "th",
+      "id": "Bn7ZNkyVWLw",
+      "title": "พูดอีกที  - ศิลปิน คริสติน่า อากีล่าร์ - #เพลงม่วนๆ #เพลงมันๆ #เพลงสนุกๆ",
+      "url": "https://www.youtube.com/watch?v=Bn7ZNkyVWLw",
+      "count": 2,
+      "lastPlayed": "2026-12-19T17:36:45.7012192Z"
+    },
+    {
+      "country": "th",
+      "id": "pvqZ0mgeCGM",
+      "title": "พลิกล็อค  - ศิลปิน  คริสติน่า อากีล่าร์  - #เพลงม่วนๆ #เพลงมันๆ #เพลงสนุกๆ",
+      "url": "https://www.youtube.com/watch?v=pvqZ0mgeCGM",
+      "count": 2,
+      "lastPlayed": "2026-12-19T17:33:12.2400294Z"
+    },
+    {
+      "country": "th",
+      "id": "at0eJUECmJg",
+      "title": "ธารารัตน์ - YOUNGOHM [เนื้อเพลง]🎵",
+      "url": "https://www.youtube.com/watch?v=at0eJUECmJg",
+      "count": 2,
+      "lastPlayed": "2026-12-19T17:20:33.3122732Z"
+    },
+    {
+      "country": "th",
+      "id": "HbcZv6JeXW0",
+      "title": "ไฟเย็น - YOUNGOHM  ( เนื้อเพลง )",
+      "url": "https://www.youtube.com/watch?v=HbcZv6JeXW0",
+      "count": 2,
+      "lastPlayed": "2026-12-19T17:18:44.9940299Z"
+    },
+    {
+      "country": "th",
+      "id": "EmoT2imPCkw",
+      "title": "พงษ์สิทธิ์ คำภีร์ - รักเดียว (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=EmoT2imPCkw",
+      "count": 2,
+      "lastPlayed": "2026-12-19T16:51:05.0657224Z"
+    },
+    {
+      "country": "th",
+      "id": "6aD8aCFnWFI",
+      "title": "อ้ายมาส่งทาง - มนต์แคน แก่นคูน (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=6aD8aCFnWFI",
+      "count": 2,
+      "lastPlayed": "2026-12-19T16:31:22.5617131Z"
+    },
+    {
+      "country": "th",
+      "id": "GLdAZDXOAqU",
+      "title": "เหงา...เข้าใจ",
+      "url": "https://www.youtube.com/watch?v=GLdAZDXOAqU",
+      "count": 2,
+      "lastPlayed": "2026-12-19T15:51:57.6219241Z"
+    },
+    {
+      "country": "th",
+      "id": "5UQzXbizT-s",
+      "title": "Loco (로꼬), Punch (펀치) - Say Yes (달의 연인 - 보보경심 려 OST Part 2)(Color Coded Lyrics Han/Rom/Eng/가사)",
+      "url": "https://www.youtube.com/watch?v=5UQzXbizT-s",
+      "count": 2,
+      "lastPlayed": "2026-12-19T15:45:15.8636342Z"
+    },
+    {
+      "country": "th",
+      "id": "gQPM_rXfNIk",
+      "title": "ไหนว่าจะไม่หลอกกัน - SILLY FOOLS (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=gQPM_rXfNIk",
+      "count": 2,
+      "lastPlayed": "2026-12-19T15:40:22.2004413Z"
+    },
+    {
+      "country": "th",
+      "id": "XhXaq50ZHFg",
+      "title": "PUN X NONT TANONT - HPNY (Live session)",
+      "url": "https://www.youtube.com/watch?v=XhXaq50ZHFg",
+      "count": 2,
+      "lastPlayed": "2026-12-19T15:36:59.4472737Z"
+    },
+    {
+      "country": "th",
+      "id": "UMb7-SlYXb4",
+      "title": "ซมซาน - เสก โลโซ (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=UMb7-SlYXb4",
+      "count": 2,
+      "lastPlayed": "2026-12-19T15:13:17.5107593Z"
+    },
+    {
+      "country": "th",
+      "id": "ri0nZF5Amo8",
+      "title": "อ้ายมีเหตุผล : เบิ้ล ปทุมราช อาร์สยาม [Official Karaoke]",
+      "url": "https://www.youtube.com/watch?v=ri0nZF5Amo8",
+      "count": 2,
+      "lastPlayed": "2026-12-19T14:57:12.5975802Z"
+    },
+    {
+      "country": "th",
+      "id": "p3wgNv2xeA8",
+      "title": "Ma boy (MA BOY)",
+      "url": "https://www.youtube.com/watch?v=p3wgNv2xeA8",
+      "count": 2,
+      "lastPlayed": "2026-12-19T14:46:14.9731215Z"
+    },
+    {
+      "country": "th",
+      "id": "0HtUh6e2xr8",
+      "title": "มักบ่าวรุ่นน้อง Cover แอน อรดี : ร้าน Lung-Mor (หลัง-มอ)ขอนแก่น",
+      "url": "https://www.youtube.com/watch?v=0HtUh6e2xr8",
+      "count": 2,
+      "lastPlayed": "2026-12-19T14:45:59.7251183Z"
     },
     {
       "country": "th",
@@ -1904,14 +2112,6 @@
     },
     {
       "country": "th",
-      "id": "waTJQAJTj14",
-      "title": "ขี้หึง   SILLY FOOLS  เนื้อเพลง",
-      "url": "https://www.youtube.com/watch?v=waTJQAJTj14",
-      "count": 2,
-      "lastPlayed": "2026-12-15T12:51:43.8170275Z"
-    },
-    {
-      "country": "th",
       "id": "dAYdjCRxG9o",
       "title": "คาราโอเกะ เกิดมาแค่รักกัน (Gert-Mah-Kae-Ruk-Gun) - BIG ASS [ Original Karaoke ]",
       "url": "https://www.youtube.com/watch?v=dAYdjCRxG9o",
@@ -2029,14 +2229,6 @@
       "url": "https://www.youtube.com/watch?v=0bUfBodODmQ",
       "count": 2,
       "lastPlayed": "2026-12-14T16:23:04.9671527Z"
-    },
-    {
-      "country": "th",
-      "id": "urvuh4xMAk8",
-      "title": "มาเฟียบ้านนอก - บุ๊ค ศุภกาญจน์ : บังเอิญ|Music【OFFICIAL MV】",
-      "url": "https://www.youtube.com/watch?v=urvuh4xMAk8",
-      "count": 2,
-      "lastPlayed": "2026-12-14T15:44:52.2513701Z"
     },
     {
       "country": "th",
@@ -2229,14 +2421,6 @@
       "url": "https://www.youtube.com/watch?v=p5j_uhgai-E",
       "count": 2,
       "lastPlayed": "2026-12-10T15:53:15.2285932Z"
-    },
-    {
-      "country": "th",
-      "id": "T-XoHGYjJqQ",
-      "title": "พอได้เสียว - ดิด คิตตี้ [เนื้อเพลง]",
-      "url": "https://www.youtube.com/watch?v=T-XoHGYjJqQ",
-      "count": 2,
-      "lastPlayed": "2026-12-10T15:47:15.1589124Z"
     },
     {
       "country": "th",
@@ -2552,27 +2736,11 @@
     },
     {
       "country": "th",
-      "id": "NqaQC5RnDds",
-      "title": "กำลังฮิต!!!  งัดถั่งงัด   เต้ย อธิบดินทร์    แดนซ์ชาโด้รถบัส BY  ดีเจกิต รีมิกซ์",
-      "url": "https://www.youtube.com/watch?v=NqaQC5RnDds",
-      "count": 2,
-      "lastPlayed": "2026-12-05T13:03:43.3245170Z"
-    },
-    {
-      "country": "th",
       "id": "FgLyOEzcFT8",
       "title": "ปิดตำนานบักจอบหลอย - เฉลิมพล มาลาคำ [HD KARAOKE] เสียงมาสเตอร์",
       "url": "https://www.youtube.com/watch?v=FgLyOEzcFT8",
       "count": 2,
       "lastPlayed": "2026-12-05T12:25:39.9517202Z"
-    },
-    {
-      "country": "th",
-      "id": "ekr2nIex040",
-      "title": "ROSÉ & Bruno Mars - APT. (Official Music Video)",
-      "url": "https://www.youtube.com/watch?v=ekr2nIex040",
-      "count": 2,
-      "lastPlayed": "2026-12-05T11:39:04.6108550Z"
     },
     {
       "country": "th",
@@ -3032,14 +3200,6 @@
     },
     {
       "country": "th",
-      "id": "pQxFLbFAU7c",
-      "title": "เพิ่นบ่แม่นผู้สาวเฮา - มนต์แคน แก่นคูน x ลำเพลิน วงศกร【MV CUTDOWN】",
-      "url": "https://www.youtube.com/watch?v=pQxFLbFAU7c",
-      "count": 2,
-      "lastPlayed": "2026-11-13T15:50:25.5889296Z"
-    },
-    {
-      "country": "th",
       "id": "TbLT12eg-lw",
       "title": "Michael Learns To Rock - Take Me To Your Heart [Official Video] (with Lyrics Closed Caption)",
       "url": "https://www.youtube.com/watch?v=TbLT12eg-lw",
@@ -3173,14 +3333,6 @@
       "url": "https://www.youtube.com/watch?v=pMVZzta4FWk",
       "count": 2,
       "lastPlayed": "2026-11-04T16:15:04.3483162Z"
-    },
-    {
-      "country": "th",
-      "id": "OLptmsaTnIg",
-      "title": "Bear Knuckle - DONG [Dance Performance]",
-      "url": "https://www.youtube.com/watch?v=OLptmsaTnIg",
-      "count": 2,
-      "lastPlayed": "2026-11-04T15:47:33.3854295Z"
     },
     {
       "country": "th",
@@ -3365,6 +3517,398 @@
       "url": "https://www.youtube.com/watch?v=U7QjtwAajps",
       "count": 2,
       "lastPlayed": "2026-10-24T09:18:02.9289957Z"
+    },
+    {
+      "country": "th",
+      "id": "TvH_2r5Iyu8",
+      "title": "วัดใจ - Silly Fools [ เนื้อเพลง ]",
+      "url": "https://www.youtube.com/watch?v=TvH_2r5Iyu8",
+      "count": 1,
+      "lastPlayed": "2026-12-19T18:12:49.1423124Z"
+    },
+    {
+      "country": "th",
+      "id": "FjbHen1UiVk",
+      "title": "รักคนมีเจ้าของ",
+      "url": "https://www.youtube.com/watch?v=FjbHen1UiVk",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:57:00.4799778Z"
+    },
+    {
+      "country": "th",
+      "id": "DB-52_BN1dQ",
+      "title": "ผู้ชายห่วยๆ",
+      "url": "https://www.youtube.com/watch?v=DB-52_BN1dQ",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:54:51.8756617Z"
+    },
+    {
+      "country": "th",
+      "id": "1H2eNza79Ww",
+      "title": "คุกเข่า - COCKTAIL (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=1H2eNza79Ww",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:46:50.7537850Z"
+    },
+    {
+      "country": "th",
+      "id": "CiGThlSOn6I",
+      "title": "สมน้ำหน้าตัวเอง x หมอลำเต้ยม่วนๆ แสดงสด ข้าวฟ่าง กัญญาวีร์ สายรักษ์",
+      "url": "https://www.youtube.com/watch?v=CiGThlSOn6I",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:44:17.8665761Z"
+    },
+    {
+      "country": "th",
+      "id": "lXSVVgKhJkA",
+      "title": "เล่น​ของสูง​ - BIGASS​ [เนื้อเพลง​]​",
+      "url": "https://www.youtube.com/watch?v=lXSVVgKhJkA",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:40:07.7016169Z"
+    },
+    {
+      "country": "th",
+      "id": "xPJJLvMUyfs",
+      "title": "คอพับ [ OFFICIAL MV ] - BANK เด็กแว๊นหัวทอง",
+      "url": "https://www.youtube.com/watch?v=xPJJLvMUyfs",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:29:23.5078752Z"
+    },
+    {
+      "country": "th",
+      "id": "4ujLPWP6DkE",
+      "title": "แฟนใหม่หน้าคุ้น - MAIYARAP ft. MILLI (Prod. by BOSSAONTHEBEAT)(เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=4ujLPWP6DkE",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:23:24.3118047Z"
+    },
+    {
+      "country": "th",
+      "id": "ZoJEs8ga4-w",
+      "title": "เจิดจรัส - YOUNGOHM (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=ZoJEs8ga4-w",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:22:05.1609017Z"
+    },
+    {
+      "country": "th",
+      "id": "r65K0sEalew",
+      "title": "ตราบธุรีดิน - ปู่จ๋านลองไมค์ [เนื้อเพลง]",
+      "url": "https://www.youtube.com/watch?v=r65K0sEalew",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:15:36.7280548Z"
+    },
+    {
+      "country": "th",
+      "id": "s3K9VBIJWY4",
+      "title": "#เพลงตื๊ด สายย่อ ตื๊ดจ้าดด Remix 💥 มาแรงทุกเพลง💥 #เบสแน่นๆ#สายย่อ V.7 | DJAOF ENJOY",
+      "url": "https://www.youtube.com/watch?v=s3K9VBIJWY4",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:12:47.2034364Z"
+    },
+    {
+      "country": "th",
+      "id": "nWRF0JUjTo4",
+      "title": "#แดนซ์ฮิตในTIKTOK 🔥 เพลงโคตรมันส์ สาดไปสมาชิก EP.5 | ไทยรีมิกซ์สายตื๊ด 9szek #โคตรตื๊ด",
+      "url": "https://www.youtube.com/watch?v=nWRF0JUjTo4",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:05:06.7421747Z"
+    },
+    {
+      "country": "th",
+      "id": "Z99bpgQmzUQ",
+      "title": "เมียบ่ได้แต่ง - ศิริพร อำไพพงษ์ l ปานได้เหี่ยมาเนาะ l สิมาฮักหยังตอนนี้ l ซังได้ซังแล้ว (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=Z99bpgQmzUQ",
+      "count": 1,
+      "lastPlayed": "2026-12-19T17:00:57.2147848Z"
+    },
+    {
+      "country": "th",
+      "id": "Wtm48BF64qE",
+      "title": "ตั๋วแฟนว่าจังใด๋ - หนิง คำพะนาง ( เนื้อเพลง )",
+      "url": "https://www.youtube.com/watch?v=Wtm48BF64qE",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:57:00.8146414Z"
+    },
+    {
+      "country": "th",
+      "id": "eTWeVbkTIPc",
+      "title": "เนื้อเพลง สายลมที่หวังดี (ทราย เจริญปุระ)",
+      "url": "https://www.youtube.com/watch?v=eTWeVbkTIPc",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:54:37.8907071Z"
+    },
+    {
+      "country": "th",
+      "id": "U-ST3R4YfJs",
+      "title": "ผู้บ่าวเสื้อปุ๋ย - ดิด คิตตี้ (เนื้อเพลง)อ้ายใส่เสื้อปุ๋ยแถมมาน้องหล่า บ่มีปัญญาไปซื้อของห้าง",
+      "url": "https://www.youtube.com/watch?v=U-ST3R4YfJs",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:49:12.6644912Z"
+    },
+    {
+      "country": "th",
+      "id": "2kGcggcmHgI",
+      "title": "ผีบ้าถามทาง - เม๊ก อภิสิทธิ์ [ เนื้อเพลง ]",
+      "url": "https://www.youtube.com/watch?v=2kGcggcmHgI",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:44:47.2037993Z"
+    },
+    {
+      "country": "th",
+      "id": "hsPYsBRX9Po",
+      "title": "งานแต่งคนจน - มนต์แคน แก่นคูน [ เนื้อเพลง ]",
+      "url": "https://www.youtube.com/watch?v=hsPYsBRX9Po",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:44:08.9616729Z"
+    },
+    {
+      "country": "th",
+      "id": "WjSPPVjMRmQ",
+      "title": "คำว่าฮักกัน มันเหี่ยถิ่มไส-มนต์แคน แก่นคูน [ เนื้อเพลง ]",
+      "url": "https://www.youtube.com/watch?v=WjSPPVjMRmQ",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:39:34.7884813Z"
+    },
+    {
+      "country": "th",
+      "id": "q5WE_dbeR2w",
+      "title": "ผูกฝ้ายสายแนน - มนต์แคน แก่นคูน  [เนื้อเพลง]",
+      "url": "https://www.youtube.com/watch?v=q5WE_dbeR2w",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:35:44.8873058Z"
+    },
+    {
+      "country": "th",
+      "id": "wND0LwttG3U",
+      "title": "ไม่ได้เลวขนาดนั้น x ยิ้มอันตราย - Only Monday",
+      "url": "https://www.youtube.com/watch?v=wND0LwttG3U",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:35:21.0830035Z"
+    },
+    {
+      "country": "th",
+      "id": "GIVyXAs64Qw",
+      "title": "ท้ายปี - Only Monday |Official MV|",
+      "url": "https://www.youtube.com/watch?v=GIVyXAs64Qw",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:30:30.1556575Z"
+    },
+    {
+      "country": "th",
+      "id": "5k8mgo3Y8rc",
+      "title": "ดีใจที่ตรงนั้นไม่ใช่เรา  -  Only Monday",
+      "url": "https://www.youtube.com/watch?v=5k8mgo3Y8rc",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:25:01.5613603Z"
+    },
+    {
+      "country": "th",
+      "id": "WZ2HYnTiKWg",
+      "title": "ไม่คุ้มเสี่ยง - DR.FUU ( OFFICIAL MV )",
+      "url": "https://www.youtube.com/watch?v=WZ2HYnTiKWg",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:19:34.4088522Z"
+    },
+    {
+      "country": "th",
+      "id": "UxF5eOxL_Wc",
+      "title": "เพลงหยังกะได้",
+      "url": "https://www.youtube.com/watch?v=UxF5eOxL_Wc",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:18:25.9648780Z"
+    },
+    {
+      "country": "th",
+      "id": "Id54xl_jRwM",
+      "title": "เพลงหยังกะได้ เอกพล มนต์ตระการ",
+      "url": "https://www.youtube.com/watch?v=Id54xl_jRwM",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:17:08.0856321Z"
+    },
+    {
+      "country": "th",
+      "id": "sT-qc31wiL4",
+      "title": "ชาติหน้าจั่งว่ากัน - ลำเพลิน วงศกร Feat. เกมส์ สุจิตรา【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=sT-qc31wiL4",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:14:24.0920609Z"
+    },
+    {
+      "country": "th",
+      "id": "uKbOq98lxM0",
+      "title": "🥀อ้ายมีเหตุผล - เบิ้ล ปทุมราช อาร์ สยาม [เนื้อเพลง] #เบิ้ลปทุมราชRsiam  #ซุปตาร์เดินดิน",
+      "url": "https://www.youtube.com/watch?v=uKbOq98lxM0",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:11:35.1006757Z"
+    },
+    {
+      "country": "th",
+      "id": "W6YbNAGkMuw",
+      "title": "MAN'R - ต้องเจ็บทุกทีที่มีรัก | OFFICIAL MV",
+      "url": "https://www.youtube.com/watch?v=W6YbNAGkMuw",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:08:45.7704032Z"
+    },
+    {
+      "country": "th",
+      "id": "L0f8-XQTqqk",
+      "title": "เนื้อเพลง เทิ้งใหญ่เทิ้งยาว - ดาหลา ธัญญาพร [เนื้อเพลง] #เพลงฮิตติดหู",
+      "url": "https://www.youtube.com/watch?v=L0f8-XQTqqk",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:07:05.6157198Z"
+    },
+    {
+      "country": "th",
+      "id": "isZt40dQDx8",
+      "title": "ป๋าผัว - สาว สมภาร (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=isZt40dQDx8",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:03:42.1052157Z"
+    },
+    {
+      "country": "th",
+      "id": "4jL-GtmBv1g",
+      "title": "บักหล่าครับ | ธัญญ่า อาร์สยาม | #เนื้อเพลง #เนื้อร้อง",
+      "url": "https://www.youtube.com/watch?v=4jL-GtmBv1g",
+      "count": 1,
+      "lastPlayed": "2026-12-19T16:00:39.9436105Z"
+    },
+    {
+      "country": "th",
+      "id": "N-BSq9orKFo",
+      "title": "เขาแค่..บ่เปิดโต - ลำเพลิน วงศกร feat. ธีร์ ทีเร็กซ์【SYNC VERSION】",
+      "url": "https://www.youtube.com/watch?v=N-BSq9orKFo",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:57:13.3180727Z"
+    },
+    {
+      "country": "th",
+      "id": "yn6UiBospQA",
+      "title": "หนุ่มบาว - สาวปาน : คาราบาว & ปาน",
+      "url": "https://www.youtube.com/watch?v=yn6UiBospQA",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:56:10.6222857Z"
+    },
+    {
+      "country": "th",
+      "id": "UcvszbJbrBQ",
+      "title": "คั่นเเม่นยังบ่ลืม - ธีร์ ทีเร็กซ์ 【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=UcvszbJbrBQ",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:51:54.3131334Z"
+    },
+    {
+      "country": "th",
+      "id": "e8aa5Z8SzIg",
+      "title": "Jess&Rose - ไหนว่าจะโทรกลับ (5 Missed Calls) [M/V]",
+      "url": "https://www.youtube.com/watch?v=e8aa5Z8SzIg",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:45:29.0261601Z"
+    },
+    {
+      "country": "th",
+      "id": "oci7eDbt1Oo",
+      "title": "MV GANGNAM STYLE - PSY (ซับไทย).mp4",
+      "url": "https://www.youtube.com/watch?v=oci7eDbt1Oo",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:39:13.8370226Z"
+    },
+    {
+      "country": "th",
+      "id": "2snytlsSpM8",
+      "title": "บุญผลา - ไมค์ ภิรมย์พร (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=2snytlsSpM8",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:35:01.9080723Z"
+    },
+    {
+      "country": "th",
+      "id": "Jak2zcPx_hU",
+      "title": "เจ็บละเนาะ - เพชร สหรัตน์ Feat.เอ มหาหิงค์「Official Lyrics」『เนื้อเพลง』",
+      "url": "https://www.youtube.com/watch?v=Jak2zcPx_hU",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:30:21.2860863Z"
+    },
+    {
+      "country": "th",
+      "id": "_ucSK0hNH_Q",
+      "title": "[เนื้อเพลง]ป๋าเมียมาเลย เเคท อารียา",
+      "url": "https://www.youtube.com/watch?v=_ucSK0hNH_Q",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:21:58.7227126Z"
+    },
+    {
+      "country": "th",
+      "id": "E1GzUJ3-rWI",
+      "title": "ผู้หญิงลืมยาก -  ศิลปิน  Pink  - (เนื้อเพลง) เพลงยุค90-ยุค2000",
+      "url": "https://www.youtube.com/watch?v=E1GzUJ3-rWI",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:18:11.7392562Z"
+    },
+    {
+      "country": "th",
+      "id": "ZKLBWq4MJP4",
+      "title": "ใจง่าย - ลาบานูน [ เนื้อเพลง ]",
+      "url": "https://www.youtube.com/watch?v=ZKLBWq4MJP4",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:13:16.5576439Z"
+    },
+    {
+      "country": "th",
+      "id": "FfC7yHxfj-w",
+      "title": "อะไรก็ยอม - Sek LoSo //เนื่อเพลง//",
+      "url": "https://www.youtube.com/watch?v=FfC7yHxfj-w",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:08:08.5594521Z"
+    },
+    {
+      "country": "th",
+      "id": "CIeLgEq-wM4",
+      "title": "กะแม่นละเนาะ - เดอะ เพอะ【Official MV】",
+      "url": "https://www.youtube.com/watch?v=CIeLgEq-wM4",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:07:39.4875273Z"
+    },
+    {
+      "country": "th",
+      "id": "ZhUg-r69zSg",
+      "title": "14 อีกครั้ง - เสก โลโซ【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=ZhUg-r69zSg",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:07:29.5233172Z"
+    },
+    {
+      "country": "th",
+      "id": "dUCPeyyWFyE",
+      "title": "รักแท้ในคืนหลอกลวง - hyper [เนื้อเพลง] By Mini Co",
+      "url": "https://www.youtube.com/watch?v=dUCPeyyWFyE",
+      "count": 1,
+      "lastPlayed": "2026-12-19T15:04:07.3938814Z"
+    },
+    {
+      "country": "th",
+      "id": "0MTST9sg9wg",
+      "title": "ผู้บ่าวเฒ่ากับสาววัยทีน - สนุ๊ก สิงห์มาตร - (เนื้อเพลง)",
+      "url": "https://www.youtube.com/watch?v=0MTST9sg9wg",
+      "count": 1,
+      "lastPlayed": "2026-12-19T14:54:26.5610437Z"
+    },
+    {
+      "country": "th",
+      "id": "NU_JHgeB_2g",
+      "title": "น้ำลาย - Silly Fools [ เนื้อเพลง ]",
+      "url": "https://www.youtube.com/watch?v=NU_JHgeB_2g",
+      "count": 1,
+      "lastPlayed": "2026-12-19T14:53:03.0393686Z"
+    },
+    {
+      "country": "th",
+      "id": "pDXUoKXnN3o",
+      "title": "หวั่นไหว - BODYSLAM",
+      "url": "https://www.youtube.com/watch?v=pDXUoKXnN3o",
+      "count": 1,
+      "lastPlayed": "2026-12-19T14:45:45.6439789Z"
     },
     {
       "country": "th",
@@ -3600,14 +4144,6 @@
     },
     {
       "country": "th",
-      "id": "6aD8aCFnWFI",
-      "title": "อ้ายมาส่งทาง - มนต์แคน แก่นคูน (เนื้อเพลง)",
-      "url": "https://www.youtube.com/watch?v=6aD8aCFnWFI",
-      "count": 1,
-      "lastPlayed": "2026-12-19T13:20:36.6141672Z"
-    },
-    {
-      "country": "th",
       "id": "tNmqwAl3Cf4",
       "title": "ปลายฟ้า - เบิ้ล ปทุมราช x แมน ภิสิทธิ์พงษ์ (เนื้อเพลง)",
       "url": "https://www.youtube.com/watch?v=tNmqwAl3Cf4",
@@ -3629,22 +4165,6 @@
       "url": "https://www.youtube.com/watch?v=svcIFCVHbrw",
       "count": 1,
       "lastPlayed": "2026-12-19T12:46:11.6622234Z"
-    },
-    {
-      "country": "th",
-      "id": "gQPM_rXfNIk",
-      "title": "ไหนว่าจะไม่หลอกกัน - SILLY FOOLS (เนื้อเพลง)",
-      "url": "https://www.youtube.com/watch?v=gQPM_rXfNIk",
-      "count": 1,
-      "lastPlayed": "2026-12-19T12:45:56.0160419Z"
-    },
-    {
-      "country": "th",
-      "id": "QBOGe46_z54",
-      "title": "ง่ายเกินไป -  The Sun  ( เนื้อเพลง )",
-      "url": "https://www.youtube.com/watch?v=QBOGe46_z54",
-      "count": 1,
-      "lastPlayed": "2026-12-19T12:43:36.0289375Z"
     },
     {
       "country": "th",
@@ -3773,14 +4293,6 @@
       "url": "https://www.youtube.com/watch?v=-xnLv_59W04",
       "count": 1,
       "lastPlayed": "2026-12-17T14:03:55.2705659Z"
-    },
-    {
-      "country": "th",
-      "id": "EmoT2imPCkw",
-      "title": "พงษ์สิทธิ์ คำภีร์ - รักเดียว (เนื้อเพลง)",
-      "url": "https://www.youtube.com/watch?v=EmoT2imPCkw",
-      "count": 1,
-      "lastPlayed": "2026-12-17T13:59:04.2353843Z"
     },
     {
       "country": "th",
@@ -3944,14 +4456,6 @@
     },
     {
       "country": "th",
-      "id": "nBPID2YxP9A",
-      "title": "🎵 Bodyslam - คิดฮอด feat.ศิริพร อำไพพงษ์ [เนื้อเพลง],",
-      "url": "https://www.youtube.com/watch?v=nBPID2YxP9A",
-      "count": 1,
-      "lastPlayed": "2026-12-16T18:53:27.0425643Z"
-    },
-    {
-      "country": "th",
       "id": "ueXddFL_xcM",
       "title": "สมน้ำหน้าตัวเอง - แอน อรดี [Cover version ] | สวนสาธารณะหนองแค อ.หล่มสัก จ.เพชรบูรณ์",
       "url": "https://www.youtube.com/watch?v=ueXddFL_xcM",
@@ -4096,14 +4600,6 @@
     },
     {
       "country": "th",
-      "id": "rQODSVRzU_8",
-      "title": "เป็นชู้ไม่รู้ตัว 🍷🐎🚀 #แดนช์ #สายปาร์ตี้ #party #dj #remix #cover",
-      "url": "https://www.youtube.com/watch?v=rQODSVRzU_8",
-      "count": 1,
-      "lastPlayed": "2026-12-16T16:39:35.5914444Z"
-    },
-    {
-      "country": "th",
       "id": "h3dwF1s6qf8",
       "title": "แค่โสด - SOLOIST",
       "url": "https://www.youtube.com/watch?v=h3dwF1s6qf8",
@@ -4181,14 +4677,6 @@
       "url": "https://www.youtube.com/watch?v=iqdkRdhCLJE",
       "count": 1,
       "lastPlayed": "2026-12-16T15:25:58.2039651Z"
-    },
-    {
-      "country": "th",
-      "id": "XhXaq50ZHFg",
-      "title": "PUN X NONT TANONT - HPNY (Live session)",
-      "url": "https://www.youtube.com/watch?v=XhXaq50ZHFg",
-      "count": 1,
-      "lastPlayed": "2026-12-16T15:21:14.9333317Z"
     },
     {
       "country": "th",
@@ -5112,14 +5600,6 @@
     },
     {
       "country": "th",
-      "id": "c0Ayx5SDxfw",
-      "title": "แสงสุดท้าย : Bodyslam (เนื้อเพลง)",
-      "url": "https://www.youtube.com/watch?v=c0Ayx5SDxfw",
-      "count": 1,
-      "lastPlayed": "2026-12-11T17:58:17.9415717Z"
-    },
-    {
-      "country": "th",
       "id": "OIOZRkYCHAg",
       "title": "แค่โสด - SOLOIST feat. แร๊พอีสาน & ทริปเปิ้ลพี COVER BY. วงกลม [FULL HD]",
       "url": "https://www.youtube.com/watch?v=OIOZRkYCHAg",
@@ -5925,22 +6405,6 @@
       "url": "https://www.youtube.com/watch?v=xLn9FLIdxWE",
       "count": 1,
       "lastPlayed": "2026-12-08T17:07:16.3761015Z"
-    },
-    {
-      "country": "th",
-      "id": "HbcZv6JeXW0",
-      "title": "ไฟเย็น - YOUNGOHM  ( เนื้อเพลง )",
-      "url": "https://www.youtube.com/watch?v=HbcZv6JeXW0",
-      "count": 1,
-      "lastPlayed": "2026-12-08T17:02:27.8743189Z"
-    },
-    {
-      "country": "th",
-      "id": "at0eJUECmJg",
-      "title": "ธารารัตน์ - YOUNGOHM [เนื้อเพลง]🎵",
-      "url": "https://www.youtube.com/watch?v=at0eJUECmJg",
-      "count": 1,
-      "lastPlayed": "2026-12-08T16:58:51.6229419Z"
     },
     {
       "country": "th",
@@ -6848,14 +7312,6 @@
     },
     {
       "country": "th",
-      "id": "GLdAZDXOAqU",
-      "title": "เหงา...เข้าใจ",
-      "url": "https://www.youtube.com/watch?v=GLdAZDXOAqU",
-      "count": 1,
-      "lastPlayed": "2026-12-05T17:02:53.5987164Z"
-    },
-    {
-      "country": "th",
       "id": "LAch-xYeL18",
       "title": "จะรักหรือจะร้าย - Klear (เนื้อเพลง)",
       "url": "https://www.youtube.com/watch?v=LAch-xYeL18",
@@ -6957,22 +7413,6 @@
       "url": "https://www.youtube.com/watch?v=6GAtvElNSUU",
       "count": 1,
       "lastPlayed": "2026-12-05T15:56:08.8575065Z"
-    },
-    {
-      "country": "th",
-      "id": "pvqZ0mgeCGM",
-      "title": "พลิกล็อค  - ศิลปิน  คริสติน่า อากีล่าร์  - #เพลงม่วนๆ #เพลงมันๆ #เพลงสนุกๆ",
-      "url": "https://www.youtube.com/watch?v=pvqZ0mgeCGM",
-      "count": 1,
-      "lastPlayed": "2026-12-05T15:49:14.4404111Z"
-    },
-    {
-      "country": "th",
-      "id": "Bn7ZNkyVWLw",
-      "title": "พูดอีกที  - ศิลปิน คริสติน่า อากีล่าร์ - #เพลงม่วนๆ #เพลงมันๆ #เพลงสนุกๆ",
-      "url": "https://www.youtube.com/watch?v=Bn7ZNkyVWLw",
-      "count": 1,
-      "lastPlayed": "2026-12-05T15:45:39.6759560Z"
     },
     {
       "country": "th",
@@ -7304,14 +7744,6 @@
     },
     {
       "country": "th",
-      "id": "5UQzXbizT-s",
-      "title": "Loco (로꼬), Punch (펀치) - Say Yes (달의 연인 - 보보경심 려 OST Part 2)(Color Coded Lyrics Han/Rom/Eng/가사)",
-      "url": "https://www.youtube.com/watch?v=5UQzXbizT-s",
-      "count": 1,
-      "lastPlayed": "2026-12-05T13:17:49.4959552Z"
-    },
-    {
-      "country": "th",
       "id": "SSai_IXTw1A",
       "title": "เจิ๊ดเอยเจิ๊ด",
       "url": "https://www.youtube.com/watch?v=SSai_IXTw1A",
@@ -7384,14 +7816,6 @@
     },
     {
       "country": "th",
-      "id": "UMb7-SlYXb4",
-      "title": "ซมซาน - เสก โลโซ (เนื้อเพลง)",
-      "url": "https://www.youtube.com/watch?v=UMb7-SlYXb4",
-      "count": 1,
-      "lastPlayed": "2026-12-05T12:51:27.7139856Z"
-    },
-    {
-      "country": "th",
       "id": "sUsGRL7KGo4",
       "title": "ไสว่าซังเขา คาราโอเกะ - พร ยูนา",
       "url": "https://www.youtube.com/watch?v=sUsGRL7KGo4",
@@ -7453,14 +7877,6 @@
       "url": "https://www.youtube.com/watch?v=MmEcUkgJ9VI",
       "count": 1,
       "lastPlayed": "2026-12-05T12:39:05.0294331Z"
-    },
-    {
-      "country": "th",
-      "id": "UAOt0N_e3Qw",
-      "title": "อยู่ต่อเลยได้ไหม [ เนื้อเพลง ] - สิงโต นำโชค #อยู่ต่อเลยได้ไหมอย่าปล่อยให้ตัวฉันไป",
-      "url": "https://www.youtube.com/watch?v=UAOt0N_e3Qw",
-      "count": 1,
-      "lastPlayed": "2026-12-05T12:35:32.1853038Z"
     },
     {
       "country": "th",
@@ -8333,14 +8749,6 @@
       "url": "https://www.youtube.com/watch?v=LGk0oV7SaB4",
       "count": 1,
       "lastPlayed": "2026-12-04T12:13:32.0449514Z"
-    },
-    {
-      "country": "th",
-      "id": "ri0nZF5Amo8",
-      "title": "อ้ายมีเหตุผล : เบิ้ล ปทุมราช อาร์สยาม [Official Karaoke]",
-      "url": "https://www.youtube.com/watch?v=ri0nZF5Amo8",
-      "count": 1,
-      "lastPlayed": "2026-12-04T12:04:24.3957833Z"
     },
     {
       "country": "th",
@@ -9453,14 +9861,6 @@
       "url": "https://www.youtube.com/watch?v=QRT8v1kFa3A",
       "count": 1,
       "lastPlayed": "2026-11-19T13:42:12.5049233Z"
-    },
-    {
-      "country": "th",
-      "id": "0HtUh6e2xr8",
-      "title": "มักบ่าวรุ่นน้อง Cover แอน อรดี : ร้าน Lung-Mor (หลัง-มอ)ขอนแก่น",
-      "url": "https://www.youtube.com/watch?v=0HtUh6e2xr8",
-      "count": 1,
-      "lastPlayed": "2026-11-19T13:38:34.6689195Z"
     },
     {
       "country": "th",
