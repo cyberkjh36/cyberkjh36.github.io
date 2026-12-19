@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-17T14:33:09.949Z",
+  "updatedAt": "2026-12-19T14:43:03.946Z",
   "countries": [
     "ko"
   ],
@@ -309,6 +309,30 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "icNRG-eBdtM",
+      "title": "[TJ노래방] 비가오면 - CAN / TJ Karaoke",
+      "url": "https://www.youtube.com/watch?v=icNRG-eBdtM",
+      "count": 1,
+      "lastPlayed": "2026-12-19T13:27:16.9287374Z"
+    },
+    {
+      "country": "ko",
+      "id": "I7h33P9DqBk",
+      "title": "비가 오면",
+      "url": "https://www.youtube.com/watch?v=I7h33P9DqBk",
+      "count": 1,
+      "lastPlayed": "2026-12-19T12:53:57.3830005Z"
+    },
+    {
+      "country": "ko",
+      "id": "GxChUrrY4bc",
+      "title": "꿈꾸던 어른이 되었나요?",
+      "url": "https://www.youtube.com/watch?v=GxChUrrY4bc",
+      "count": 1,
+      "lastPlayed": "2026-12-19T12:50:17.5479638Z"
     },
     {
       "country": "ko",
