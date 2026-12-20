@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-19T18:12:53.209Z",
+  "updatedAt": "2026-12-20T11:59:26.638Z",
   "countries": [
     "ko",
     "th",
@@ -979,6 +979,14 @@
     },
     {
       "country": "th",
+      "id": "8XXPxLLgwt8",
+      "title": "GAVIN:D x Violette Wautier - อย่ามากกว่าฉันก็พอ [IN MY ROOM SESSION]",
+      "url": "https://www.youtube.com/watch?v=8XXPxLLgwt8",
+      "count": 7,
+      "lastPlayed": "2026-12-20T10:55:24.9482739Z"
+    },
+    {
+      "country": "th",
       "id": "F9CCbFEv8GY",
       "title": "จิ๊จ๊ะ - Silly Fools ( เนื้อเพลง )",
       "url": "https://www.youtube.com/watch?v=F9CCbFEv8GY",
@@ -1112,14 +1120,6 @@
       "url": "https://www.youtube.com/watch?v=1NyeaK1CXPs",
       "count": 6,
       "lastPlayed": "2026-12-14T16:10:03.5774197Z"
-    },
-    {
-      "country": "th",
-      "id": "8XXPxLLgwt8",
-      "title": "GAVIN:D x Violette Wautier - อย่ามากกว่าฉันก็พอ [IN MY ROOM SESSION]",
-      "url": "https://www.youtube.com/watch?v=8XXPxLLgwt8",
-      "count": 6,
-      "lastPlayed": "2026-12-11T09:34:42.3775281Z"
     },
     {
       "country": "th",
@@ -2400,6 +2400,30 @@
       "url": "https://www.youtube.com/watch?v=aWjz_-RKbc4",
       "count": 3,
       "lastPlayed": "2026-10-24T12:31:43.4833646Z"
+    },
+    {
+      "country": "th",
+      "id": "GU9c82AnwFI",
+      "title": "ยาม คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=GU9c82AnwFI",
+      "count": 2,
+      "lastPlayed": "2026-12-20T11:59:02.5792474Z"
+    },
+    {
+      "country": "th",
+      "id": "FRLwtRz0MK4",
+      "title": "คาราโอเกะ แพ้ทาง (Pae-Taang) - LABANOON [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=FRLwtRz0MK4",
+      "count": 2,
+      "lastPlayed": "2026-12-20T11:23:58.6570288Z"
+    },
+    {
+      "country": "th",
+      "id": "qaverB8JjZk",
+      "title": "รั้วทะเล - คาราบาว | เพื่อชีวิต คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=qaverB8JjZk",
+      "count": 2,
+      "lastPlayed": "2026-12-20T11:19:45.2685854Z"
     },
     {
       "country": "th",
@@ -4299,6 +4323,102 @@
     },
     {
       "country": "th",
+      "id": "a_XvFpCsj2g",
+      "title": "คาราโอเกะ  เจ้าสาวที่กลัวฝน (Jao-Sao-Ti-Klou-Fon) - อัสนี & วสันต์ [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=a_XvFpCsj2g",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:55:08.2614392Z"
+    },
+    {
+      "country": "th",
+      "id": "zBIQVddogaA",
+      "title": "คาราโอเกะ เธอปันใจ - อัสนี วสันต์ [ มีเสียงร้อง ]",
+      "url": "https://www.youtube.com/watch?v=zBIQVddogaA",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:51:05.4142176Z"
+    },
+    {
+      "country": "th",
+      "id": "0Z6aG5t1BzQ",
+      "title": "คาราโอเกะ สิทธิ์ของเธอ (Sit-Kaung-Tur) - อัสนี วสันต์ [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=0Z6aG5t1BzQ",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:46:18.5478762Z"
+    },
+    {
+      "country": "th",
+      "id": "Luu6Vd27gmk",
+      "title": "คาราโอเกะ อยากได้ยินว่ารักกัน (Yak-Dai-Yin-Wah-Ruk-Gun) - อัสนี วสันต์ [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=Luu6Vd27gmk",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:42:38.1402772Z"
+    },
+    {
+      "country": "th",
+      "id": "eyw9M96z5XA",
+      "title": "คาราโอเกะ ศึกษานารี - Labanoon",
+      "url": "https://www.youtube.com/watch?v=eyw9M96z5XA",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:38:06.5372323Z"
+    },
+    {
+      "country": "th",
+      "id": "PQ0PSQGTHEM",
+      "title": "คาราโอเกะ ใจกลางเมือง - LABANOON",
+      "url": "https://www.youtube.com/watch?v=PQ0PSQGTHEM",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:32:47.6636745Z"
+    },
+    {
+      "country": "th",
+      "id": "MsGk_UEr_mk",
+      "title": "คาราโอเกะ เชือกวิเศษ (Cherk-Wi-Set) - LABANOON [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=MsGk_UEr_mk",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:27:52.4009796Z"
+    },
+    {
+      "country": "th",
+      "id": "yZKfRgAK2AM",
+      "title": "ทะเลใจ - คาราบาว | เพื่อชีวิต คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=yZKfRgAK2AM",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:15:20.4502117Z"
+    },
+    {
+      "country": "th",
+      "id": "vaWU3cIYuhw",
+      "title": "เรียนและงาน คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=vaWU3cIYuhw",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:10:20.7860689Z"
+    },
+    {
+      "country": "th",
+      "id": "eGKS3XVh574",
+      "title": "ความเข้มแข็งสุดท้าย คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=eGKS3XVh574",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:04:34.5809350Z"
+    },
+    {
+      "country": "th",
+      "id": "jjsYpI9qc5I",
+      "title": "นึกเสียว่าสงสาร | อ้อย กะท้อน | คาราโอเกะ | Karaoke",
+      "url": "https://www.youtube.com/watch?v=jjsYpI9qc5I",
+      "count": 1,
+      "lastPlayed": "2026-12-20T11:00:38.3780770Z"
+    },
+    {
+      "country": "th",
+      "id": "6wbAqaeY9Y0",
+      "title": "คาราโอเกะ  เก็บทรง (Keb-Song) - FULL [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=6wbAqaeY9Y0",
+      "count": 1,
+      "lastPlayed": "2026-12-20T10:55:59.7764958Z"
+    },
+    {
+      "country": "th",
       "id": "TvH_2r5Iyu8",
       "title": "วัดใจ - Silly Fools [ เนื้อเพลง ]",
       "url": "https://www.youtube.com/watch?v=TvH_2r5Iyu8",
@@ -5264,14 +5384,6 @@
       "url": "https://www.youtube.com/watch?v=MxBHhirTeaI",
       "count": 1,
       "lastPlayed": "2026-12-16T18:10:34.2411937Z"
-    },
-    {
-      "country": "th",
-      "id": "GU9c82AnwFI",
-      "title": "ยาม คาราโอเกะ",
-      "url": "https://www.youtube.com/watch?v=GU9c82AnwFI",
-      "count": 1,
-      "lastPlayed": "2026-12-16T17:55:36.9220862Z"
     },
     {
       "country": "th",
@@ -6736,14 +6848,6 @@
       "url": "https://www.youtube.com/watch?v=8kXC_Hguijk",
       "count": 1,
       "lastPlayed": "2026-12-11T09:46:46.8775731Z"
-    },
-    {
-      "country": "th",
-      "id": "FRLwtRz0MK4",
-      "title": "คาราโอเกะ แพ้ทาง (Pae-Taang) - LABANOON [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=FRLwtRz0MK4",
-      "count": 1,
-      "lastPlayed": "2026-12-11T09:21:40.5488892Z"
     },
     {
       "country": "th",
@@ -9304,14 +9408,6 @@
       "url": "https://www.youtube.com/watch?v=9X7DT3keLdY",
       "count": 1,
       "lastPlayed": "2026-12-04T15:24:45.7660629Z"
-    },
-    {
-      "country": "th",
-      "id": "qaverB8JjZk",
-      "title": "รั้วทะเล - คาราบาว | เพื่อชีวิต คาราโอเกะ",
-      "url": "https://www.youtube.com/watch?v=qaverB8JjZk",
-      "count": 1,
-      "lastPlayed": "2026-12-04T15:22:11.4019843Z"
     },
     {
       "country": "th",
