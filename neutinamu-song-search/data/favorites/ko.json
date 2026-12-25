@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-25T15:12:40.055Z",
+  "updatedAt": "2026-12-25T18:21:48.171Z",
   "countries": [
     "ko"
   ],
@@ -309,6 +309,14 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "qHriuN7zP_w",
+      "title": "คนตัวดำ - ลาบานูน",
+      "url": "https://www.youtube.com/watch?v=qHriuN7zP_w",
+      "count": 1,
+      "lastPlayed": "2026-12-25T16:15:54.6953754Z"
     },
     {
       "country": "ko",
