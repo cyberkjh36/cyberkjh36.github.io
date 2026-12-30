@@ -343,5 +343,46 @@ document.addEventListener('DOMContentLoaded',async()=>{
  $('templateBtn').onclick=()=>download('TJ_P2_노래데이터_입력양식.csv',template,'text/csv;charset=utf-8');$('exportBtn').onclick=exportDB;$('clearBtn').onclick=async()=>{if(!confirm('이 휴대폰에 저장된 곡 데이터를 모두 지울까요?'))return;await new Promise((res,rej)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).clear();tx.oncomplete=res;tx.onerror=()=>rej(tx.error)});cachedSongs=null;window.TJCatalogSync?.clear(DB_NAME);for(const catalog of BUNDLED_CATALOGS)localStorage.removeItem(catalog.key);renderCount(0);$('hero').classList.remove('show');if(window.P2Remote)window.P2Remote.setSong(null);$('results').replaceChildren();setMessage('저장된 곡 데이터를 지웠습니다. 앱을 다시 열면 내장 곡 목록을 복원합니다.')};
 });
 </script>
+<script type="module">
+// The existing printed QR carries the table label and a room-bound ticket.
+const entry=new URL(location.href),fragment=new URLSearchParams(entry.hash.slice(1));
+const label=entry.searchParams.get('label')||fragment.get('label'),key=fragment.get('ticket');
+if(!window.NeutiManager&&/^[5-8]$/.test(label)&&/^[a-f0-9]{64}$/.test(key)){
+ const bell=document.createElement('button');
+ bell.id='p2-staff-bell';bell.type='button';bell.textContent='🔔 직원 호출  /  Call staff';
+ bell.style.cssText='grid-column:1/-1;width:100%;min-height:52px;border-radius:14px;border:2px solid #ff97aa;background:#a61b38;color:white;font-size:18px;font-weight:900';
+ const dialog=document.createElement('dialog');
+ dialog.style.cssText='background:#fff;color:#142136;border:0;border-radius:20px;padding:22px;text-align:center;width:min(82vw,340px);box-sizing:border-box';
+ dialog.innerHTML='<strong role="status" style="display:block;font-size:21px;margin-bottom:20px"></strong><button type="button" style="background:#eaf0f5;color:#152234;padding:13px;border-radius:12px">취소</button> <button type="button" style="background:#a61b38;color:white;padding:13px;border-radius:12px">✓ 직원 호출</button>';
+ const [cancel,send]=dialog.querySelectorAll('button'),status=dialog.querySelector('strong');
+ document.body.append(dialog);
+ function mount(){
+  const link=document.getElementById('p2-dining');
+  if(!link){if(bell.isConnected)bell.remove();return}
+  const target=new URLSearchParams(link.hash.slice(1));
+  if(target.get('label')!==label||target.get('ticket')!==key){if(bell.isConnected)bell.remove();return}
+  if(bell.previousElementSibling!==link)link.after(bell);
+ }
+ new MutationObserver(mount).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});mount();
+ bell.onclick=()=>{
+  status.textContent=label+'번방 직원을 호출할까요?';
+  cancel.textContent='취소';send.hidden=false;dialog.showModal();
+ };
+ cancel.onclick=()=>dialog.close();
+ dialog.oncancel=e=>{if(send.disabled)e.preventDefault()};
+ send.onclick=async()=>{
+  if(send.disabled||!bell.isConnected)return;
+  send.disabled=cancel.disabled=true;status.textContent='호출 중…';
+  const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),10000);
+  try{
+   const r=await fetch('https://world-karaoke-connect.almondjoy11.chatgpt.site/api/p2wifi',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'printedStaffCall',label,key}),cache:'no-store',credentials:'omit',signal:ac.signal});
+   const v=await r.json();
+   if(!r.ok||!v.ok||v.room!==Number(label))throw Error();
+   status.textContent='✓ '+label+'번방 호출 접수';send.hidden=true;cancel.textContent='확인';
+  }catch{status.textContent='호출 접수를 확인하지 못했습니다. 매장 Wi-Fi와 카운터 연결을 확인해 주세요.'}
+  finally{clearTimeout(timer);cancel.disabled=send.disabled=false}
+ };
+}
+</script>
 </body>
 </html>
