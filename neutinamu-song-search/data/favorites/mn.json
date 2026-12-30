@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-28T14:39:16.234Z",
+  "updatedAt": "2026-12-30T13:46:35.362Z",
   "countries": [
     "mn"
   ],
@@ -517,6 +517,14 @@
       "url": "https://www.youtube.com/watch?v=RY1JCldvizI",
       "count": 2,
       "lastPlayed": "2026-11-09T13:56:08.2549851Z"
+    },
+    {
+      "country": "mn",
+      "id": "h46q_NIEoGo",
+      "title": "PSY - GANGNAM STYLE M/V",
+      "url": "https://www.youtube.com/watch?v=h46q_NIEoGo",
+      "count": 1,
+      "lastPlayed": "2026-12-30T12:21:14.9621768Z"
     },
     {
       "country": "mn",

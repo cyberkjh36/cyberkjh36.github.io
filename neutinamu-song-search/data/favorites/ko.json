@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-28T14:39:16.234Z",
+  "updatedAt": "2026-12-30T13:46:35.362Z",
   "countries": [
     "ko"
   ],
@@ -317,6 +317,62 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "KjnZc5kut4c",
+      "title": "[더 스테이지 빅 플레저, 김건모 1편] 전주만 들어도 자동 떼창! 댄스 & 그루브 메가 히트곡 모음",
+      "url": "https://www.youtube.com/watch?v=KjnZc5kut4c",
+      "count": 1,
+      "lastPlayed": "2026-12-30T13:20:41.6896547Z"
+    },
+    {
+      "country": "ko",
+      "id": "-wi3REu-_cc",
+      "title": "김현정 - 멍 [가사/Lyrics]",
+      "url": "https://www.youtube.com/watch?v=-wi3REu-_cc",
+      "count": 1,
+      "lastPlayed": "2026-12-30T13:16:22.2529427Z"
+    },
+    {
+      "country": "ko",
+      "id": "bWmcsYiVvPc",
+      "title": "[TJ노래방] 라라라 - SG워너비 / TJ Karaoke",
+      "url": "https://www.youtube.com/watch?v=bWmcsYiVvPc",
+      "count": 1,
+      "lastPlayed": "2026-12-30T13:11:42.4557294Z"
+    },
+    {
+      "country": "ko",
+      "id": "ZA95PSdnFCY",
+      "title": "금잔디 《오라버니》 / MBC 가요베스트 460회 울산 1부 160212",
+      "url": "https://www.youtube.com/watch?v=ZA95PSdnFCY",
+      "count": 1,
+      "lastPlayed": "2026-12-30T13:00:09.4611917Z"
+    },
+    {
+      "country": "ko",
+      "id": "jyER2tORxoE",
+      "title": "장윤정 - 어부바 / EXPO POP Festival 1부 #6",
+      "url": "https://www.youtube.com/watch?v=jyER2tORxoE",
+      "count": 1,
+      "lastPlayed": "2026-12-30T12:56:08.5545527Z"
+    },
+    {
+      "country": "ko",
+      "id": "Ocmak1J7OWM",
+      "title": "우연이 - 우연히 (가요베스트 평창 2022)",
+      "url": "https://www.youtube.com/watch?v=Ocmak1J7OWM",
+      "count": 1,
+      "lastPlayed": "2026-12-30T12:50:18.1357526Z"
+    },
+    {
+      "country": "ko",
+      "id": "2rqAdWXmerc",
+      "title": "박명수 - 바다의 왕자 [가사/Lyrics]",
+      "url": "https://www.youtube.com/watch?v=2rqAdWXmerc",
+      "count": 1,
+      "lastPlayed": "2026-12-30T12:44:42.4508246Z"
     },
     {
       "country": "ko",
