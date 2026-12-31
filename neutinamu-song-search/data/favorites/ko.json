@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2026-12-31T11:53:03.154Z",
+  "updatedAt": "2026-12-31T18:55:38.311Z",
   "countries": [
     "ko"
   ],
@@ -317,6 +317,22 @@
       "url": "https://www.youtube.com/watch?v=je0qTh93fR8",
       "count": 2,
       "lastPlayed": "2026-10-30T13:28:56.1268071Z"
+    },
+    {
+      "country": "ko",
+      "id": "XyzaMpAVm3s",
+      "title": "[MV] DAVICHI(다비치) - This Love(이 사랑) l Descendants of the Sun 태양의 후예 OST",
+      "url": "https://www.youtube.com/watch?v=XyzaMpAVm3s",
+      "count": 1,
+      "lastPlayed": "2026-12-31T12:21:28.0626772Z"
+    },
+    {
+      "country": "ko",
+      "id": "npXaoOA2yS0",
+      "title": "영탁 ‘막걸리 한잔’♭ 모두 막걸리 열풍! 일.동.원.샷 [내일은 미스터트롯] 4회 20200123",
+      "url": "https://www.youtube.com/watch?v=npXaoOA2yS0",
+      "count": 1,
+      "lastPlayed": "2026-12-31T12:16:46.3466706Z"
     },
     {
       "country": "ko",
