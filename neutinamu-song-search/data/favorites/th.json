@@ -1,7 +1,7 @@
 {
   "format": "WorldKaraoke.CloudFavorites",
   "version": 1,
-  "updatedAt": "2027-01-01T16:36:08.029Z",
+  "updatedAt": "2027-01-01T18:28:53.899Z",
   "countries": [
     "th"
   ],
@@ -21,6 +21,14 @@
       "url": "https://www.youtube.com/watch?v=VXkIexGAt3U",
       "count": 18,
       "lastPlayed": "2026-12-31T17:19:10.7527064Z"
+    },
+    {
+      "country": "th",
+      "id": "Qqf31osNksc",
+      "title": "คาราโอเกะ ขอใจเธอแลกเบอร์โทร (Kor-Jai-Ter-Lak-Ber-Toe) - หญิงลี ศรีจุมพล [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=Qqf31osNksc",
+      "count": 16,
+      "lastPlayed": "2027-01-01T18:22:46.6314036Z"
     },
     {
       "country": "th",
@@ -56,6 +64,14 @@
     },
     {
       "country": "th",
+      "id": "ebxzxo_q89Y",
+      "title": "F.HERO Ft. ก้านตอง ทุ่งเงิน x SARAN - กุหลาบ (KULARB) [OFFICIAL VISUALIZER]",
+      "url": "https://www.youtube.com/watch?v=ebxzxo_q89Y",
+      "count": 15,
+      "lastPlayed": "2027-01-01T17:12:10.9776525Z"
+    },
+    {
+      "country": "th",
       "id": "tq078son2LA",
       "title": "อะไรก็ยอม - เสก โลโซ | Live From Kimleng Audio",
       "url": "https://www.youtube.com/watch?v=tq078son2LA",
@@ -72,14 +88,6 @@
     },
     {
       "country": "th",
-      "id": "Qqf31osNksc",
-      "title": "คาราโอเกะ ขอใจเธอแลกเบอร์โทร (Kor-Jai-Ter-Lak-Ber-Toe) - หญิงลี ศรีจุมพล [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=Qqf31osNksc",
-      "count": 15,
-      "lastPlayed": "2026-12-05T14:21:33.9428997Z"
-    },
-    {
-      "country": "th",
       "id": "l00qDAf9vYA",
       "title": "ไม่ได้เลวขนาดนั้น  -   PORZAX  (เนื้อเพลง)",
       "url": "https://www.youtube.com/watch?v=l00qDAf9vYA",
@@ -93,14 +101,6 @@
       "url": "https://www.youtube.com/watch?v=3rFRwMeaf_w",
       "count": 14,
       "lastPlayed": "2026-12-31T17:08:15.1327579Z"
-    },
-    {
-      "country": "th",
-      "id": "ebxzxo_q89Y",
-      "title": "F.HERO Ft. ก้านตอง ทุ่งเงิน x SARAN - กุหลาบ (KULARB) [OFFICIAL VISUALIZER]",
-      "url": "https://www.youtube.com/watch?v=ebxzxo_q89Y",
-      "count": 14,
-      "lastPlayed": "2026-12-31T10:47:56.2555065Z"
     },
     {
       "country": "th",
@@ -440,6 +440,14 @@
     },
     {
       "country": "th",
+      "id": "5ZleaanG8mk",
+      "title": "คาราโอเกะ เล่นของสูง (Len-Kaung-Soong) - BIG ASS [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=5ZleaanG8mk",
+      "count": 6,
+      "lastPlayed": "2027-01-01T17:03:05.0398335Z"
+    },
+    {
+      "country": "th",
       "id": "EbJ5R8vdSD8",
       "title": "คาราโอเกะ แพ้ใจ (Pae-Jai) - ใหม่ เจริญปุระ [ Original Karaoke ]",
       "url": "https://www.youtube.com/watch?v=EbJ5R8vdSD8",
@@ -760,14 +768,6 @@
     },
     {
       "country": "th",
-      "id": "5ZleaanG8mk",
-      "title": "คาราโอเกะ เล่นของสูง (Len-Kaung-Soong) - BIG ASS [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=5ZleaanG8mk",
-      "count": 5,
-      "lastPlayed": "2026-12-15T12:54:30.1380866Z"
-    },
-    {
-      "country": "th",
       "id": "2dSGCzeuPlA",
       "title": "ซมซาน -  LOSO【OFFICIAL MV】",
       "url": "https://www.youtube.com/watch?v=2dSGCzeuPlA",
@@ -829,6 +829,14 @@
       "url": "https://www.youtube.com/watch?v=2n_VFSCYwuY",
       "count": 5,
       "lastPlayed": "2026-11-12T13:58:35.3052094Z"
+    },
+    {
+      "country": "th",
+      "id": "wCYVgsHPtHM",
+      "title": "คาราโอเกะ เธอปันใจ (Tur-Pun-Jai) - อัสนี วสันต์ โชติกุล [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=wCYVgsHPtHM",
+      "count": 4,
+      "lastPlayed": "2027-01-01T16:58:00.4177579Z"
     },
     {
       "country": "th",
@@ -1304,19 +1312,27 @@
     },
     {
       "country": "th",
+      "id": "aPAIsbRC68I",
+      "title": "คาราโอเกะ ใจเย็น - Pancake",
+      "url": "https://www.youtube.com/watch?v=aPAIsbRC68I",
+      "count": 3,
+      "lastPlayed": "2027-01-01T17:19:33.0581314Z"
+    },
+    {
+      "country": "th",
+      "id": "CHf-4iKgUAM",
+      "title": "♫ • รองเท้าหน้าห้อง • แสดงสด ลูกทุ่ง • สายัณห์ นิรันดร「คาราโอเกะ」",
+      "url": "https://www.youtube.com/watch?v=CHf-4iKgUAM",
+      "count": 3,
+      "lastPlayed": "2027-01-01T16:54:16.5127440Z"
+    },
+    {
+      "country": "th",
       "id": "U7QjtwAajps",
       "title": "คาราโอเกะ 100 เหตุผล (Roy-Het-Pon) - Ster [ Original Karaoke ]",
       "url": "https://www.youtube.com/watch?v=U7QjtwAajps",
       "count": 3,
       "lastPlayed": "2027-01-01T16:26:46.2313265Z"
-    },
-    {
-      "country": "th",
-      "id": "wCYVgsHPtHM",
-      "title": "คาราโอเกะ เธอปันใจ (Tur-Pun-Jai) - อัสนี วสันต์ โชติกุล [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=wCYVgsHPtHM",
-      "count": 3,
-      "lastPlayed": "2027-01-01T16:09:29.2950391Z"
     },
     {
       "country": "th",
@@ -2272,6 +2288,70 @@
     },
     {
       "country": "th",
+      "id": "oFs6dbjZI9M",
+      "title": "คาราโอเกะ O.K. นะคะ (OK.-Na-Ka) - แคทรียา อิงลิช [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=oFs6dbjZI9M",
+      "count": 2,
+      "lastPlayed": "2027-01-01T18:28:20.3733483Z"
+    },
+    {
+      "country": "th",
+      "id": "nLlz5_Md-VM",
+      "title": "รักคงยังไม่พอ คาราโอเกะ",
+      "url": "https://www.youtube.com/watch?v=nLlz5_Md-VM",
+      "count": 2,
+      "lastPlayed": "2027-01-01T18:18:51.1022229Z"
+    },
+    {
+      "country": "th",
+      "id": "GuCYENZX9dg",
+      "title": "YESTERDAY ONCE MORE - The Carpenters (HD Karaoke)",
+      "url": "https://www.youtube.com/watch?v=GuCYENZX9dg",
+      "count": 2,
+      "lastPlayed": "2027-01-01T18:14:04.2821450Z"
+    },
+    {
+      "country": "th",
+      "id": "Szj_tYgUydA",
+      "title": "คาราโอเกะ คนใจง่าย (Kon-Jai-Ngai) - ไอซ์ ศรัณยู [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=Szj_tYgUydA",
+      "count": 2,
+      "lastPlayed": "2027-01-01T17:54:05.2517622Z"
+    },
+    {
+      "country": "th",
+      "id": "VQmQ44Mok4U",
+      "title": "Michael Learns To Rock - Take Me To Your Heart (Karaoke Version)",
+      "url": "https://www.youtube.com/watch?v=VQmQ44Mok4U",
+      "count": 2,
+      "lastPlayed": "2027-01-01T17:33:02.7217325Z"
+    },
+    {
+      "country": "th",
+      "id": "EmCNKs_zH8k",
+      "title": "คาราโอเกะ เธอเป็นแฟนฉันแล้ว (Tur-Pen-Fan-Chun-Laaw) - กะลา [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=EmCNKs_zH8k",
+      "count": 2,
+      "lastPlayed": "2027-01-01T17:24:07.0863156Z"
+    },
+    {
+      "country": "th",
+      "id": "i8vDcBKzh6o",
+      "title": "จื่อบ่ (ຈື່ບໍ່) - ก้านตอง ทุ่งเงิน【OFFICIAL MV】",
+      "url": "https://www.youtube.com/watch?v=i8vDcBKzh6o",
+      "count": 2,
+      "lastPlayed": "2027-01-01T17:16:47.2028953Z"
+    },
+    {
+      "country": "th",
+      "id": "0wd9yOwDz8M",
+      "title": "คาราโอเกะ จักรยานสีแดง (Juk-Gra-Yarn-See-Dang) - LOSO [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=0wd9yOwDz8M",
+      "count": 2,
+      "lastPlayed": "2027-01-01T17:07:39.7384963Z"
+    },
+    {
+      "country": "th",
       "id": "E0Wqdekw9SY",
       "title": "คาราโอเกะ โยนใจให้หมากิน - ตั๊กแตน ชลดา [ Original Karaoke ]",
       "url": "https://www.youtube.com/watch?v=E0Wqdekw9SY",
@@ -2533,22 +2613,6 @@
       "url": "https://www.youtube.com/watch?v=8lxBE-RpiJ8",
       "count": 2,
       "lastPlayed": "2026-12-31T15:50:48.8479209Z"
-    },
-    {
-      "country": "th",
-      "id": "aPAIsbRC68I",
-      "title": "คาราโอเกะ ใจเย็น - Pancake",
-      "url": "https://www.youtube.com/watch?v=aPAIsbRC68I",
-      "count": 2,
-      "lastPlayed": "2026-12-31T15:46:15.3710196Z"
-    },
-    {
-      "country": "th",
-      "id": "CHf-4iKgUAM",
-      "title": "♫ • รองเท้าหน้าห้อง • แสดงสด ลูกทุ่ง • สายัณห์ นิรันดร「คาราโอเกะ」",
-      "url": "https://www.youtube.com/watch?v=CHf-4iKgUAM",
-      "count": 2,
-      "lastPlayed": "2026-12-31T15:42:32.0387567Z"
     },
     {
       "country": "th",
@@ -4904,6 +4968,110 @@
     },
     {
       "country": "th",
+      "id": "aMAEm_K4ZbQ",
+      "title": "คาราโอเกะ หวังดีเสมอ - POTATO Original Karaoke",
+      "url": "https://www.youtube.com/watch?v=aMAEm_K4ZbQ",
+      "count": 1,
+      "lastPlayed": "2027-01-01T18:18:30.6459546Z"
+    },
+    {
+      "country": "th",
+      "id": "k7aQR_2UHL0",
+      "title": "Eagles - Hotel California (Karaoke)",
+      "url": "https://www.youtube.com/watch?v=k7aQR_2UHL0",
+      "count": 1,
+      "lastPlayed": "2027-01-01T18:10:58.4954227Z"
+    },
+    {
+      "country": "th",
+      "id": "Wh9tCCfSnUc",
+      "title": "คาราโอเกะ ขอบคุณที่รักกัน - POTATO",
+      "url": "https://www.youtube.com/watch?v=Wh9tCCfSnUc",
+      "count": 1,
+      "lastPlayed": "2027-01-01T18:06:42.1433541Z"
+    },
+    {
+      "country": "th",
+      "id": "5hMf4pG8S2E",
+      "title": "เพลงมันส์ๆไว้เปิดวันสงกรานต์ | คบซ้อน + 7นาที + เสร็จแล้ว + กอดจูบลูบคลำ | วง Lกฮ.[LIVE กาชาดสตูล68]",
+      "url": "https://www.youtube.com/watch?v=5hMf4pG8S2E",
+      "count": 1,
+      "lastPlayed": "2027-01-01T18:05:56.1964783Z"
+    },
+    {
+      "country": "th",
+      "id": "UJzU_Q8xo_U",
+      "title": "HOW DO I LIVE - Leann Rimes (HD Karaoke)",
+      "url": "https://www.youtube.com/watch?v=UJzU_Q8xo_U",
+      "count": 1,
+      "lastPlayed": "2027-01-01T18:01:11.6348828Z"
+    },
+    {
+      "country": "th",
+      "id": "VtaZX_Yi0vM",
+      "title": "คาราโอเกะ พูดอีกที (Pood-Eek-Tee) - คริสติน่า อากีล่าร์ [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=VtaZX_Yi0vM",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:58:55.7983669Z"
+    },
+    {
+      "country": "th",
+      "id": "Z-RUw5EvtG4",
+      "title": "Without You - Mariah Carey (Karaoke Version) 🎤 | With Lyrics & Instrumental",
+      "url": "https://www.youtube.com/watch?v=Z-RUw5EvtG4",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:53:40.7331810Z"
+    },
+    {
+      "country": "th",
+      "id": "C97P1rBZ2zI",
+      "title": "คาราโอเกะ เจ็บเมื่อไหร่ก็โทรมา  - เสถียร ทำมือ [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=C97P1rBZ2zI",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:50:37.0534762Z"
+    },
+    {
+      "country": "th",
+      "id": "nnIEofgbmiM",
+      "title": "[TAKENAME]คาราโอเกะ : แพ้คนห่างไกล - Dr.Fuu",
+      "url": "https://www.youtube.com/watch?v=nnIEofgbmiM",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:41:37.2478683Z"
+    },
+    {
+      "country": "th",
+      "id": "jufbabdw5HY",
+      "title": "คาราโอเกะ คืนจันทร์ (Keun-Jun) - LOSO [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=jufbabdw5HY",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:37:20.1286929Z"
+    },
+    {
+      "country": "th",
+      "id": "Q8myvVrJtvs",
+      "title": "คาราโอเกะ ยิ่งกว่าเสียใจ (Ying-Gwah-Sia-Jai) - พั้นช์ วรกาญจน์ [ Original Karaoke ]",
+      "url": "https://www.youtube.com/watch?v=Q8myvVrJtvs",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:28:55.2047651Z"
+    },
+    {
+      "country": "th",
+      "id": "ZDg3DI6rh84",
+      "title": "เทพบุตรใจหมา(บักพาก)【ฐา ขนิษ】คาราโอเกะ Midi Cover",
+      "url": "https://www.youtube.com/watch?v=ZDg3DI6rh84",
+      "count": 1,
+      "lastPlayed": "2027-01-01T17:01:47.2151349Z"
+    },
+    {
+      "country": "th",
+      "id": "gZO9RzJu-zE",
+      "title": "โลกใบทีสอง คาราโอเกะ - May Una | ເມ ຢູ່ນາ",
+      "url": "https://www.youtube.com/watch?v=gZO9RzJu-zE",
+      "count": 1,
+      "lastPlayed": "2027-01-01T16:53:22.5840541Z"
+    },
+    {
+      "country": "th",
       "id": "IlXvPqcJ1UI",
       "title": "เรื่องง่ายๆ (ที่ผู้ชายไม่รู้) - ปาน ธนพร | Karaoke",
       "url": "https://www.youtube.com/watch?v=IlXvPqcJ1UI",
@@ -5421,14 +5589,6 @@
       "url": "https://www.youtube.com/watch?v=BueDAFivF_g",
       "count": 1,
       "lastPlayed": "2026-12-31T16:50:18.1855939Z"
-    },
-    {
-      "country": "th",
-      "id": "EmCNKs_zH8k",
-      "title": "คาราโอเกะ เธอเป็นแฟนฉันแล้ว (Tur-Pen-Fan-Chun-Laaw) - กะลา [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=EmCNKs_zH8k",
-      "count": 1,
-      "lastPlayed": "2026-12-31T16:50:12.0777440Z"
     },
     {
       "country": "th",
@@ -7024,14 +7184,6 @@
     },
     {
       "country": "th",
-      "id": "oFs6dbjZI9M",
-      "title": "คาราโอเกะ O.K. นะคะ (OK.-Na-Ka) - แคทรียา อิงลิช [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=oFs6dbjZI9M",
-      "count": 1,
-      "lastPlayed": "2026-12-31T09:19:00.0401060Z"
-    },
-    {
-      "country": "th",
       "id": "nSvexOL_NVo",
       "title": "คิดอะไรอยู่ - ป้าง นครินทร์【OFFICIAL MV】",
       "url": "https://www.youtube.com/watch?v=nSvexOL_NVo",
@@ -8293,14 +8445,6 @@
       "url": "https://www.youtube.com/watch?v=14jlT7Pl90I",
       "count": 1,
       "lastPlayed": "2026-12-20T13:47:06.2863987Z"
-    },
-    {
-      "country": "th",
-      "id": "0wd9yOwDz8M",
-      "title": "คาราโอเกะ จักรยานสีแดง (Juk-Gra-Yarn-See-Dang) - LOSO [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=0wd9yOwDz8M",
-      "count": 1,
-      "lastPlayed": "2026-12-20T13:39:49.8163578Z"
     },
     {
       "country": "th",
@@ -13720,14 +13864,6 @@
     },
     {
       "country": "th",
-      "id": "Szj_tYgUydA",
-      "title": "คาราโอเกะ คนใจง่าย (Kon-Jai-Ngai) - ไอซ์ ศรัณยู [ Original Karaoke ]",
-      "url": "https://www.youtube.com/watch?v=Szj_tYgUydA",
-      "count": 1,
-      "lastPlayed": "2026-11-23T11:23:36.3846079Z"
-    },
-    {
-      "country": "th",
       "id": "oPrbaT7N44o",
       "title": "คาราโอเกะ โอ๊ะ...โอ๊ย - ทาทา ยัง",
       "url": "https://www.youtube.com/watch?v=oPrbaT7N44o",
@@ -14240,14 +14376,6 @@
     },
     {
       "country": "th",
-      "id": "nLlz5_Md-VM",
-      "title": "รักคงยังไม่พอ คาราโอเกะ",
-      "url": "https://www.youtube.com/watch?v=nLlz5_Md-VM",
-      "count": 1,
-      "lastPlayed": "2026-11-17T13:56:04.5323535Z"
-    },
-    {
-      "country": "th",
       "id": "9g1rUXhoVqE",
       "title": "ช่องว่างในหัวใจ - เสือ ธนพล อินทฤทธิ์ ( คาราโอเกะ MIDI KARAOKE คอร์ดง่ายๆ )  คีย์  A Capo : 2 เล่น G",
       "url": "https://www.youtube.com/watch?v=9g1rUXhoVqE",
@@ -14645,14 +14773,6 @@
       "url": "https://www.youtube.com/watch?v=eZ22Am2Qe2s",
       "count": 1,
       "lastPlayed": "2026-11-13T15:41:45.9545562Z"
-    },
-    {
-      "country": "th",
-      "id": "VQmQ44Mok4U",
-      "title": "Michael Learns To Rock - Take Me To Your Heart (Karaoke Version)",
-      "url": "https://www.youtube.com/watch?v=VQmQ44Mok4U",
-      "count": 1,
-      "lastPlayed": "2026-11-13T15:39:32.6665541Z"
     },
     {
       "country": "th",
@@ -16885,14 +17005,6 @@
       "url": "https://www.youtube.com/watch?v=JE4l_p30Dxc",
       "count": 1,
       "lastPlayed": "2026-10-28T13:29:12.1974323Z"
-    },
-    {
-      "country": "th",
-      "id": "i8vDcBKzh6o",
-      "title": "จื่อบ่ (ຈື່ບໍ່) - ก้านตอง ทุ่งเงิน【OFFICIAL MV】",
-      "url": "https://www.youtube.com/watch?v=i8vDcBKzh6o",
-      "count": 1,
-      "lastPlayed": "2026-10-28T13:05:01.2211975Z"
     },
     {
       "country": "th",
