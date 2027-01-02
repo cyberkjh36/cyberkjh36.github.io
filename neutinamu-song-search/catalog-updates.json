@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "through": "2026-12-19",
+  "through": "2027-01-02",
   "batches": [
     {
       "file": "catalog-update-20261120.csv",
@@ -21,6 +21,11 @@
       "file": "catalog-update-20261219-73eeba82dd0e.csv",
       "sha256": "73eeba82dd0eefa0ec40f0a2726b875a7314ac89fce6c4f8dd44409980edca46",
       "count": 93
+    },
+    {
+      "file": "catalog-update-20270102-b7fecb5d63d2.csv",
+      "sha256": "b7fecb5d63d24a5e7384fd915be6915f0de0aa12cc40a4857c1cd7bbabac45cc",
+      "count": 85
     }
   ]
 }
