@@ -1,6 +1,23 @@
 (function(){
 'use strict';
 const managerMode = Boolean(window.NeutiManager);
+// The four printed guest cards now lead to a single chooser. Do this
+// before starting a P2 session, never on manager, PC, or return links.
+if(!managerMode && location.origin==='https://cyberkjh36.github.io' &&
+   /^\/neutinamu-song-search\/p2wifi\/(?:index\.html)?$/.test(location.pathname)){
+ const card=new URL(location.href);
+ const guest=new URLSearchParams(card.hash.slice(1));
+ if(card.searchParams.get('entry')==='remote' && !/^[5-8]$/.test(guest.get('label'))){
+  location.replace('/remote/#rescan');
+  return;
+ }
+ const printedLabel=card.searchParams.get('label');
+ const signedTicket=guest.get('ticket');
+ if([...card.searchParams].length===1 && [...guest].length===1 && /^[5-8]$/.test(printedLabel) && /^[a-f0-9]{64}$/.test(signedTicket)){
+  location.replace('/remote/#'+new URLSearchParams({label:printedLabel,ticket:signedTicket}));
+  return;
+ }
+}
 const managerTools = window.NeutiManager;
 let pending=[];window.NeutiP2={command(json){pending.push(['command',json]);},saveCsv(name,text){pending.push(['save',name,text]);}};
 Promise.all([import('./wifi-client.mjs?v=1.4.17'),import('./room-connection.mjs?v=1.3.4'),import('./sound-controls.mjs?v=1.4.15'),new Promise(resolve=>document.readyState==='loading'?document.addEventListener('DOMContentLoaded',()=>setTimeout(resolve,0),{once:true}):setTimeout(resolve,0))]).then(([{WifiClient,mergePersonal,rankPersonal,savePersonalSong,playSearchResult},{RoomConnection},{mountSoundControls}])=>{
