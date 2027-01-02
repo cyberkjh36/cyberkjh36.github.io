@@ -347,7 +347,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
 // The existing printed QR carries the table label and a room-bound ticket.
 const entry=new URL(location.href),fragment=new URLSearchParams(entry.hash.slice(1));
 const label=entry.searchParams.get('label')||fragment.get('label'),key=fragment.get('ticket');
-if(!window.NeutiManager&&/^[5-8]$/.test(label)&&/^[a-f0-9]{64}$/.test(key)){
+const pickerGuest=entry.searchParams.get('entry')==='remote'&&key===null;
+if(!window.NeutiManager&&/^[5-8]$/.test(label)&&(pickerGuest||/^[a-f0-9]{64}$/.test(key))){
  const bell=document.createElement('button');
  bell.id='p2-staff-bell';bell.type='button';bell.textContent='🔔 직원 호출  /  Call staff';
  bell.style.cssText='grid-column:1/-1;width:100%;min-height:52px;border-radius:14px;border:2px solid #ff97aa;background:#a61b38;color:white;font-size:18px;font-weight:900';
@@ -375,7 +376,9 @@ if(!window.NeutiManager&&/^[5-8]$/.test(label)&&/^[a-f0-9]{64}$/.test(key)){
   send.disabled=cancel.disabled=true;status.textContent='호출 중…';
   const ac=new AbortController(),timer=setTimeout(()=>ac.abort(),10000);
   try{
-   const r=await fetch('https://world-karaoke-connect.almondjoy11.chatgpt.site/api/p2wifi',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'printedStaffCall',label,key}),cache:'no-store',credentials:'omit',signal:ac.signal});
+   const endpoint=pickerGuest?'remote-entry':'p2wifi';
+   const payload=pickerGuest?{op:'staffCall',label}:{op:'printedStaffCall',label,key};
+   const r=await fetch('https://world-karaoke-connect.almondjoy11.chatgpt.site/api/'+endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),cache:'no-store',credentials:'omit',signal:ac.signal});
    const v=await r.json();
    if(!r.ok||!v.ok||v.room!==Number(label))throw Error();
    status.textContent='✓ '+label+'번방 호출 접수';send.hidden=true;cancel.textContent='확인';
@@ -384,6 +387,6 @@ if(!window.NeutiManager&&/^[5-8]$/.test(label)&&/^[a-f0-9]{64}$/.test(key)){
  };
 }
 </script>
-<script type="module" src="/remote/unified.mjs?v=2"></script>
+<script type="module" src="/remote/unified.mjs?v=3"></script>
 </body>
 </html>

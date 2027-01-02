@@ -16,40 +16,47 @@ main{max-width:470px;margin:auto;padding:clamp(28px,8vh,88px) 20px 40px}
 header{display:flex;align-items:center;gap:10px;font-weight:750;color:#f3f4fb}
 header img{border-radius:12px}h1{font-size:clamp(23px,6vw,29px);letter-spacing:-1px;margin:32px 0 4px}
 p,small{color:#bac2d2;font-size:15px}p{margin:4px 0 22px}
-button,.photo{width:100%;min-height:54px;margin:6px 0;border:1px solid #525968;border-radius:15px;background:#181c26;color:white;font:inherit;font-weight:700;cursor:pointer}
-button:active{filter:brightness(1.35)}button:focus-visible,.photo:focus-within{outline:3px solid #fff}
+button{width:100%;min-height:54px;margin:6px 0;border:1px solid #525968;border-radius:15px;background:#181c26;color:white;font:inherit;font-weight:700;cursor:pointer}
+button:active{filter:brightness(1.35)}button:focus-visible{outline:3px solid #fff}
 .pick{display:flex;align-items:center;gap:15px;text-align:left;padding:23px 16px;font-size:21px;background:linear-gradient(115deg,#321b26,#17151e);border:1.5px solid #ea637a}
 .pick small{display:block;font-weight:500;font-size:14px}.pick:after{content:"›";margin-left:auto;font-size:28px}
 svg{width:40px;stroke:#ff7385;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
 #p2{background:linear-gradient(115deg,#102b37,#121923);border-color:#48bfdc}#p2 svg{stroke:#66dcfa}
 #install{margin-top:22px}#help{font-size:15px;line-height:1.8}
-#room{font-size:30px;color:#7ee6da}#another{border-color:#719196}
-button:disabled{opacity:.45}
-#preview{width:100%;max-height:36vh;object-fit:contain;background:#000;border-radius:14px}
-#camera{background:#ad2044;border-color:#ff86a7}.photo{display:grid;place-items:center;position:relative}
-.photo input{position:absolute;width:1px;height:1px;opacity:0}
-#preview[hidden]+#cancel{display:none}
+#rooms{--edge:#ff798c;--base:#361822}
+#rooms[data-mode=p2]{--edge:#66dcfa;--base:#0c2e39}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid button{display:flex;justify-content:center;align-items:baseline;gap:6px;
+ padding:20px 3px;margin:0;border:2px solid var(--edge);border-radius:18px;
+ background:linear-gradient(135deg,var(--base),#151925);font-size:19px}
+.grid b{font-size:clamp(38px,11vw,50px);line-height:1.35;letter-spacing:-.04em}
+.grid button:disabled{opacity:.62}
+.grid .scanned{box-shadow:inset 0 0 0 3px var(--edge)}
+#status{min-height:26px;margin:14px 0 0;font-weight:600;color:#ffde9c}
 [hidden]{display:none!important}
 </style>
-<script type="module" src="./start.js?v=2"></script>
+<script type="module" src="./start.js?v=3"></script>
 </head>
 <body><main>
 <header><img src="/neutinamu-song-search/icon-192.png" alt="" width="42" height="42">느티나무 노래연습장</header>
 <div aria-live="polite">
 <section data-panel id="loading"><h1>매장 Wi-Fi 확인 중…</h1><noscript>JavaScript를 켜 주세요.</noscript></section>
 <section data-panel hidden id="blocked"><h1 id="problem">매장 Wi-Fi에 연결해 주세요</h1><p>연결을 확인할 수 없습니다. 와이파이를 확인하고 다시 눌러 주세요.<br>Connect to the karaoke Wi-Fi and retry.</p><button id="retry">다시 확인 · Retry</button></section>
-<section data-panel hidden id="menu"><h1 id="room"></h1><p id="context"></p>
+<section data-panel hidden id="menu"><h1>리모컨을 선택하세요</h1><p>Choose your remote</p>
 <button class="pick" id="world"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><ellipse cx="16" cy="16" rx="6" ry="14"/><path d="M2 16h28M5 8q11 5 22 0M5 24q11-5 22 0"/></svg><span>월드가라오케<small>World Karaoke · YouTube</small></span></button>
 <button class="pick" id="p2"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="1" width="18" height="30" rx="5"/><circle cx="16" cy="11" r="5"/><path d="M12 21h2m4 0h2m-8 5h2m4 0h2"/></svg><span>P2 리모컨<small>TJ P2 · Remote</small></span></button>
-<p hidden id="unavailable">이 방의 월드가라오케 PC 등록을 확인해 주세요.</p>
-<button id="another">다른 방 QR 찍기 · Change room</button>
 </section>
-<section data-panel hidden id="scan"><h1>방 QR로 바로 연결</h1>
-<p id="notice"></p>
-<video muted playsinline hidden id="preview"></video><button id="cancel">카메라 닫기 · Close</button>
-<button id="camera">방 QR 찍기 · Scan room QR</button>
-<label class="photo">QR 사진 선택 · Choose photo<input type="file" id="photo" accept="image/*"></label>
-<p>휴대폰 기본 카메라로 방 QR을 찍어도 됩니다. 사진은 휴대폰에서만 읽습니다.</p>
+<section data-panel hidden id="rooms">
+<h1 id="title">리모컨</h1>
+<p>이용 중인 방을 누르면 바로 연결됩니다.<br>Choose your room to connect.</p>
+<div class="grid">
+<button type="button" data-room="5" aria-label="5번방"><b>5</b>번방</button>
+<button type="button" data-room="6" aria-label="6번방"><b>6</b>번방</button>
+<button type="button" data-room="7" aria-label="7번방"><b>7</b>번방</button>
+<button type="button" data-room="8" aria-label="8번방"><b>8</b>번방</button>
+</div>
+<p id="status" role="status"></p>
+<button id="back">‹ 리모컨 선택 · Back</button>
 </section>
 </div>
 <button hidden id="install">＋ 홈 화면에 추가 · Add to Home Screen</button>
